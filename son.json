@@ -1,0 +1,92 @@
+{
+  "tarih": "2026-12-05",
+  "baski": "Sabah",
+  "sayi": 1,
+  "haberler": [
+    {
+      "id": "kktc-secim",
+      "kat": "gundem",
+      "manset": true,
+      "ciddi": true,
+      "baslik": "KKTC yarın sandık başında: iki seçim aynı gün",
+      "ozet": "Kuzey Kıbrıs'ta seçmenler 6 Aralık Pazar günü hem meclisi hem de belediyeleri belirleyecek.",
+      "metin": "KKTC'de milletvekilliği erken genel seçimi ile yerel seçimler yarın, 6 Aralık'ta birlikte yapılıyor. Seçim tarihi, Girne açıklarındaki gemi kazasının ardından gelen istifalar ve erken seçim tartışmalarından sonra Meclis kararıyla belirlenmişti. Yaklaşık 225 bin seçmenin oy kullanması bekleniyor. Sandıktan 50 milletvekili, 18 belediye başkanı, belediye meclis üyeleri ve muhtarlar çıkacak. Bu seçimde karma oy uygulaması da kaldırılmış durumda.",
+      "kaynaklar": [
+        {"ad": "AA (Foreks)", "url": "https://www.foreks.com/haber/detay/6ae898dcb79e301c04a67026/AA/tr/kktc-de-meclis-ve-yerel-yonetimlerin-belirlenecegi-secim-6-aralik-ta-yapilacak-02-11-26/"},
+        {"ad": "Türkgün", "url": "https://www.turkgun.com/turk-dunyasi/kktcde-yaklasik-225-bin-secmen-sandik-basina-gidecek/411928"},
+        {"ad": "Cyprus Mail", "url": "https://cyprus-mail.com/2026/10/06/december-date-set-for-turkish-cypriot-legislative-elections"}
+      ]
+    },
+    {
+      "id": "tga-2026",
+      "kat": "oyun",
+      "baslik": "The Game Awards'a 5 gün kala: GTA 6 sekiz adaylıkla zirvede",
+      "ozet": "Oyun dünyasının ödül gecesi 10 Aralık'ta Los Angeles'ta. Favori, daha yeni çıkan GTA 6.",
+      "metin": "The Game Awards 2026 adayları geçen ay açıklandı ve Grand Theft Auto VI, Yılın Oyunu dahil sekiz dalda aday gösterilerek listenin başına yerleşti. Onu altışar adaylıkla Control Resonant ve Resident Evil Requiem, beş adaylıkla Phantom Blade Zero izliyor. Yılın Oyunu için GTA 6'nın rakipleri 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem ve The Legend of Zelda: Ocarina of Time. Tören 10 Aralık'ta Los Angeles'taki Peacock Theater'da yapılacak; oyuncular da resmi sitede oy verebiliyor.",
+      "kaynaklar": [
+        {"ad": "Exputer", "url": "https://exputer.com/news/game-awards-2026-nominees-gta-6-leads/"},
+        {"ad": "Player.One", "url": "https://www.player.one/gta-6-hasnt-launched-yet-it-already-leads-game-awards-2026-164485"},
+        {"ad": "Epic Games", "url": "https://store.epicgames.com/news/the-game-awards-2026-nominees"}
+      ]
+    },
+    {
+      "id": "voyager-isik-gunu",
+      "kat": "bilim",
+      "baslik": "Voyager 1 artık bir 'ışık günü' uzakta",
+      "ozet": "1977'de fırlatılan uzay aracının sinyalleri Dünya'ya tam 24 saatte ulaşıyor.",
+      "metin": "NASA'nın Voyager 1 aracı 18 Kasım'da Dünya'dan bir ışık günü uzaklığa, yani yaklaşık 25,9 milyar kilometreye ulaştı. Bu, ışığın 24 saatte aldığı yol demek: Araca gönderilen bir komutun gitmesi bir gün, cevabın gelmesi bir gün daha sürüyor. Voyager 1, 1977'de fırlatıldı, Jüpiter ve Satürn'ün yanından geçti ve 2012'de Güneş Sistemi'nin sınırını aşan ilk insan yapımı cisim oldu. İkiz kardeşi Voyager 2'nin aynı mesafeye ancak 2035'te varması bekleniyor.",
+      "kaynaklar": [
+        {"ad": "NASA", "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"},
+        {"ad": "EarthSky", "url": "https://earthsky.org/space/voyager-1-1-light-day-from-earth-november-17-18-2026/"},
+        {"ad": "AP (ABC11)", "url": "https://abc11.com/story/nasas-voyager-1-closes-light-day-interstellar-space-new-distance-record/20042574/"}
+      ]
+    },
+    {
+      "id": "hera-dimorphos",
+      "kat": "bilim",
+      "baslik": "Hera, NASA'nın 'vurduğu' asteroidi yakından inceliyor",
+      "ozet": "Avrupa Uzay Ajansı'nın aracı, 2022'deki çarpışma deneyinin izlerini arıyor.",
+      "metin": "Avrupa Uzay Ajansı'nın (ESA) Hera aracı, Kasım ayında Didymos asteroidine ve onun küçük uydusu Dimorphos'a ulaştı. NASA, 2022'deki DART deneyinde Dimorphos'a bilerek bir araç çarptırıp yörüngesini değiştirmişti. Hera şimdi asteroitleri yalnızca 25-30 kilometre mesafeden inceleyerek bu çarpışmanın neleri değiştirdiğini ortaya çıkaracak. Elde edilecek bilgiler, ileride Dünya'ya tehlikeli bir asteroit yaklaşırsa onu nasıl saptırabileceğimizi anlamamıza yardım edecek.",
+      "kaynaklar": [
+        {"ad": "ESA", "url": "https://www.esa.int/Space_Safety/Hera"},
+        {"ad": "AP (ClickOrlando)", "url": "https://www.clickorlando.com/tech/2026/11/11/europes-hera-spacecraft-begins-close-inspections-of-an-asteroid-rammed-by-nasa-in-a-2022-test/"},
+        {"ad": "Science Times", "url": "https://www.sciencetimes.com/articles/62955/20261125/four-years-after-nasas-asteroid-crash-test-esa-returns-investigate-damage.htm"}
+      ]
+    },
+    {
+      "id": "ios-27-3",
+      "kat": "teknoloji",
+      "baslik": "iPhone'lara yıl sonu güncellemesi geliyor: iOS 27.3",
+      "ozet": "Yeni Sağlık uygulaması ve daha akıllı Siri, aralık ayının ilk yarısında bekleniyor.",
+      "metin": "Apple'ın test ettiği iOS 27.3 güncellemesinin aralık ayında tüm kullanıcılara açılması bekleniyor. Şirket kesin bir tarih vermedi, ancak geçmiş yılların takvimine bakan teknoloji siteleri güncellemenin ayın ilk yarısında geleceğini tahmin ediyor. Güncellemeyle Sağlık uygulaması baştan tasarlanıyor, Siri'nin yapay zekâ özellikleri Mesajlar, Haritalar ve Fotoğraflar gibi uygulamalara yayılıyor. Katlanabilir iPhone Duo için de tek elle kullanımı kolaylaştıran ayarlar geliyor.",
+      "kaynaklar": [
+        {"ad": "9to5Mac", "url": "https://9to5mac.com/2026/11/25/ios-27-3-release-date-heres-when-to-expect-new-iphone-features/"},
+        {"ad": "The Mac Observer", "url": "https://www.macobserver.com/?p=495991"},
+        {"ad": "Teknoblog", "url": "https://teknoblog.com/ios-27-3-ozellikleri-ve-cikis-tarihi-neler-degisiyor"}
+      ]
+    },
+    {
+      "id": "basaksehir-fb",
+      "kat": "spor",
+      "baslik": "Süper Lig'de hafta sonu: Başakşehir, Fenerbahçe'yi ağırlıyor",
+      "ozet": "Haftanın dikkat çeken maçı Başakşehir Fatih Terim Stadyumu'nda oynanacak.",
+      "metin": "Trendyol Süper Lig'de bu hafta sonu oynanacak maçların en çok merak edileni İstanbul ekipleri arasında. Başakşehir, kendi sahası Başakşehir Fatih Terim Stadyumu'nda Fenerbahçe'yi konuk ediyor. Haftanın diğer maçlarında Beşiktaş Samsunspor'u, Trabzonspor ise Çorum'u ağırlıyor. Maç saatlerinde son dakika değişikliği olabileceği için TFF'nin resmi programını kontrol etmenizi öneririz.",
+      "kaynaklar": [
+        {"ad": "Sporx", "url": "https://www.sporx.com/istanbul-basaksehir-fenerbahce-maci-canli-5904823"},
+        {"ad": "Football Web Pages", "url": "https://www.footballwebpages.co.uk/turkish-super-lig/fixtures-results/december"}
+      ]
+    },
+    {
+      "id": "cocuk-voyager",
+      "kat": "cocuk",
+      "cocuk": true,
+      "baslik": "Uzaydaki en uzak dostumuz: Voyager 1",
+      "ozet": "Ona 'merhaba' desen, sesin tam bir gün sonra varır!",
+      "metin": "Voyager 1 adında bir uzay aracı var. Senin annen babandan bile önce, 1977'de uzaya gönderildi! O kadar uzağa gitti ki, ona bir mesaj yollasak ışık hızıyla bile tam 24 saatte ulaşıyor. Yani bugün 'merhaba' dersek, Voyager yarın duyar. Üstünde Dünya'dan sesler ve resimler olan altın bir plak taşıyor. Belki bir gün başka bir gezegendeki dostlar onu bulup dinler. Sen olsan plağa hangi sesi koyardın? 🚀",
+      "kaynaklar": [
+        {"ad": "NASA", "url": "https://www.nasa.gov/news-release/nasas-voyager-1-makes-history-reaching-one-light-day-from-earth/"},
+        {"ad": "EarthSky", "url": "https://earthsky.org/space/voyager-1-1-light-day-from-earth-november-17-18-2026/"}
+      ]
+    }
+  ]
+}
