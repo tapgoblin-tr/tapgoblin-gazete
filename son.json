@@ -1,102 +1,94 @@
 {
-  "tarih": "2026-12-06",
+  "tarih": "2026-12-07",
   "baski": "Sabah",
-  "sayi": 2,
+  "sayi": 3,
   "haberler": [
     {
-      "id": "tianwen2-asteroit-ornek",
-      "kat": "bilim",
+      "id": "euro-2028-kura-turkiye",
+      "kat": "spor",
       "manset": true,
-      "baslik": "Çin'in Tianwen-2 aracı, Dünya'nın 'yarı uydusundan' örnek aldı",
-      "ozet": "Çin uzay aracı dün, şimdiye kadar örnek alınan en küçük gök cismine dokunup yüzeyinden malzeme topladı.",
-      "metin": "Çin Ulusal Uzay Ajansı'nın açıklamasına göre Tianwen-2 sondası dün Pekin saatiyle 11.59'da, Türkiye saatiyle sabah 06.59'da 2016 HO3 (Kamoʻoalewa) asteroidinden ilk örneğini aldı. Araç önce asteroidin 30 metre yukarısında durup kendi dönüşünü asteroidin dönüşüne uydurdu, ardından dikey olarak inip yüzeye temas etti. Fırçalar ve yüksek hızlı gaz kullanan bir düzenekle malzeme toplandı, işlemin başarılı olduğu kamera görüntüleriyle doğrulandı. 2016 HO3, Güneş'in çevresinde dönerken Dünya'ya eşlik ediyormuş gibi görünen bir 'yarı uydu' ve bugüne kadar örnek alınan en küçük gök cismi. Aracın Nisan 2027'de dönüş yoluna çıkması, örnek kapsülünün de 2027 sonunda Dünya'ya ulaşması planlanıyor. Ana sonda ise daha sonra Mars'ın ötesindeki 311P kuyruklu yıldızına doğru yola devam edecek.",
+      "baslik": "EURO 2028 elemelerinde A Milli Takım'ın rakipleri belli oldu",
+      "ozet": "Dün akşam Belfast'ta çekilen kurada Türkiye; Slovakya, Azerbaycan ve San Marino ile aynı gruba düştü.",
+      "metin": "EURO 2028 Avrupa Futbol Şampiyonası elemelerinin kura çekimi dün akşam Kuzey İrlanda'nın başkenti Belfast'ta yapıldı. Türkiye, I Grubu'nda Slovakya, Azerbaycan ve San Marino ile eşleşti. Gruba beşinci takım olarak Uluslar Ligi'ndeki Belçika-Almanya eşleşmesinden elenen ekip katılacak. Beş takımlı gruplarda maçlar Mart 2027'de başlayacak ve Kasım 2027'de tamamlanacak. 12 grubun birincileri ile en iyi sekiz grup ikincisi doğrudan finallere katılma hakkı kazanacak. İngiltere, İrlanda, İskoçya ve Galler'in ortaklaşa düzenleyeceği turnuva 9 Haziran-9 Temmuz 2028 tarihleri arasında oynanacak.",
       "kaynaklar": [
-        {"ad": "Çin Hükümeti (gov.cn)", "url": "https://english.www.gov.cn/news/202612/05/content_WS6b13e000c6d00ca5f9a0ec50.html"},
-        {"ad": "China Daily Asia", "url": "https://www.chinadailyasia.com/hk/article/643783"},
-        {"ad": "SpaceNews", "url": "https://spacenews.com/tianwen-2-collects-first-samples-from-tiny-asteroid-kamooalewa/"}
+        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/spor/turkiyenin-euro-2028-elemelerindeki-rakipleri-belli-oldu/4149766"},
+        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/sporarena/canli-a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-kura-cekimi-yapildi-iste-eslesmeler-43403922"},
+        {"ad": "Dünya Gazetesi", "url": "https://www.dunya.com/spor/turkiyenin-euro-2028-elemelerindeki-rakipleri-belli-oldu-haberi-850093"}
       ]
     },
     {
-      "id": "openai-anthropic-sifreleme",
-      "kat": "teknoloji",
-      "baslik": "OpenAI ve Anthropic: Yapay zekâ modellerimiz şifrelemede zayıf noktalar buldu",
-      "ozet": "İki şirket dün ortak bir açıklama yaparak internet trafiğini koruyan bazı şifreleme yöntemlerinde açıklar tespit edildiğini duyurdu.",
-      "metin": "Yapay zekâ şirketleri OpenAI ve Anthropic, dün yayımladıkları ortak açıklamada henüz kullanıma sunulmamış modellerini test ederken bazı şifreleme yöntemlerinde zayıflıklar bulduklarını bildirdi. Şirketlere göre sorun bu yöntemlerin dayandığı matematikten kaynaklanıyor ve iki ekip birbirinden bağımsız olarak aynı sonuca ulaştı. Açıklamada, bulguların kamu için acil bir tehlike oluşturmadığı ve ABD'nin standart kurumu NIST'in kuantum sonrası şifreleme standartlarını etkilemediği vurgulandı. İki şirket bulguları ABD hükümetiyle paylaştı, yöntemlerin ayrıntılarını ise yayımlamayacaklarını açıkladı. Ayrıca kendi sistemlerini kuantum sonrası şifrelemeye geçirme hedeflerini 2027'nin ilk yarısına çektiler.",
-      "kaynaklar": [
-        {"ad": "Engadget", "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"},
-        {"ad": "dijitaliyidir", "url": "https://dijitaliyidir.com/openai-ve-anthropic-dogruladi-sifreleme-aciklarini-yayimlanmamis-yapay-zeka-modelleri-buldu/"},
-        {"ad": "ÇözümPark", "url": "https://www.cozumpark.com/openai-ve-anthropicten-ortak-aciklama-yapay-zeka-interneti-koruyan-sifrelemede-zayifliklar-buldu/"}
-      ]
-    },
-    {
-      "id": "gambiya-secim",
+      "id": "kktc-genel-secim-sonuclari",
       "kat": "gundem",
       "ciddi": true,
-      "baslik": "Gambiya'da halk cumhurbaşkanını seçmek için sandığa gitti",
-      "ozet": "Batı Afrika ülkesi Gambiya'da dün yapılan seçimde yedi aday yarıştı, resmi sonuçların bugün açıklanması bekleniyor.",
-      "metin": "Gambiya'da cumhurbaşkanlığı seçimi dün yapıldı. Yaklaşık 1,1 milyon seçmenin oy kullanabildiği seçimde, üçüncü dönemine aday olan mevcut Cumhurbaşkanı Adama Barrow ile altı rakibi yarıştı. Ülkede oylar, 1960'tan beri kullanılan bir yöntemle, seçmenin tercih ettiği adaya ait kovaya bir bilye atmasıyla veriliyor. Sandıklar yerel saatle 08.00 ile 17.00 arasında açık kaldı ve oylar her sandıkta parti temsilcilerinin önünde elle sayıldı. Bağımsız Seçim Komisyonu'nun resmi sonuçları bugün açıklaması bekleniyor.",
+      "baslik": "KKTC'de erken genel seçimde CTP birinci parti oldu",
+      "ozet": "Kuzey Kıbrıs Türk Cumhuriyeti'nde dün yapılan milletvekili seçiminin kesin olmayan sonuçlarına göre CTP yüzde 40 ile ilk sırada yer aldı.",
+      "metin": "Kuzey Kıbrıs Türk Cumhuriyeti'nde dün erken genel seçim ile yerel seçimler aynı gün yapıldı. Yüksek Seçim Kurulu'nun 998 sandığın tamamı açıldıktan sonra paylaştığı kesin olmayan sonuçlara göre Cumhuriyetçi Türk Partisi (CTP) yüzde 40,18 oyla birinci oldu. Ulusal Birlik Partisi (UBP) yüzde 31,58 ile ikinci sırada yer aldı. 50 sandalyeli mecliste CTP'nin 25, UBP'nin 18, TDP ile YDP'nin üçer, DP'nin ise bir milletvekilliği kazandığı açıklandı. Yaklaşık 227 bin 600 kayıtlı seçmenin bulunduğu seçimde katılım oranı yüzde 71 oldu.",
       "kaynaklar": [
-        {"ad": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls"},
-        {"ad": "Al Jazeera (sandıklar kapandı)", "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term"},
-        {"ad": "The Rio Times", "url": "https://www.riotimesonline.com/gambia-awaits-results-after-peaceful-vote-barrow-third-term/"}
+        {"ad": "Sabah", "url": "https://www.sabah.com.tr/dunya/kktcde-genel-secimin-sonuclari-aciklandi-7717014"},
+        {"ad": "A Haber", "url": "https://www.ahaber.com.tr/dunya/2026/12/07/kktcde-ctp-secimlerden-zaferle-cikti"},
+        {"ad": "Anadolu Ajansı (60 saniyede bugün)", "url": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-06-aralik-2026/4149542"}
       ]
     },
     {
-      "id": "basaksehir-fenerbahce-2-2",
+      "id": "birecik-halep-elektrik-hatti",
+      "kat": "gundem",
+      "baslik": "Birecik-Halep elektrik iletim hattı devreye alındı",
+      "ozet": "Türkiye'den Suriye'ye uzanan 500 megavatlık yeni hat, dün Halep'te düzenlenen törenle çalışmaya başladı.",
+      "metin": "Türkiye ile Suriye arasındaki Birecik-Halep elektrik iletim hattı dün Halep'te yapılan bir törenle hizmete girdi. Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, 500 megavat kapasiteli hattın Suriye'de 1 milyondan fazla hanenin elektrik ihtiyacını doğrudan karşılayabileceğini söyledi. Bakan'ın verdiği bilgiye göre Türkiye'nin Suriye'ye elektrik verme kapasitesi böylece yaklaşık 300 megavattan 800 megavatın üzerine çıkıyor. Törende TEİAŞ ile Suriye Elektrik Şirketi arasında hattın güvenli ve uyumlu işletilmesini düzenleyen bir anlaşma da imzalandı. Programa Suriye Enerji Bakanı Muhammed El-Beşir ve Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin de katıldı.",
+      "kaynaklar": [
+        {"ad": "Haberler.com", "url": "https://www.haberler.com/dunya/birecik-halep-elektrik-hatti-devreye-alindi-1-20497041-haberi/"},
+        {"ad": "Yeni Şafak", "url": "https://www.yenisafak.com/ekonomi/birecikten-halepe-elektrik-4880565"},
+        {"ad": "En Son Dakika (AA gündemi)", "url": "https://www.ensondakika.com.tr/gundem-6-aralik-2026/756022/"}
+      ]
+    },
+    {
+      "id": "gambiya-barrow-yeniden-secildi",
+      "kat": "gundem",
+      "ciddi": true,
+      "baslik": "Gambiya'da Adama Barrow üçüncü kez cumhurbaşkanı seçildi",
+      "ozet": "Gambiya Bağımsız Seçim Komisyonu dün açıkladığı sonuçlarla seçimi Barrow'un yüzde 39 oyla kazandığını duyurdu.",
+      "metin": "Batı Afrika ülkesi Gambiya'da 5 Aralık'ta yapılan cumhurbaşkanlığı seçiminin sonuçları dün açıklandı. Bağımsız Seçim Komisyonu Başkanı Joseph Colley, mevcut Cumhurbaşkanı Adama Barrow'un yüzde 39,25 oyla seçimi kazandığını bildirdi. Ana muhalefet partisi UDP'nin adayı Ousainou Darboe yüzde 34,50 oyla ikinci oldu. Böylece Barrow, ülkeyi üçüncü dönem yönetecek. Seçimde yaklaşık 1,15 milyon kayıtlı seçmen bulunuyordu.",
+      "kaynaklar": [
+        {"ad": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"},
+        {"ad": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition"},
+        {"ad": "GSM Global News", "url": "https://gsmglobalnews.com/article/d20261206-gap1027-gambia1.html"}
+      ]
+    },
+    {
+      "id": "f1-abu-dabi-verstappen-kazandi",
       "kat": "spor",
-      "baslik": "Başakşehir ile Fenerbahçe yenişemedi: 2-2",
-      "ozet": "Süper Lig'in 14. haftasında dün oynanan maçta Fenerbahçe, 87. dakikadaki golle bir puanı kurtardı.",
-      "metin": "Trendyol Süper Lig'in 14. haftasında dün akşam Başakşehir Fatih Terim Stadyumu'nda oynanan maç 2-2 berabere bitti. Fenerbahçe'nin maçın başlarında kazandığı penaltıyı Vedat Muriqi gole çeviremedi. Başakşehir, 30. dakikada Milan Skriniar'ın kendi kalesine attığı golle ilk yarıyı önde kapattı. İkinci yarıda Mason Greenwood skoru eşitledi, Başakşehir yeniden öne geçti ama Dorgeles Nene 87. dakikada attığı golle maçın sonucunu belirledi. Bu beraberlikle Fenerbahçe zirve yarışında puan kaybetmiş oldu.",
+      "baslik": "Formula 1 sezonu Verstappen'in zaferiyle kapandı",
+      "ozet": "Max Verstappen, dün Abu Dabi'de son 10 turda iki rakibini geçerek sezonun son yarışını kazandı.",
+      "metin": "Formula 1'in 2026 sezonunun son yarışı Abu Dabi Grand Prix'si dün Yas Marina Pisti'nde koşuldu. Red Bull pilotu Max Verstappen, bitime 10 tur kala dördüncü sıradayken önce Lando Norris'i, ardından Oscar Piastri'yi geçerek damalı bayrağı ilk sırada gördü. Piastri ikinci, sezonun şampiyonu Kimi Antonelli üçüncü oldu. Pole pozisyonundan başlayan Isack Hadjar ise yarışın başında hasar alınca sekizinci sırada kalabildi. Antonelli pilotlar şampiyonasını 442 puanla bitirirken takımlar şampiyonluğu Mercedes'in oldu. Norris'e pist dışına çıktığı için verilen 5 saniye ceza, McLaren'ın takımlar sıralamasında üçüncülüğü Red Bull'a kaptırmasına yol açtı.",
       "kaynaklar": [
-        {"ad": "Fanatik", "url": "https://www.fanatik.com.tr/fenerbahce/live-4-gollu-macta-kazanan-yok-puanlar-paylasildi-basaksehir-fenerbahce-mac-sonucu-2-2-2647007"},
-        {"ad": "Yeni Şafak", "url": "https://www.yenisafak.com/spor/basaksehir-2-2-fenerbahce-mac-sonucu-ozeti-izle-4880177"},
-        {"ad": "Politikam", "url": "https://www.politikam.com/basaksehir-2-2-fenerbahce-mac-sonucu-5-aralik-2026"}
+        {"ad": "Sky Sports", "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"},
+        {"ad": "RaceFans", "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/"},
+        {"ad": "Formula1.com", "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"}
       ]
     },
     {
-      "id": "f1-abu-dabi-hadjar-pole",
+      "id": "besiktas-samsunspor-6-2",
       "kat": "spor",
-      "baslik": "Sezon finalinde ilk sıra Hadjar'ın: Kariyerinin ilk pole pozisyonu",
-      "ozet": "Red Bull pilotu Isack Hadjar, dün Abu Dabi'deki sıralama turlarında en hızlı derece yaptı.",
-      "metin": "Formula 1'in sezon finali olan Abu Dabi Grand Prix'sinde sıralama turları dün Yas Marina Pisti'nde yapıldı. Red Bull'un genç pilotu Isack Hadjar, 1:23.956'lık turuyla Formula 1 kariyerindeki ilk pole pozisyonunu aldı. Mercedes pilotları Kimi Antonelli ikinci, George Russell üçüncü oldu. Hadjar'ın takım arkadaşı Max Verstappen ise dördüncü sıradan başlayacak. Hadjar, sıralamanın üç bölümünde de en hızlı pilot olarak dikkat çekti.",
+      "baslik": "Beşiktaş'tan gol yağmuru: Samsunspor'a 6-2",
+      "ozet": "Süper Lig'in 14. haftasında dün Fabio Miretti'nin üç golüyle Beşiktaş, Samsunspor'u farklı yendi.",
+      "metin": "Trendyol Süper Lig'in 14. haftasında Beşiktaş dün kendi sahasında Samsunspor'u konuk etti. İlk yarıyı Dusan Vlahovic'in 19. dakikadaki golüyle önde kapatan siyah-beyazlılar, 53. dakikada Mohamed Bayo'nun golüyle eşitliğe yakalandı. Son 20 dakikada ise skor bir anda değişti: Fabio Miretti 70, 83 ve 88. dakikalarda ağları sarsarak hat-trick yaptı, Hyeon Gyu Oh da iki gol attı. Samsunspor'un ikinci golünü yine Bayo kaydetti ve maç 6-2 bitti. Bu galibiyetle puanını 29'a çıkaran Beşiktaş, zirvedeki Galatasaray'la arasındaki farkı altı puanda tuttu.",
       "kaynaklar": [
-        {"ad": "The Race", "url": "https://www.the-race.com/formula-1/isack-hadjar-first-f1-pole-position-abu-dhabi-gp/"},
-        {"ad": "VAVEL", "url": "https://www.vavel.com/en/motorsports/2026/12/05/1282156-f1-abu-dhabi-grand-prix-qualifying-live-yas-marina-pole-position-and-grid-updates.html"}
+        {"ad": "Fanatik", "url": "https://www.fanatik.com.tr/besiktas/live-miretti-hat-trick-yapti-besiktas-zirve-takibini-surdurdu-kartal-samsunsporu-6-golle-maglup-etti-mac-ozeti-2647099"},
+        {"ad": "Yeni Birlik", "url": "https://www.gazetebirlik.com/spor/besiktas-6-2-samsunspor-super-lig-14-hafta-mac-sonucu/1126693"},
+        {"ad": "Haberci TV", "url": "https://www.habercitv.com.tr/super-lig-puan-durumu-6-aralik-2026-galatasaray-1-puan-onde"}
       ]
     },
     {
-      "id": "kadin-hentbol-euro-danimarka",
-      "kat": "spor",
-      "baslik": "Kadınlar Avrupa Hentbol Şampiyonası: Türkiye, Danimarka'ya yenildi",
-      "ozet": "Ev sahibi Türkiye, dün Antalya'da oynadığı ikinci grup maçında güçlü Danimarka'ya 40-16 kaybetti.",
-      "metin": "Türkiye'nin ortak ev sahibi olduğu EHF EURO 2026 Kadınlar Avrupa Hentbol Şampiyonası'nda A Milli Kadın Hentbol Takımı dün sahaya çıktı. C Grubu'ndaki ikinci maçını Antalya Spor Salonu'nda oynayan millî takım, Danimarka karşısında 40-16 mağlup oldu. Turnuvanın en güçlü takımlarından biri olan Danimarka, ilk yarıyı 20-8 önde kapatarak maçı erken koparmıştı. Millî takım, turnuvada grup maçlarına devam edecek.",
-      "kaynaklar": [
-        {"ad": "Yeni Birlik", "url": "https://www.gazetebirlik.com/spor/turkiye-kadinlar-avrupa-hentbol-sampiyonasinda-danimarkaya-40-16-yenildi/1126622"},
-        {"ad": "Kemer Gözcü", "url": "https://www.kemergozcu.com/haber/antalyada-millilere-danimarka-engeli-40-16-33117.html"}
-      ]
-    },
-    {
-      "id": "milli-sinema-gunleri",
-      "kat": "magazin",
-      "baslik": "4. Milli Sinema Günleri başladı, Yılın Sinema Ödülü Murat Çeri'nin",
-      "ozet": "İstanbul'daki Rami Kütüphanesi'nde dün açılan etkinlikte yönetmen Murat Çeri ödülle onurlandırıldı.",
-      "metin": "Uluslararası Sinema Derneği'nin Kültür ve Turizm Bakanlığı desteğiyle düzenlediği 4. Milli Sinema Günleri dün İstanbul'daki Rami Kütüphanesi'nde başladı. Açılışta derneğin Yılın Sinema Ödülü yönetmen Murat Çeri'ye verildi. Konuşmalarda yapay zekânın ve algoritmaların sinemayı nasıl etkileyebileceği öne çıkan konulardan biri oldu. İlk gün Necip Fazıl Kısakürek'in eserlerinden uyarlanan Bir Adam Yaratmak, Reis Bey, Siyah Pelerinli Adam ve Mukaddes Emanet filmleri gösterildi. Etkinlik bugün yönetmen Ahmet Uluçay'ın filmleri ve panellerle sona eriyor.",
-      "kaynaklar": [
-        {"ad": "Türkiye Gazetesi", "url": "https://www.turkiyegazetesi.com.tr/kultur-sanat/4-milli-sinema-gunleri-basladi-yilin-sinema-odulu-murat-ceriye-verildi-1833789"},
-        {"ad": "En Son Dakika (AA)", "url": "https://www.ensondakika.com.tr/rami-kutuphanesi-nde-4-milli-sinema-gunleri-basladi/755617/"},
-        {"ad": "Son Dakika", "url": "https://www.sondakika.com/guncel/haber-4-milli-sinema-gunleri-nde-yilin-sinema-odulu-5-ar-20470747/"}
-      ]
-    },
-    {
-      "id": "cocuk-dunya-toprak-gunu",
+      "id": "cocuk-sarikamis-atli-kizak",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Dün Dünya Toprak Günü'ydü: Ayaklarımızın altındaki hazine",
-      "ozet": "Her yıl 5 Aralık'ta kutlanan bu günde bu yıl toprağın sıkışmaması için neler yapabileceğimiz konuşuldu.",
-      "metin": "Dün, yani 5 Aralık, Dünya Toprak Günü'ydü! Bu özel gün, Birleşmiş Milletler tarafından 2014'ten beri her yıl kutlanıyor. Yediğimiz meyvelerin, sebzelerin ve ekmeğimizin buğdayının büyük kısmı topraktan geliyor. Bu yılın konusu toprağın sıkışmasıydı: Toprak çok sıkışınca bitkilerin kökleri rahatça uzanamıyor, yağmur suyu da içeri süzülemiyor. Toprağı yumuşak ve sağlıklı tutmak, daha fazla yiyecek yetiştirmemize yardım ediyor. Sen de bir saksıya tohum ekip toprağın içindeki minik dünyayı gözlemleyebilir, belki bir solucanla bile tanışabilirsin! 🌱",
+      "baslik": "Sarıkamış'ta atlı kızaklar yola çıktı!",
+      "ozet": "Kars'ın Sarıkamış ilçesinde kar erken yağınca atlı kızakçılar dün misafirlerini karlı ormanlarda gezdirmeye başladı.",
+      "metin": "Kars'ın Sarıkamış ilçesine bu yıl kar erken geldi ve her yer bembeyaz oldu! Kayak merkezinin açılmasıyla birlikte atlı kızakçılar da dün işbaşı yaptı. Atların çektiği kızaklar, ziyaretçileri çam ağaçlarıyla dolu karlı ormanlarda Soğuksu ve Çamaşır Dere gibi güzel yerlere götürüyor. Kızakçılara göre kayak merkezi şimdiden çok kalabalık. Bir kayakçı, atlı kızakların Sarıkamış'ın en sevilen sembolü olduğunu söyledi. Kışın karlı bir yere gidersen, sen de böyle bir kızak gezisiyle ormanı keşfedebilirsin! 🛷❄️",
       "kaynaklar": [
-        {"ad": "FAO", "url": "https://www.fao.org/world-soil-day/en"},
-        {"ad": "Innovation News Network", "url": "https://www.innovationnewsnetwork.com/world-soil-day-2026-tackle-soil-compaction-boost-food-production/75551/"}
+        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/gundem/karsta-atli-kizakcilar-mesaiye-basladi/4149561"},
+        {"ad": "En Son Dakika", "url": "https://www.ensondakika.com.tr/kars-ta-kar-yagisiyla-atli-kizakcilar-mesaiye-basladi/756137/"},
+        {"ad": "Mynet", "url": "https://www.mynet.com/haber/kars-ta-atli-kizakcilar-mesaiye-basladi-110107324064"}
       ]
     }
   ]
