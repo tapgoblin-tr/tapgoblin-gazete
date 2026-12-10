@@ -1,94 +1,102 @@
 {
-  "tarih": "2026-12-07",
+  "tarih": "2026-12-10",
   "baski": "Sabah",
-  "sayi": 3,
+  "sayi": 4,
   "haberler": [
     {
-      "id": "euro-2028-kura-turkiye",
-      "kat": "spor",
+      "id": "asgari-ucret-ilk-toplanti",
+      "kat": "gundem",
       "manset": true,
-      "baslik": "EURO 2028 elemelerinde A Milli Takım'ın rakipleri belli oldu",
-      "ozet": "Dün akşam Belfast'ta çekilen kurada Türkiye; Slovakya, Azerbaycan ve San Marino ile aynı gruba düştü.",
-      "metin": "EURO 2028 Avrupa Futbol Şampiyonası elemelerinin kura çekimi dün akşam Kuzey İrlanda'nın başkenti Belfast'ta yapıldı. Türkiye, I Grubu'nda Slovakya, Azerbaycan ve San Marino ile eşleşti. Gruba beşinci takım olarak Uluslar Ligi'ndeki Belçika-Almanya eşleşmesinden elenen ekip katılacak. Beş takımlı gruplarda maçlar Mart 2027'de başlayacak ve Kasım 2027'de tamamlanacak. 12 grubun birincileri ile en iyi sekiz grup ikincisi doğrudan finallere katılma hakkı kazanacak. İngiltere, İrlanda, İskoçya ve Galler'in ortaklaşa düzenleyeceği turnuva 9 Haziran-9 Temmuz 2028 tarihleri arasında oynanacak.",
+      "baslik": "2027 asgari ücreti için ilk toplantı yapıldı",
+      "ozet": "Asgari Ücret Tespit Komisyonu dün Ankara'da ilk kez toplandı, işçi tarafını temsil eden TÜRK-İŞ ise masaya oturmadı.",
+      "metin": "2027 yılında geçerli olacak asgari ücreti belirleyecek komisyon dün Çalışma ve Sosyal Güvenlik Bakanlığı'nda ilk toplantısını yaptı. Yaklaşık iki saat süren görüşmeye hükümet ve işveren temsilcileri katıldı. TÜRK-İŞ, komisyonun yapısının değişmediğini gerekçe göstererek toplantıya gelmedi ve bakanlığa net 46 bin liralık bir talep içeren yazılı görüşünü iletti. Bakan Vedat Işıkhan, rakam sorulduğunda henüz bir rakamın konuşulmadığını söyledi. Şu anda net asgari ücret 28 bin 75 lira düzeyinde bulunuyor. Komisyonun ikinci toplantısı 15 Aralık Salı günü yapılacak.",
       "kaynaklar": [
-        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/spor/turkiyenin-euro-2028-elemelerindeki-rakipleri-belli-oldu/4149766"},
-        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/sporarena/canli-a-milli-takimin-euro-2028-elemelerindeki-rakipleri-belli-oldu-kura-cekimi-yapildi-iste-eslesmeler-43403922"},
-        {"ad": "Dünya Gazetesi", "url": "https://www.dunya.com/spor/turkiyenin-euro-2028-elemelerindeki-rakipleri-belli-oldu-haberi-850093"}
+        {"ad": "Haberlisin", "url": "https://www.haberlisin.com/asgari-ucrette-ilk-toplanti-yapildi-ikinci-tur-15-aralikta"},
+        {"ad": "Ulusal", "url": "https://www.ulusal.com.tr/ekonomi/asgari-ucret-tespit-komisyonu-ilk-toplantisini-yapti-ikinci-toplanti-tarihi-belli-oldu-15106132"},
+        {"ad": "Medyascope", "url": "https://medyascope.tv/2026/12/09/9-aralik-2026-gunun-en-onemli-haberleri/"}
       ]
     },
     {
-      "id": "kktc-genel-secim-sonuclari",
+      "id": "aym-baskani-muhterem-ince",
       "kat": "gundem",
       "ciddi": true,
-      "baslik": "KKTC'de erken genel seçimde CTP birinci parti oldu",
-      "ozet": "Kuzey Kıbrıs Türk Cumhuriyeti'nde dün yapılan milletvekili seçiminin kesin olmayan sonuçlarına göre CTP yüzde 40 ile ilk sırada yer aldı.",
-      "metin": "Kuzey Kıbrıs Türk Cumhuriyeti'nde dün erken genel seçim ile yerel seçimler aynı gün yapıldı. Yüksek Seçim Kurulu'nun 998 sandığın tamamı açıldıktan sonra paylaştığı kesin olmayan sonuçlara göre Cumhuriyetçi Türk Partisi (CTP) yüzde 40,18 oyla birinci oldu. Ulusal Birlik Partisi (UBP) yüzde 31,58 ile ikinci sırada yer aldı. 50 sandalyeli mecliste CTP'nin 25, UBP'nin 18, TDP ile YDP'nin üçer, DP'nin ise bir milletvekilliği kazandığı açıklandı. Yaklaşık 227 bin 600 kayıtlı seçmenin bulunduğu seçimde katılım oranı yüzde 71 oldu.",
+      "baslik": "Anayasa Mahkemesi'nin yeni başkanı Muhterem İnce oldu",
+      "ozet": "Anayasa Mahkemesi Genel Kurulu dün yaptığı oylamada Muhterem İnce'yi dört yıllığına başkanlığa seçti.",
+      "metin": "Anayasa Mahkemesi Genel Kurulu dün yeni başkanını belirlemek için toplandı. Yapılan oylamada Muhterem İnce 9 oy alarak salt çoğunluğa ulaştı, Yusuf Şevki Hakyemez 3 oy aldı ve 3 oy geçersiz sayıldı. İnce, görev süresi 22 Aralık'ta dolacak olan Kadir Özkaya'nın yerini alacak ve dört yıl boyunca görev yapacak. 1971 Çanakkale doğumlu İnce, uzun yıllar kaymakamlık, valilik ve İçişleri Bakan Yardımcılığı gibi görevlerde bulundu. 2022'de önce Sayıştay üyeliğine, aynı yılın ekim ayında da Anayasa Mahkemesi üyeliğine seçilmişti.",
       "kaynaklar": [
-        {"ad": "Sabah", "url": "https://www.sabah.com.tr/dunya/kktcde-genel-secimin-sonuclari-aciklandi-7717014"},
-        {"ad": "A Haber", "url": "https://www.ahaber.com.tr/dunya/2026/12/07/kktcde-ctp-secimlerden-zaferle-cikti"},
-        {"ad": "Anadolu Ajansı (60 saniyede bugün)", "url": "https://www.aa.com.tr/tr/gundem/60-saniyede-bugun-06-aralik-2026/4149542"}
+        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/gundem/aym-baskanligina-muhterem-incesecildi-43407370"},
+        {"ad": "Medyascope", "url": "https://medyascope.tv/2026/12/09/aymnin-yeni-baskani-muhterem-ince-oldu/"},
+        {"ad": "NTV", "url": "https://www.ntv.com.tr/turkiye/anayasa-mahkemesinin-yeni-baskani-belli-oldu-muhterem-inceden-ilk-mesaj-1754602"}
       ]
     },
     {
-      "id": "birecik-halep-elektrik-hatti",
+      "id": "fed-faiz-artirdi",
       "kat": "gundem",
-      "baslik": "Birecik-Halep elektrik iletim hattı devreye alındı",
-      "ozet": "Türkiye'den Suriye'ye uzanan 500 megavatlık yeni hat, dün Halep'te düzenlenen törenle çalışmaya başladı.",
-      "metin": "Türkiye ile Suriye arasındaki Birecik-Halep elektrik iletim hattı dün Halep'te yapılan bir törenle hizmete girdi. Enerji ve Tabii Kaynaklar Bakanı Alparslan Bayraktar, 500 megavat kapasiteli hattın Suriye'de 1 milyondan fazla hanenin elektrik ihtiyacını doğrudan karşılayabileceğini söyledi. Bakan'ın verdiği bilgiye göre Türkiye'nin Suriye'ye elektrik verme kapasitesi böylece yaklaşık 300 megavattan 800 megavatın üzerine çıkıyor. Törende TEİAŞ ile Suriye Elektrik Şirketi arasında hattın güvenli ve uyumlu işletilmesini düzenleyen bir anlaşma da imzalandı. Programa Suriye Enerji Bakanı Muhammed El-Beşir ve Gaziantep Büyükşehir Belediye Başkanı Fatma Şahin de katıldı.",
+      "baslik": "ABD Merkez Bankası faizi çeyrek puan artırdı",
+      "ozet": "Fed, yılın son toplantısında politika faizini yüzde 4-4,25 aralığına yükseltti.",
+      "metin": "ABD Merkez Bankası (Fed), Türkiye saatiyle dün akşam 2026'nın son faiz kararını açıkladı. Para Politikası Kurulu, politika faizini 25 baz puan artırarak yüzde 4 ile 4,25 aralığına çıkardı. Karar, kuruldaki 12 üyenin tamamının oyuyla alındı. Fed açıklamasında enflasyonun hâlâ yüksek seyrettiğini ve ekonominin güçlü biçimde büyüdüğünü belirtti. Bu artış, Fed'in eylül ayından sonra bu yıl yaptığı ikinci faiz artışı oldu. Bir sonraki toplantı 26-27 Ocak'ta yapılacak.",
       "kaynaklar": [
-        {"ad": "Haberler.com", "url": "https://www.haberler.com/dunya/birecik-halep-elektrik-hatti-devreye-alindi-1-20497041-haberi/"},
-        {"ad": "Yeni Şafak", "url": "https://www.yenisafak.com/ekonomi/birecikten-halepe-elektrik-4880565"},
-        {"ad": "En Son Dakika (AA gündemi)", "url": "https://www.ensondakika.com.tr/gundem-6-aralik-2026/756022/"}
+        {"ad": "Federal Reserve", "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"},
+        {"ad": "Advisor Perspectives", "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026"}
       ]
     },
     {
-      "id": "gambiya-barrow-yeniden-secildi",
+      "id": "tuik-il-bazinda-gsyh-2025",
       "kat": "gundem",
-      "ciddi": true,
-      "baslik": "Gambiya'da Adama Barrow üçüncü kez cumhurbaşkanı seçildi",
-      "ozet": "Gambiya Bağımsız Seçim Komisyonu dün açıkladığı sonuçlarla seçimi Barrow'un yüzde 39 oyla kazandığını duyurdu.",
-      "metin": "Batı Afrika ülkesi Gambiya'da 5 Aralık'ta yapılan cumhurbaşkanlığı seçiminin sonuçları dün açıklandı. Bağımsız Seçim Komisyonu Başkanı Joseph Colley, mevcut Cumhurbaşkanı Adama Barrow'un yüzde 39,25 oyla seçimi kazandığını bildirdi. Ana muhalefet partisi UDP'nin adayı Ousainou Darboe yüzde 34,50 oyla ikinci oldu. Böylece Barrow, ülkeyi üçüncü dönem yönetecek. Seçimde yaklaşık 1,15 milyon kayıtlı seçmen bulunuyordu.",
+      "baslik": "Ekonominin üçte birine yakını İstanbul'dan",
+      "ozet": "TÜİK'in dün açıkladığı 2025 il verilerine göre Türkiye ekonomisinin yüzde 29,2'si İstanbul'da üretildi.",
+      "metin": "Türkiye İstatistik Kurumu (TÜİK), dün illerin 2025 yılına ait gayrisafi yurt içi hasıla verilerini paylaştı. Buna göre ülke ekonomisinden en büyük payı yüzde 29,2 ile İstanbul aldı. İstanbul'u yüzde 10,2 ile Ankara ve yüzde 5,8 ile İzmir izledi. Kişi başına düşen hasılada da İstanbul ilk sırada yer alırken onu Kocaeli ve Ankara takip etti. Bu sıralamada son üç sırada Van, Ağrı ve Şanlıurfa bulundu. Verilere göre yalnızca 11 il Türkiye ortalamasının üzerinde kaldı.",
       "kaynaklar": [
-        {"ad": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/6/the-gambias-incumbent-barrow-re-elected-for-third-presidential-term"},
-        {"ad": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-06/gambia-leader-wins-new-term-in-face-off-against-split-opposition"},
-        {"ad": "GSM Global News", "url": "https://gsmglobalnews.com/article/d20261206-gap1027-gambia1.html"}
+        {"ad": "Haberler.com", "url": "https://www.haberler.com/ekonomi/tuik-in-2025-il-gsyh-verisine-gore-istanbul-toplam-20506883-haberi/"},
+        {"ad": "Milli Nizam", "url": "https://www.millinizam.com/ekonomi/tuik-il-bazinda-gsyh-2025-istanbul-zirvede/49385/"},
+        {"ad": "Alomaliye", "url": "https://www.alomaliye.com/2026/12/09/istanbul-2025-yilinda-turkiye-gsyhsinin-yuzde-29-2sini-olusturdu/"}
       ]
     },
     {
-      "id": "f1-abu-dabi-verstappen-kazandi",
+      "id": "lask-fenerbahce-2-2",
       "kat": "spor",
-      "baslik": "Formula 1 sezonu Verstappen'in zaferiyle kapandı",
-      "ozet": "Max Verstappen, dün Abu Dabi'de son 10 turda iki rakibini geçerek sezonun son yarışını kazandı.",
-      "metin": "Formula 1'in 2026 sezonunun son yarışı Abu Dabi Grand Prix'si dün Yas Marina Pisti'nde koşuldu. Red Bull pilotu Max Verstappen, bitime 10 tur kala dördüncü sıradayken önce Lando Norris'i, ardından Oscar Piastri'yi geçerek damalı bayrağı ilk sırada gördü. Piastri ikinci, sezonun şampiyonu Kimi Antonelli üçüncü oldu. Pole pozisyonundan başlayan Isack Hadjar ise yarışın başında hasar alınca sekizinci sırada kalabildi. Antonelli pilotlar şampiyonasını 442 puanla bitirirken takımlar şampiyonluğu Mercedes'in oldu. Norris'e pist dışına çıktığı için verilen 5 saniye ceza, McLaren'ın takımlar sıralamasında üçüncülüğü Red Bull'a kaptırmasına yol açtı.",
+      "baslik": "Fenerbahçe, Avusturya'dan bir puanla dönüyor",
+      "ozet": "Şampiyonlar Ligi'nin 6. haftasında Fenerbahçe dün LASK deplasmanında iki kez öne geçtiği maçta 2-2 berabere kaldı.",
+      "metin": "UEFA Şampiyonlar Ligi'nin 6. haftasında Fenerbahçe dün akşam Avusturya'nın Linz kentinde LASK ile karşılaştı. Sarı-lacivertliler 26. dakikada Matteo Guendouzi'nin uzaktan çektiği ve savunmadan seken şutla öne geçti. LASK, 58. dakikada Samuel Adeniran'ın golüyle skoru eşitledi. Mason Greenwood 76. dakikada Fenerbahçe'yi yeniden öne taşısa da oyuna sonradan giren Christoph Lang 83. dakikada maçın son golünü attı. Bu sonuçla Fenerbahçe puanını 9'a, LASK ise 7'ye yükseltti.",
       "kaynaklar": [
-        {"ad": "Sky Sports", "url": "https://www.skysports.com/f1/news/13620685/abu-dhabi-gp-max-verstappen-wins-thrilling-2026-formula-1-season-finale-from-oscar-piastri-and-kimi-antonelli"},
-        {"ad": "RaceFans", "url": "https://www.racefans.net/2026/12/06/2026-abu-dhabi-grand-prix-race-result-and-final-championship-points/"},
-        {"ad": "Formula1.com", "url": "https://www.formula1.com/en/latest/article/verstappen-storms-to-sensational-victory-over-piastri-in-abu-dhabi-thriller.4tjWMYdxUNZVi4Rh1DttkW"}
+        {"ad": "Cumhuriyet", "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-lask-ile-yenisemedi-lask-2-2-fenerbahce-2563509"},
+        {"ad": "Haberler.com", "url": "https://www.haberler.com/spor/fenerbahce-sampiyonlar-ligi-6-haftasinda-lask-ile-20510030-haberi/"},
+        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/sporarena/live-lask-linz-2-2-fenerbahce-mac-ozeti-sampiyonlar-ligi-43407220"}
       ]
     },
     {
-      "id": "besiktas-samsunspor-6-2",
+      "id": "arsenal-real-madrid-2-4",
       "kat": "spor",
-      "baslik": "Beşiktaş'tan gol yağmuru: Samsunspor'a 6-2",
-      "ozet": "Süper Lig'in 14. haftasında dün Fabio Miretti'nin üç golüyle Beşiktaş, Samsunspor'u farklı yendi.",
-      "metin": "Trendyol Süper Lig'in 14. haftasında Beşiktaş dün kendi sahasında Samsunspor'u konuk etti. İlk yarıyı Dusan Vlahovic'in 19. dakikadaki golüyle önde kapatan siyah-beyazlılar, 53. dakikada Mohamed Bayo'nun golüyle eşitliğe yakalandı. Son 20 dakikada ise skor bir anda değişti: Fabio Miretti 70, 83 ve 88. dakikalarda ağları sarsarak hat-trick yaptı, Hyeon Gyu Oh da iki gol attı. Samsunspor'un ikinci golünü yine Bayo kaydetti ve maç 6-2 bitti. Bu galibiyetle puanını 29'a çıkaran Beşiktaş, zirvedeki Galatasaray'la arasındaki farkı altı puanda tuttu.",
+      "baslik": "Real Madrid, Londra'da Arsenal'i 4-2 yendi",
+      "ozet": "Şampiyonlar Ligi'nde dün gecenin dev maçında Kylian Mbappe'nin iki golüyle Real Madrid, Arsenal'i deplasmanda mağlup etti.",
+      "metin": "Şampiyonlar Ligi'nde dün akşam Emirates Stadı'nda Arsenal ile Real Madrid karşılaştı. Maçın altı golünün tamamı ilk yarıda geldi. Real Madrid adına Kylian Mbappe 2. ve 19. dakikalarda, Yan Diomande 4. dakikada, Jude Bellingham ise ilk yarının uzatma dakikalarında gol attı. Arsenal'in gollerini Martin Ødegaard ve Viktor Gyökeres kaydetti. Bu yenilgiyle galibiyet hasreti altı maça çıkan Arsenal sıralamada dokuzuncu basamağa geriledi ve ilk sekize girmek için son iki maçını beklemek zorunda kaldı.",
       "kaynaklar": [
-        {"ad": "Fanatik", "url": "https://www.fanatik.com.tr/besiktas/live-miretti-hat-trick-yapti-besiktas-zirve-takibini-surdurdu-kartal-samsunsporu-6-golle-maglup-etti-mac-ozeti-2647099"},
-        {"ad": "Yeni Birlik", "url": "https://www.gazetebirlik.com/spor/besiktas-6-2-samsunspor-super-lig-14-hafta-mac-sonucu/1126693"},
-        {"ad": "Haberci TV", "url": "https://www.habercitv.com.tr/super-lig-puan-durumu-6-aralik-2026-galatasaray-1-puan-onde"}
+        {"ad": "Sky Sports", "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696"},
+        {"ad": "ESPN", "url": "https://www.espn.com/soccer/report/_/gameId/401915367"},
+        {"ad": "Bursa Saati", "url": "https://www.bursasaati.com.tr/sampiyonlar-ligi-9-aralik-mac-sonuclari-ve-skorlari"}
       ]
     },
     {
-      "id": "cocuk-sarikamis-atli-kizak",
+      "id": "ab-mahkemesi-meta-reklam",
+      "kat": "teknoloji",
+      "baslik": "AB mahkemesi, Meta'nın kişisel veri itirazını reddetti",
+      "ozet": "AB Genel Mahkemesi dün, Meta'nın Facebook ve Instagram kullanıcılarının verileriyle hedefli reklam yapmasını kısıtlayan kararı onadı.",
+      "metin": "Lüksemburg'daki AB Genel Mahkemesi dün Meta'nın Avrupa Veri Koruma Kurulu'na karşı açtığı davayı reddetti. Kurul, 2023'te aldığı acil kararla Meta'nın Facebook ve Instagram kullanıcılarının kişisel verilerini izin almadan davranışsal reklamlarda kullanmasını Avrupa Ekonomik Alanı genelinde kısıtlamıştı. Mahkeme, kişiselleştirilmiş reklamın bu hizmetleri sunmak için zorunlu olmadığına hükmetti. Kararın Facebook ve Instagram'daki tüm reklamları yasaklamadığı, yalnızca verilerin hangi yasal gerekçeyle kullanılabileceğini ilgilendirdiği belirtildi. Meta, karardan memnun olmadığını ve itiraz seçeneklerini inceleyeceğini açıkladı.",
+      "kaynaklar": [
+        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/en/europe/eu-court-upholds-ban-on-metas-targeted-advertising-practices/4153075"},
+        {"ad": "Business Upturn", "url": "https://businessupturn.com/usa/business/meta-loses-eu-court-battle-over-facebook-and-instagram-user-data-used-for-targeted-advertising/"}
+      ]
+    },
+    {
+      "id": "cocuk-kar-tatili",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Sarıkamış'ta atlı kızaklar yola çıktı!",
-      "ozet": "Kars'ın Sarıkamış ilçesinde kar erken yağınca atlı kızakçılar dün misafirlerini karlı ormanlarda gezdirmeye başladı.",
-      "metin": "Kars'ın Sarıkamış ilçesine bu yıl kar erken geldi ve her yer bembeyaz oldu! Kayak merkezinin açılmasıyla birlikte atlı kızakçılar da dün işbaşı yaptı. Atların çektiği kızaklar, ziyaretçileri çam ağaçlarıyla dolu karlı ormanlarda Soğuksu ve Çamaşır Dere gibi güzel yerlere götürüyor. Kızakçılara göre kayak merkezi şimdiden çok kalabalık. Bir kayakçı, atlı kızakların Sarıkamış'ın en sevilen sembolü olduğunu söyledi. Kışın karlı bir yere gidersen, sen de böyle bir kızak gezisiyle ormanı keşfedebilirsin! 🛷❄️",
+      "baslik": "Kar yağdı, birçok ilde okullar tatil oldu!",
+      "ozet": "Dün Kars, Ağrı, Bitlis, Ardahan ve Aksaray başta olmak üzere pek çok yerde kar nedeniyle okullara ara verildi.",
+      "metin": "Dün sabah Türkiye'nin pek çok yerinde çocukları güzel bir sürpriz bekliyordu: kar tatili! Yoğun kar ve buzlanma yüzünden Kars, Ağrı, Bitlis, Ardahan ve Aksaray'da tüm okullar bir gün tatil edildi. Ordu, Giresun, Rize ve Erzurum'un bazı ilçelerinde de öğrenciler derse gitmek yerine evde kaldı. Valilikler, yollar kaygan olduğu için çocukların güvende kalmasını istedi. Kar tatilinde sıcak giyinip kardan adam yapmayı ve sonra evde sıcacık bir içecekle ısınmayı unutma! ☃️❄️",
       "kaynaklar": [
-        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/gundem/karsta-atli-kizakcilar-mesaiye-basladi/4149561"},
-        {"ad": "En Son Dakika", "url": "https://www.ensondakika.com.tr/kars-ta-kar-yagisiyla-atli-kizakcilar-mesaiye-basladi/756137/"},
-        {"ad": "Mynet", "url": "https://www.mynet.com/haber/kars-ta-atli-kizakcilar-mesaiye-basladi-110107324064"}
+        {"ad": "Sözcü", "url": "https://www.sozcu.com.tr/turkiye-de-9-aralik-2026-hangi-illerde-okullar-tatil-edildi-p387905"},
+        {"ad": "İnternet Haber", "url": "https://www.internethaber.com/valilikler-duyurdu-9-aralik-carsamba-4-ilde-okullar-tatil-edildi-2471487h.htm"}
       ]
     }
   ]
