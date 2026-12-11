@@ -1,102 +1,91 @@
 {
-  "tarih": "2026-12-10",
+  "tarih": "2026-12-11",
   "baski": "Sabah",
-  "sayi": 4,
+  "sayi": 5,
   "haberler": [
     {
-      "id": "asgari-ucret-ilk-toplanti",
+      "id": "tcmb-faiz-sabit",
       "kat": "gundem",
       "manset": true,
-      "baslik": "2027 asgari ücreti için ilk toplantı yapıldı",
-      "ozet": "Asgari Ücret Tespit Komisyonu dün Ankara'da ilk kez toplandı, işçi tarafını temsil eden TÜRK-İŞ ise masaya oturmadı.",
-      "metin": "2027 yılında geçerli olacak asgari ücreti belirleyecek komisyon dün Çalışma ve Sosyal Güvenlik Bakanlığı'nda ilk toplantısını yaptı. Yaklaşık iki saat süren görüşmeye hükümet ve işveren temsilcileri katıldı. TÜRK-İŞ, komisyonun yapısının değişmediğini gerekçe göstererek toplantıya gelmedi ve bakanlığa net 46 bin liralık bir talep içeren yazılı görüşünü iletti. Bakan Vedat Işıkhan, rakam sorulduğunda henüz bir rakamın konuşulmadığını söyledi. Şu anda net asgari ücret 28 bin 75 lira düzeyinde bulunuyor. Komisyonun ikinci toplantısı 15 Aralık Salı günü yapılacak.",
+      "baslik": "Merkez Bankası yılın son kararında faizi değiştirmedi",
+      "ozet": "Türkiye Cumhuriyet Merkez Bankası dün politika faizini yüzde 36'da sabit tuttu.",
+      "metin": "Merkez Bankası'nın Para Politikası Kurulu 2026'nın son toplantısını dün yaptı ve bir hafta vadeli repo faizini yüzde 36'da bıraktı. Gecelik borç verme faizi yüzde 39, gecelik borçlanma faizi ise yüzde 34,5 olarak korundu. Kurul açıklamasında enflasyonun ana eğiliminin gerilediğine, ancak jeopolitik gerginliklerin fiyatlar üzerinde risk oluşturmaya devam ettiğine dikkat çekti. Enflasyon görünümü belirgin biçimde bozulursa para politikasının yeniden sıkılaştırılabileceği de belirtildi. Kararın ekonomistlerin büyük çoğunluğunun beklentisiyle uyumlu olduğu bildirildi. Banka ekim ayındaki toplantısında faizi bir puan indirerek yüzde 36'ya çekmişti.",
       "kaynaklar": [
-        {"ad": "Haberlisin", "url": "https://www.haberlisin.com/asgari-ucrette-ilk-toplanti-yapildi-ikinci-tur-15-aralikta"},
-        {"ad": "Ulusal", "url": "https://www.ulusal.com.tr/ekonomi/asgari-ucret-tespit-komisyonu-ilk-toplantisini-yapti-ikinci-toplanti-tarihi-belli-oldu-15106132"},
-        {"ad": "Medyascope", "url": "https://medyascope.tv/2026/12/09/9-aralik-2026-gunun-en-onemli-haberleri/"}
+        {"ad": "Forbes Türkiye", "url": "https://www.forbes.com.tr/ekonomi/merkez-bankasi-yilin-son-toplantisinda-politika-faizini-yuzde-36-da-sabit-tuttu"},
+        {"ad": "Diken", "url": "https://www.diken.com.tr/merkez-bankasi-faizi-sabit-birakti-5/"},
+        {"ad": "BirGün", "url": "https://www.birgun.net/haber/merkez-bankasi-faiz-karari-tcmb-aralik-2026-faiz-orani-ne-oldu-piyasalari-nasil-etkileyecek-751273"}
       ]
     },
     {
-      "id": "aym-baskani-muhterem-ince",
+      "id": "ahmet-turk-sofya-alagas-goreve-iade",
       "kat": "gundem",
       "ciddi": true,
-      "baslik": "Anayasa Mahkemesi'nin yeni başkanı Muhterem İnce oldu",
-      "ozet": "Anayasa Mahkemesi Genel Kurulu dün yaptığı oylamada Muhterem İnce'yi dört yıllığına başkanlığa seçti.",
-      "metin": "Anayasa Mahkemesi Genel Kurulu dün yeni başkanını belirlemek için toplandı. Yapılan oylamada Muhterem İnce 9 oy alarak salt çoğunluğa ulaştı, Yusuf Şevki Hakyemez 3 oy aldı ve 3 oy geçersiz sayıldı. İnce, görev süresi 22 Aralık'ta dolacak olan Kadir Özkaya'nın yerini alacak ve dört yıl boyunca görev yapacak. 1971 Çanakkale doğumlu İnce, uzun yıllar kaymakamlık, valilik ve İçişleri Bakan Yardımcılığı gibi görevlerde bulundu. 2022'de önce Sayıştay üyeliğine, aynı yılın ekim ayında da Anayasa Mahkemesi üyeliğine seçilmişti.",
+      "baslik": "Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
+      "ozet": "İçişleri Bakanlığı dün Mardin ve Siirt belediye başkanları hakkındaki görevden uzaklaştırma kararlarını kaldırdı.",
+      "metin": "İçişleri Bakanlığı dün Mardin Büyükşehir Belediye Başkanı Ahmet Türk ile Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine dönmesine karar verdi. Bakanlık kararını, görevden uzaklaştırmaların düzenli aralıklarla yeniden değerlendirilmesini öngören Belediye Kanunu'nun 47. maddesine dayandırdı. Ahmet Türk Kasım 2024'te, Sofya Alağaş ise Ocak 2025'te görevden uzaklaştırılmıştı. Karar iki başkana tebliğ edildi. Başkanların bugün saat 10.00'da yeniden görevlerine başlaması bekleniyor.",
       "kaynaklar": [
-        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/gundem/aym-baskanligina-muhterem-incesecildi-43407370"},
-        {"ad": "Medyascope", "url": "https://medyascope.tv/2026/12/09/aymnin-yeni-baskani-muhterem-ince-oldu/"},
-        {"ad": "NTV", "url": "https://www.ntv.com.tr/turkiye/anayasa-mahkemesinin-yeni-baskani-belli-oldu-muhterem-inceden-ilk-mesaj-1754602"}
+        {"ad": "Türkiye Ajansı", "url": "https://www.turkiyeajansi.com/haber/icisleri-bakanligindan-mardin-ve-siirt-icin-goreve-iade-karari-622995"},
+        {"ad": "Artı Gerçek", "url": "https://artigercek.com/politika/ahmet-turke-goreve-iade-karari-teblig-edildi-yarin-goreve-baslayacaklar-353688h"},
+        {"ad": "Medyascope", "url": "https://medyascope.tv/2026/12/10/10-aralik-2026-gunun-en-onemli-haberleri/"}
       ]
     },
     {
-      "id": "fed-faiz-artirdi",
-      "kat": "gundem",
-      "baslik": "ABD Merkez Bankası faizi çeyrek puan artırdı",
-      "ozet": "Fed, yılın son toplantısında politika faizini yüzde 4-4,25 aralığına yükseltti.",
-      "metin": "ABD Merkez Bankası (Fed), Türkiye saatiyle dün akşam 2026'nın son faiz kararını açıkladı. Para Politikası Kurulu, politika faizini 25 baz puan artırarak yüzde 4 ile 4,25 aralığına çıkardı. Karar, kuruldaki 12 üyenin tamamının oyuyla alındı. Fed açıklamasında enflasyonun hâlâ yüksek seyrettiğini ve ekonominin güçlü biçimde büyüdüğünü belirtti. Bu artış, Fed'in eylül ayından sonra bu yıl yaptığı ikinci faiz artışı oldu. Bir sonraki toplantı 26-27 Ocak'ta yapılacak.",
-      "kaynaklar": [
-        {"ad": "Federal Reserve", "url": "https://www.federalreserve.gov/monetarypolicy/files/monetary20261209a1.pdf"},
-        {"ad": "Advisor Perspectives", "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/09/feds-interest-rate-decision-december-9-2026"}
-      ]
-    },
-    {
-      "id": "tuik-il-bazinda-gsyh-2025",
-      "kat": "gundem",
-      "baslik": "Ekonominin üçte birine yakını İstanbul'dan",
-      "ozet": "TÜİK'in dün açıkladığı 2025 il verilerine göre Türkiye ekonomisinin yüzde 29,2'si İstanbul'da üretildi.",
-      "metin": "Türkiye İstatistik Kurumu (TÜİK), dün illerin 2025 yılına ait gayrisafi yurt içi hasıla verilerini paylaştı. Buna göre ülke ekonomisinden en büyük payı yüzde 29,2 ile İstanbul aldı. İstanbul'u yüzde 10,2 ile Ankara ve yüzde 5,8 ile İzmir izledi. Kişi başına düşen hasılada da İstanbul ilk sırada yer alırken onu Kocaeli ve Ankara takip etti. Bu sıralamada son üç sırada Van, Ağrı ve Şanlıurfa bulundu. Verilere göre yalnızca 11 il Türkiye ortalamasının üzerinde kaldı.",
-      "kaynaklar": [
-        {"ad": "Haberler.com", "url": "https://www.haberler.com/ekonomi/tuik-in-2025-il-gsyh-verisine-gore-istanbul-toplam-20506883-haberi/"},
-        {"ad": "Milli Nizam", "url": "https://www.millinizam.com/ekonomi/tuik-il-bazinda-gsyh-2025-istanbul-zirvede/49385/"},
-        {"ad": "Alomaliye", "url": "https://www.alomaliye.com/2026/12/09/istanbul-2025-yilinda-turkiye-gsyhsinin-yuzde-29-2sini-olusturdu/"}
-      ]
-    },
-    {
-      "id": "lask-fenerbahce-2-2",
+      "id": "leverkusen-besiktas-4-0",
       "kat": "spor",
-      "baslik": "Fenerbahçe, Avusturya'dan bir puanla dönüyor",
-      "ozet": "Şampiyonlar Ligi'nin 6. haftasında Fenerbahçe dün LASK deplasmanında iki kez öne geçtiği maçta 2-2 berabere kaldı.",
-      "metin": "UEFA Şampiyonlar Ligi'nin 6. haftasında Fenerbahçe dün akşam Avusturya'nın Linz kentinde LASK ile karşılaştı. Sarı-lacivertliler 26. dakikada Matteo Guendouzi'nin uzaktan çektiği ve savunmadan seken şutla öne geçti. LASK, 58. dakikada Samuel Adeniran'ın golüyle skoru eşitledi. Mason Greenwood 76. dakikada Fenerbahçe'yi yeniden öne taşısa da oyuna sonradan giren Christoph Lang 83. dakikada maçın son golünü attı. Bu sonuçla Fenerbahçe puanını 9'a, LASK ise 7'ye yükseltti.",
+      "baslik": "Beşiktaş, Leverkusen deplasmanında 4-0 yenildi",
+      "ozet": "Avrupa Ligi'nin 6. haftasında Beşiktaş dün akşam Almanya'da Bayer Leverkusen'e farklı mağlup oldu.",
+      "metin": "UEFA Avrupa Ligi'nin 6. haftasında Beşiktaş dün akşam BayArena'da Bayer Leverkusen'in konuğu oldu. Ev sahibi takım 18. dakikada Afonso Moreira'nın golüyle öne geçti. Kofane 55. dakikada farkı ikiye çıkardı. Maçın son bölümünde Quansah önce 86. dakikada, ardından uzatma dakikalarında iki gol daha atarak skoru 4-0'a getirdi. Bu sonuçla Leverkusen puanını 15'e yükseltirken Beşiktaş 10 puanda kaldı.",
       "kaynaklar": [
-        {"ad": "Cumhuriyet", "url": "https://www.cumhuriyet.com.tr/spor/fenerbahce-lask-ile-yenisemedi-lask-2-2-fenerbahce-2563509"},
-        {"ad": "Haberler.com", "url": "https://www.haberler.com/spor/fenerbahce-sampiyonlar-ligi-6-haftasinda-lask-ile-20510030-haberi/"},
-        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/sporarena/live-lask-linz-2-2-fenerbahce-mac-ozeti-sampiyonlar-ligi-43407220"}
+        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/sporarena/bayer-leverkusen-4-0-besiktas-uefa-avrupa-ligi-maci-ozeti-43408565"},
+        {"ad": "Türkgün", "url": "https://www.turkgun.com/futbol/besiktas-uefa-avrupa-liginde-bayer-leverkusen-deplasmanindan-eli-bos-dondu/425045"},
+        {"ad": "Akşam", "url": "https://www.aksam.com.tr/spor/mac-sonucu-bayer-leverkusen-4-0-besiktas/haber-1721468"}
       ]
     },
     {
-      "id": "arsenal-real-madrid-2-4",
+      "id": "trabzonspor-jablonec-2-0",
       "kat": "spor",
-      "baslik": "Real Madrid, Londra'da Arsenal'i 4-2 yendi",
-      "ozet": "Şampiyonlar Ligi'nde dün gecenin dev maçında Kylian Mbappe'nin iki golüyle Real Madrid, Arsenal'i deplasmanda mağlup etti.",
-      "metin": "Şampiyonlar Ligi'nde dün akşam Emirates Stadı'nda Arsenal ile Real Madrid karşılaştı. Maçın altı golünün tamamı ilk yarıda geldi. Real Madrid adına Kylian Mbappe 2. ve 19. dakikalarda, Yan Diomande 4. dakikada, Jude Bellingham ise ilk yarının uzatma dakikalarında gol attı. Arsenal'in gollerini Martin Ødegaard ve Viktor Gyökeres kaydetti. Bu yenilgiyle galibiyet hasreti altı maça çıkan Arsenal sıralamada dokuzuncu basamağa geriledi ve ilk sekize girmek için son iki maçını beklemek zorunda kaldı.",
+      "baslik": "Trabzonspor, Jablonec'i 2-0 yenerek puanını 12'ye çıkardı",
+      "ozet": "Konferans Ligi'nde Trabzonspor dün Papara Park'ta Çek ekibi Jablonec'i iki golle geçti.",
+      "metin": "UEFA Konferans Ligi'nde Trabzonspor dün kendi sahasında Çekya'nın Jablonec takımını ağırladı. Bordo-mavililer 34. dakikada köşe vuruşundan gelen topu kafayla ağlara gönderen Paul Onuachu ile öne geçti. Maçın uzatma dakikalarında kazanılan penaltıyı Fabinho gole çevirdi ve skor 2-0 oldu. Bu galibiyetle Trabzonspor beş maçta dördüncü galibiyetini aldı ve puanını 12'ye yükseltti. Jablonec ise 5 puanda kaldı.",
       "kaynaklar": [
-        {"ad": "Sky Sports", "url": "https://www.skysports.com/football/arsenal-vs-real-madrid/report/577696"},
-        {"ad": "ESPN", "url": "https://www.espn.com/soccer/report/_/gameId/401915367"},
-        {"ad": "Bursa Saati", "url": "https://www.bursasaati.com.tr/sampiyonlar-ligi-9-aralik-mac-sonuclari-ve-skorlari"}
+        {"ad": "NTV Spor", "url": "https://www.ntvspor.net/futbol/galeri-trabzonspor-jabloneci-2-golle-gecti-5-macta-4-galibiyet-434557"},
+        {"ad": "Habertürk", "url": "https://www.haberturk.com/spor/trabzonspor-jablonec-mac-sonucu-iste-ts-jablonec-maci-ozeti-ve-golleri-uefa-konferans-ligi-3933833"},
+        {"ad": "Türkiye Today", "url": "https://www.turkiyetoday.com/sports/trabzonspor-beat-jablonec-2-0-in-conference-league-at-papara-park-3234275"}
       ]
     },
     {
-      "id": "ab-mahkemesi-meta-reklam",
+      "id": "getty-stability-temyiz",
       "kat": "teknoloji",
-      "baslik": "AB mahkemesi, Meta'nın kişisel veri itirazını reddetti",
-      "ozet": "AB Genel Mahkemesi dün, Meta'nın Facebook ve Instagram kullanıcılarının verileriyle hedefli reklam yapmasını kısıtlayan kararı onadı.",
-      "metin": "Lüksemburg'daki AB Genel Mahkemesi dün Meta'nın Avrupa Veri Koruma Kurulu'na karşı açtığı davayı reddetti. Kurul, 2023'te aldığı acil kararla Meta'nın Facebook ve Instagram kullanıcılarının kişisel verilerini izin almadan davranışsal reklamlarda kullanmasını Avrupa Ekonomik Alanı genelinde kısıtlamıştı. Mahkeme, kişiselleştirilmiş reklamın bu hizmetleri sunmak için zorunlu olmadığına hükmetti. Kararın Facebook ve Instagram'daki tüm reklamları yasaklamadığı, yalnızca verilerin hangi yasal gerekçeyle kullanılabileceğini ilgilendirdiği belirtildi. Meta, karardan memnun olmadığını ve itiraz seçeneklerini inceleyeceğini açıkladı.",
+      "baslik": "Getty Images, yapay zekâ davasında temyizi kaybetti",
+      "ozet": "Londra'daki İstinaf Mahkemesi dün Getty Images'ın Stability AI'a karşı yaptığı itirazı oybirliğiyle reddetti.",
+      "metin": "İngiltere ve Galler İstinaf Mahkemesi dün görsel ajansı Getty Images ile yapay zekâ şirketi Stability AI arasındaki telif davasında kararını açıkladı. Mahkeme, Stable Diffusion modelinin Getty'nin fotoğraflarının kopyalarını barındırmadığını, bu yüzden ihlal eden bir kopya sayılamayacağını belirtti. Kararda, Getty'nin dayandığı ithalat ve dağıtım kurallarının yalnızca fiziksel nesneleri kapsadığı da vurgulandı. Böylece Kasım 2025'teki ilk derece mahkemesi kararı onanmış oldu. Yapay zekâyı telifli eserlerle eğitmenin lisans gerektirip gerektirmediği sorusu ise bu davada yanıtlanmadı. Getty'nin ABD'deki ayrı davası sürüyor.",
       "kaynaklar": [
-        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/en/europe/eu-court-upholds-ban-on-metas-targeted-advertising-practices/4153075"},
-        {"ad": "Business Upturn", "url": "https://businessupturn.com/usa/business/meta-loses-eu-court-battle-over-facebook-and-instagram-user-data-used-for-targeted-advertising/"}
+        {"ad": "The Next Web", "url": "https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion"},
+        {"ad": "Unite.AI", "url": "https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/"},
+        {"ad": "Dijital İyidir", "url": "https://dijitaliyidir.com/gunun-ozeti-10-aralik/"}
       ]
     },
     {
-      "id": "cocuk-kar-tatili",
+      "id": "nobel-odul-toreni-2026",
+      "kat": "bilim",
+      "baslik": "2026 Nobel Ödülleri sahiplerine verildi",
+      "ozet": "Stockholm ve Oslo'da dün düzenlenen törenlerle bu yılın Nobel Ödülleri kazananlarına takdim edildi.",
+      "metin": "Nobel Ödülleri, her yıl olduğu gibi Alfred Nobel'in ölüm yıl dönümü olan 10 Aralık'ta, yani dün sahiplerine verildi. Stockholm Konser Evi'ndeki törende ödülleri İsveç Kralı 16. Carl Gustaf takdim etti. Fizik ödülünü Francis Halzen, kimya ödülünü Henri B. Kagan ile Kenso Soai, tıp ödülünü ise Karl Deisseroth, Peter Hegemann ve Georg Nagel aldı. Ekonomi ödülü Robert E. Hall ile Michael Woodford'a, edebiyat ödülü de Kanadalı şair Anne Carson'a verildi. Barış ödülü ise Oslo'daki törende Güney Afrikalı hukukçu Navi Pillay'a sunuldu.",
+      "kaynaklar": [
+        {"ad": "Ensonhaber", "url": "https://www.ensonhaber.com/2026-nobel-odulleri-sahiplerini-buldu-h1590093"},
+        {"ad": "Giynik Gazetesi", "url": "https://giynikgazetesi.com/2026-nobel-odulleri-sahiplerini-buldu-oduller-stockholmde-takdim-edildi/"}
+      ]
+    },
+    {
+      "id": "cocuk-kar-tatili-10-aralik",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Kar yağdı, birçok ilde okullar tatil oldu!",
-      "ozet": "Dün Kars, Ağrı, Bitlis, Ardahan ve Aksaray başta olmak üzere pek çok yerde kar nedeniyle okullara ara verildi.",
-      "metin": "Dün sabah Türkiye'nin pek çok yerinde çocukları güzel bir sürpriz bekliyordu: kar tatili! Yoğun kar ve buzlanma yüzünden Kars, Ağrı, Bitlis, Ardahan ve Aksaray'da tüm okullar bir gün tatil edildi. Ordu, Giresun, Rize ve Erzurum'un bazı ilçelerinde de öğrenciler derse gitmek yerine evde kaldı. Valilikler, yollar kaygan olduğu için çocukların güvende kalmasını istedi. Kar tatilinde sıcak giyinip kardan adam yapmayı ve sonra evde sıcacık bir içecekle ısınmayı unutma! ☃️❄️",
+      "baslik": "Kar yine geldi, bazı ilçelerde okullar tatil oldu!",
+      "ozet": "Dün Van, Karabük ve Bolu'nun bazı ilçelerinde öğrenciler kar yüzünden okula gitmedi.",
+      "metin": "Kar taneleri dün de pek çok çocuğun yüzünü güldürdü! Van'ın Saray, Çatak, Özalp ve Gevaş gibi ilçelerinde okullar bir günlüğüne tatil edildi. Karabük'te Safranbolu, Eflani ve Ovacık'ta, Bolu'da ise Gerede, Mengen ve Yeniçağa'da da öğrenciler derse ara verdi. Yetkililer, yollar karla kaplı olduğu için çocukların evde güvende kalmasını istedi. Dışarı çıkarsan bereni, eldivenini ve atkını unutma; kardan adamına da güzel bir isim bul! ⛄",
       "kaynaklar": [
-        {"ad": "Sözcü", "url": "https://www.sozcu.com.tr/turkiye-de-9-aralik-2026-hangi-illerde-okullar-tatil-edildi-p387905"},
-        {"ad": "İnternet Haber", "url": "https://www.internethaber.com/valilikler-duyurdu-9-aralik-carsamba-4-ilde-okullar-tatil-edildi-2471487h.htm"}
+        {"ad": "Milli Gazete", "url": "https://www.milligazete.com.tr/10-aralik-2026-kar-tatili-olan-il-ve-ilcelerin-listesi-1"},
+        {"ad": "Politikam", "url": "https://www.politikam.com/10-aralik-2026-persembe-yarin-okullar-tatil-mi-kar-tatili-olan-iller-ilceler"}
       ]
     }
   ]
