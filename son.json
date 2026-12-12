@@ -1,91 +1,102 @@
 {
-  "tarih": "2026-12-11",
+  "tarih": "2026-12-12",
   "baski": "Sabah",
-  "sayi": 5,
+  "sayi": 6,
   "haberler": [
     {
-      "id": "tcmb-faiz-sabit",
+      "id": "ukrayna-bayram-ateskesi",
       "kat": "gundem",
       "manset": true,
-      "baslik": "Merkez Bankası yılın son kararında faizi değiştirmedi",
-      "ozet": "Türkiye Cumhuriyet Merkez Bankası dün politika faizini yüzde 36'da sabit tuttu.",
-      "metin": "Merkez Bankası'nın Para Politikası Kurulu 2026'nın son toplantısını dün yaptı ve bir hafta vadeli repo faizini yüzde 36'da bıraktı. Gecelik borç verme faizi yüzde 39, gecelik borçlanma faizi ise yüzde 34,5 olarak korundu. Kurul açıklamasında enflasyonun ana eğiliminin gerilediğine, ancak jeopolitik gerginliklerin fiyatlar üzerinde risk oluşturmaya devam ettiğine dikkat çekti. Enflasyon görünümü belirgin biçimde bozulursa para politikasının yeniden sıkılaştırılabileceği de belirtildi. Kararın ekonomistlerin büyük çoğunluğunun beklentisiyle uyumlu olduğu bildirildi. Banka ekim ayındaki toplantısında faizi bir puan indirerek yüzde 36'ya çekmişti.",
-      "kaynaklar": [
-        {"ad": "Forbes Türkiye", "url": "https://www.forbes.com.tr/ekonomi/merkez-bankasi-yilin-son-toplantisinda-politika-faizini-yuzde-36-da-sabit-tuttu"},
-        {"ad": "Diken", "url": "https://www.diken.com.tr/merkez-bankasi-faizi-sabit-birakti-5/"},
-        {"ad": "BirGün", "url": "https://www.birgun.net/haber/merkez-bankasi-faiz-karari-tcmb-aralik-2026-faiz-orani-ne-oldu-piyasalari-nasil-etkileyecek-751273"}
-      ]
-    },
-    {
-      "id": "ahmet-turk-sofya-alagas-goreve-iade",
-      "kat": "gundem",
       "ciddi": true,
-      "baslik": "Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
-      "ozet": "İçişleri Bakanlığı dün Mardin ve Siirt belediye başkanları hakkındaki görevden uzaklaştırma kararlarını kaldırdı.",
-      "metin": "İçişleri Bakanlığı dün Mardin Büyükşehir Belediye Başkanı Ahmet Türk ile Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine dönmesine karar verdi. Bakanlık kararını, görevden uzaklaştırmaların düzenli aralıklarla yeniden değerlendirilmesini öngören Belediye Kanunu'nun 47. maddesine dayandırdı. Ahmet Türk Kasım 2024'te, Sofya Alağaş ise Ocak 2025'te görevden uzaklaştırılmıştı. Karar iki başkana tebliğ edildi. Başkanların bugün saat 10.00'da yeniden görevlerine başlaması bekleniyor.",
+      "baslik": "Trump: Putin, Ukrayna'da bayram ateşkesine onay verdi",
+      "ozet": "ABD Başkanı Donald Trump dün, Rusya Devlet Başkanı Vladimir Putin ile yaptığı görüşmenin ardından yılbaşı ve Ortodoks Noeli dönemlerinde iki kısa ateşkes konusunda uzlaşıldığını duyurdu.",
+      "metin": "Donald Trump dün Vladimir Putin ile yaklaşık 45 dakikalık bir telefon görüşmesi yaptı. Trump'ın açıklamasına göre ateşkeslerden ilki 31 Aralık ile 2 Ocak, ikincisi ise 6 ile 8 Ocak arasında uygulanacak. Trump, 24-26 Aralık tarihlerini kapsayan üçüncü bir dönemin de iki tarafça değerlendirildiğini söyledi. Ayrıca her iki ülkeden 1.702'şer kişi olmak üzere toplam 3.404 esirin bayramlardan önce takas edileceğini açıkladı. Kremlin danışmanı Yuri Uşakov, Putin'in iki kısa süreli ateşkesi kabul ettiğini doğruladı. Ukrayna Devlet Başkanı Volodimir Zelenskiy de üç zaman dilimini desteklediğini ve ayrıntıların ekipler tarafından çalışılacağını bildirdi.",
       "kaynaklar": [
-        {"ad": "Türkiye Ajansı", "url": "https://www.turkiyeajansi.com/haber/icisleri-bakanligindan-mardin-ve-siirt-icin-goreve-iade-karari-622995"},
-        {"ad": "Artı Gerçek", "url": "https://artigercek.com/politika/ahmet-turke-goreve-iade-karari-teblig-edildi-yarin-goreve-baslayacaklar-353688h"},
-        {"ad": "Medyascope", "url": "https://medyascope.tv/2026/12/10/10-aralik-2026-gunun-en-onemli-haberleri/"}
+        {"ad": "Axios", "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays"},
+        {"ad": "Khaleej Times", "url": "https://www.khaleejtimes.com/world/trump-putin-holiday-ceasefire-russia-ukraine-prisoner-exchange"},
+        {"ad": "Business Standard", "url": "https://business-standard.com/amp/world-news/putin-zelenskyy-back-trump-holiday-ceasefire-proposal-after-calls-126121200115_1.html"}
       ]
     },
     {
-      "id": "leverkusen-besiktas-4-0",
+      "id": "cari-denge-ekim-fazla",
+      "kat": "gundem",
+      "baslik": "Cari denge ekimde 1 milyar dolar fazla verdi",
+      "ozet": "Merkez Bankası'nın dün açıkladığı verilere göre cari işlemler hesabı ekim ayında 1 milyar 43 milyon dolar fazla verdi.",
+      "metin": "Türkiye Cumhuriyet Merkez Bankası ekim ayına ait ödemeler dengesi rakamlarını dün paylaştı. Buna göre cari işlemler hesabı 1 milyar 43 milyon dolarlık fazla verdi ve böylece üst üste dördüncü ay artıda kaldı. Altın ve enerji kalemleri çıkarıldığında fazla 8 milyar 151 milyon dolara ulaştı. Hizmetler kaleminden net 8,5 milyar dolar giriş olurken bunun yaklaşık 5,9 milyar doları seyahat gelirlerinden geldi. Dış ticaret açığı ise 5 milyar 220 milyon dolar olarak hesaplandı. Son 12 aylık cari açık 38,4 milyar dolara geriledi.",
+      "kaynaklar": [
+        {"ad": "Forbes Türkiye", "url": "https://www.forbes.com.tr/ekonomi/tcmb-acikladi-ekimde-cari-fazla-1-milyar-43-milyon-dolar-oldu"},
+        {"ad": "CNBC-e", "url": "https://www.cnbce.com/veriler/cari-dengede-ust-uste-4-fazla-merkez-bankasi-ekim-verisini-duyurdu-h43801"}
+      ]
+    },
+    {
+      "id": "corum-amedspor-0-4",
       "kat": "spor",
-      "baslik": "Beşiktaş, Leverkusen deplasmanında 4-0 yenildi",
-      "ozet": "Avrupa Ligi'nin 6. haftasında Beşiktaş dün akşam Almanya'da Bayer Leverkusen'e farklı mağlup oldu.",
-      "metin": "UEFA Avrupa Ligi'nin 6. haftasında Beşiktaş dün akşam BayArena'da Bayer Leverkusen'in konuğu oldu. Ev sahibi takım 18. dakikada Afonso Moreira'nın golüyle öne geçti. Kofane 55. dakikada farkı ikiye çıkardı. Maçın son bölümünde Quansah önce 86. dakikada, ardından uzatma dakikalarında iki gol daha atarak skoru 4-0'a getirdi. Bu sonuçla Leverkusen puanını 15'e yükseltirken Beşiktaş 10 puanda kaldı.",
+      "baslik": "Amedspor, Çorum deplasmanından 4 golle döndü",
+      "ozet": "Süper Lig'in 15. haftasını açan maçta Amedspor dün Çorum FK'yı 4-0 mağlup etti.",
+      "metin": "Süper Lig'de 15. hafta dün akşam Çorum Şehir Stadyumu'ndaki karşılaşmayla başladı. Amedspor 18. dakikada Çağlar Söyüncü'nün kendi kalesine attığı golle öne geçti. Gift Orban 39. ve 51. dakikalarda iki kez fileleri havalandırdı. Skoru 63. dakikada Samuel Ballet belirledi. Çorum FK'da Jesus Ramirez ilk yarının uzatma dakikalarında doğrudan kırmızı kartla oyun dışında kaldı. Bu sonuçla Amedspor puanını 30'a yükseltirken Çorum FK 16 puanda kaldı.",
       "kaynaklar": [
-        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/sporarena/bayer-leverkusen-4-0-besiktas-uefa-avrupa-ligi-maci-ozeti-43408565"},
-        {"ad": "Türkgün", "url": "https://www.turkgun.com/futbol/besiktas-uefa-avrupa-liginde-bayer-leverkusen-deplasmanindan-eli-bos-dondu/425045"},
-        {"ad": "Akşam", "url": "https://www.aksam.com.tr/spor/mac-sonucu-bayer-leverkusen-4-0-besiktas/haber-1721468"}
+        {"ad": "Sabah", "url": "https://www.sabah.com.tr/spor/futbol/2026/12/11/amedspor-corum-fk-deplasmaninda-farkli-kazandi"},
+        {"ad": "Akşam", "url": "https://www.aksam.com.tr/spor/amedspordan-corum-deplasmaninda-4-gollu-rahat-galibiyet/haber-1721723"},
+        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/sporarena/canli-anlatim-corum-fk-amed-sportif-faaliyetler-super-lig-maci-43409949"}
       ]
     },
     {
-      "id": "trabzonspor-jablonec-2-0",
+      "id": "dubai-besiktas-fuzul-103-82",
       "kat": "spor",
-      "baslik": "Trabzonspor, Jablonec'i 2-0 yenerek puanını 12'ye çıkardı",
-      "ozet": "Konferans Ligi'nde Trabzonspor dün Papara Park'ta Çek ekibi Jablonec'i iki golle geçti.",
-      "metin": "UEFA Konferans Ligi'nde Trabzonspor dün kendi sahasında Çekya'nın Jablonec takımını ağırladı. Bordo-mavililer 34. dakikada köşe vuruşundan gelen topu kafayla ağlara gönderen Paul Onuachu ile öne geçti. Maçın uzatma dakikalarında kazanılan penaltıyı Fabinho gole çevirdi ve skor 2-0 oldu. Bu galibiyetle Trabzonspor beş maçta dördüncü galibiyetini aldı ve puanını 12'ye yükseltti. Jablonec ise 5 puanda kaldı.",
+      "baslik": "Beşiktaş Fuzul, Dubai'de 103-82 kaybetti",
+      "ozet": "EuroLeague'in 16. haftasında Beşiktaş Fuzul dün deplasmanda Dubai Basketbol'a yenildi.",
+      "metin": "EuroLeague'de 16. hafta mücadelesinde Beşiktaş Fuzul dün Dubai Basketbol'un konuğu oldu. Ev sahibi ekip ilk çeyreği 25-16, ilk yarıyı ise 50-35 önde tamamladı. Dubai üçüncü çeyreğin sonunda farkı 19 sayıya çıkardı ve maçı 103-82 kazandı. Beşiktaş'ta Jeffries 16 sayıyla takımının en skoreri oldu. Siyah-beyazlılar bu sonuçla üst üste dördüncü, sezon genelinde ise onuncu yenilgisini aldı.",
       "kaynaklar": [
-        {"ad": "NTV Spor", "url": "https://www.ntvspor.net/futbol/galeri-trabzonspor-jabloneci-2-golle-gecti-5-macta-4-galibiyet-434557"},
-        {"ad": "Habertürk", "url": "https://www.haberturk.com/spor/trabzonspor-jablonec-mac-sonucu-iste-ts-jablonec-maci-ozeti-ve-golleri-uefa-konferans-ligi-3933833"},
-        {"ad": "Türkiye Today", "url": "https://www.turkiyetoday.com/sports/trabzonspor-beat-jablonec-2-0-in-conference-league-at-papara-park-3234275"}
+        {"ad": "NTV Spor", "url": "https://www.ntvspor.net/basketbol/galeri-besiktas-fuzul-dubai-deplasmaninda-kayip-ust-uste-4-yenilgi-434612"},
+        {"ad": "A Spor", "url": "https://www.aspor.com.tr/basketbol/2026/12/11/besiktas-fuzul-deplasmanda-dubai-basketbola-farkli-maglup-oldu-iste-macin-ozeti"}
       ]
     },
     {
-      "id": "getty-stability-temyiz",
+      "id": "bilge-turkce-dil-modeli",
       "kat": "teknoloji",
-      "baslik": "Getty Images, yapay zekâ davasında temyizi kaybetti",
-      "ozet": "Londra'daki İstinaf Mahkemesi dün Getty Images'ın Stability AI'a karşı yaptığı itirazı oybirliğiyle reddetti.",
-      "metin": "İngiltere ve Galler İstinaf Mahkemesi dün görsel ajansı Getty Images ile yapay zekâ şirketi Stability AI arasındaki telif davasında kararını açıkladı. Mahkeme, Stable Diffusion modelinin Getty'nin fotoğraflarının kopyalarını barındırmadığını, bu yüzden ihlal eden bir kopya sayılamayacağını belirtti. Kararda, Getty'nin dayandığı ithalat ve dağıtım kurallarının yalnızca fiziksel nesneleri kapsadığı da vurgulandı. Böylece Kasım 2025'teki ilk derece mahkemesi kararı onanmış oldu. Yapay zekâyı telifli eserlerle eğitmenin lisans gerektirip gerektirmediği sorusu ise bu davada yanıtlanmadı. Getty'nin ABD'deki ayrı davası sürüyor.",
+      "baslik": "Türkçe yapay zekâ modeli BİLGE kullanıma açıldı",
+      "ozet": "TÜBİTAK BİLGEM'in geliştirdiği Türkçe büyük dil modeli BİLGE dün kurumların ve geliştiricilerin erişimine sunuldu.",
+      "metin": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, BİLGE Türkçe Dil Modeli'nin dün öğle saatlerinde kullanıma açıldığını duyurdu. BİLGE bir sohbet sitesi olarak değil, indirilip kurumların kendi sunucularında çalıştırılabilen açık ağırlıklı bir model ailesi olarak yayımlandı. Ailede Türkçeye özel bir sözcük bölücüyle sıfırdan eğitilen 1 milyar ve 9 milyar parametreli iki model bulunuyor. Bunlara ek olarak İngilizce ile Türkçe arasında iki yönlü çeviri yapan 27 milyar parametreli bir model de sunuldu. Modelin kamu, savunma, finans ve sağlık gibi alanlarda hassas verilerin yurt dışına çıkmadan işlenmesine yardımcı olması hedefleniyor. Daha yüksek kapasiteli bir sürümün 13 Haziran 2027'de yayımlanması planlanıyor.",
       "kaynaklar": [
-        {"ad": "The Next Web", "url": "https://thenextweb.com/news/getty-images-stability-ai-uk-appeal-stable-diffusion"},
-        {"ad": "Unite.AI", "url": "https://www.unite.ai/getty-images-loses-uk-copyright-appeal-over-model-weights/"},
-        {"ad": "Dijital İyidir", "url": "https://dijitaliyidir.com/gunun-ozeti-10-aralik/"}
+        {"ad": "Milli Gazete", "url": "https://www.milligazete.com.tr/turkiyenin-yapay-zekasi-bilge-kullanima-sunuldu-bakan-kacir-yeni-model-icin-tarih-verdi"},
+        {"ad": "Haberler.com", "url": "https://www.haberler.com/politika/bakan-kacir-bilge-turkce-dil-modeli-ni-kritik-20515375-haberi/"}
       ]
     },
     {
-      "id": "nobel-odul-toreni-2026",
+      "id": "spacex-nrol-53-firlatma",
       "kat": "bilim",
-      "baslik": "2026 Nobel Ödülleri sahiplerine verildi",
-      "ozet": "Stockholm ve Oslo'da dün düzenlenen törenlerle bu yılın Nobel Ödülleri kazananlarına takdim edildi.",
-      "metin": "Nobel Ödülleri, her yıl olduğu gibi Alfred Nobel'in ölüm yıl dönümü olan 10 Aralık'ta, yani dün sahiplerine verildi. Stockholm Konser Evi'ndeki törende ödülleri İsveç Kralı 16. Carl Gustaf takdim etti. Fizik ödülünü Francis Halzen, kimya ödülünü Henri B. Kagan ile Kenso Soai, tıp ödülünü ise Karl Deisseroth, Peter Hegemann ve Georg Nagel aldı. Ekonomi ödülü Robert E. Hall ile Michael Woodford'a, edebiyat ödülü de Kanadalı şair Anne Carson'a verildi. Barış ödülü ise Oslo'daki törende Güney Afrikalı hukukçu Navi Pillay'a sunuldu.",
+      "baslik": "Falcon 9 roketi 15. uçuşunu tamamlayıp yeniden yere kondu",
+      "ozet": "SpaceX dün Kaliforniya'dan ABD Ulusal Keşif Ofisi'ne ait gizli bir yükü uzaya taşıdı ve roketin ilk kademesini fırlatma alanına geri indirdi.",
+      "metin": "SpaceX, NROL-53 adlı görevi dün Türkiye saatiyle 17.00 sularında Kaliforniya'daki Vandenberg Uzay Kuvvetleri Üssü'nden başlattı. Falcon 9 roketi, ABD Ulusal Keşif Ofisi'ne ait ve ayrıntıları açıklanmayan bir yükü yörüngeye taşıdı. Bir gün önceki deneme, yasak bölgeye giren bir tekne nedeniyle son dakikada ertelenmişti. Roketin B1097 kodlu ilk kademesi 15. uçuşunu yaptı ve kalkıştan yaklaşık sekiz dakika sonra üsteki iniş alanına dikey olarak kondu. Bu fırlatma SpaceX'in 2026'daki 129. Falcon 9 uçuşu oldu.",
       "kaynaklar": [
-        {"ad": "Ensonhaber", "url": "https://www.ensonhaber.com/2026-nobel-odulleri-sahiplerini-buldu-h1590093"},
-        {"ad": "Giynik Gazetesi", "url": "https://giynikgazetesi.com/2026-nobel-odulleri-sahiplerini-buldu-oduller-stockholmde-takdim-edildi/"}
+        {"ad": "Space.com (Yahoo)", "url": "https://www.yahoo.com/news/us/articles/spacex-launches-mysterious-us-spy-142120602.html"},
+        {"ad": "TeslaNorth", "url": "https://teslanorth.com/2026/12/11/spacex-nrol-53-launch-falcon-9-booster-landing/"},
+        {"ad": "Space Launch Schedule", "url": "https://www.spacelaunchschedule.com/launch/falcon-9-block-5-nrol-53/"}
       ]
     },
     {
-      "id": "cocuk-kar-tatili-10-aralik",
+      "id": "maymun-punch-oldu",
+      "kat": "magazin",
+      "ciddi": true,
+      "baslik": "Peluş orangutanıyla ünlenen maymun Punch hayatını kaybetti",
+      "ozet": "Japonya'daki Ichikawa Hayvanat Bahçesi, oyuncak orangutanına sarılan görüntüleriyle dünyada tanınan yavru makak Punch'ın dün öldüğünü duyurdu.",
+      "metin": "Tokyo yakınlarındaki Ichikawa Hayvanat Bahçesi'nde yaşayan Japon makağı Punch, dün öğle saatlerinde bahçenin hayvan hastanesinde öldü. Doğduğunda annesi tarafından kabul edilmeyen Punch'a bakıcıları turuncu bir peluş orangutan vermişti. Yavru maymunun oyuncağını yanından ayırmadığı görüntüler sosyal medyada büyük ilgi görmüş ve onu bahçenin en sevilen sakinlerinden biri yapmıştı. Punch'ın birkaç gündür bir bağırsak enfeksiyonu nedeniyle tedavi gördüğü bildirildi. Ölüm nedeninin kesinleşmesi için incelemelerin sürdüğü açıklandı.",
+      "kaynaklar": [
+        {"ad": "ABC News (Avustralya)", "url": "https://www.abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490"},
+        {"ad": "PinkNews", "url": "https://www.thepinknews.com/2026/12/11/punch-macaque-dies-2026/"},
+        {"ad": "Fox News", "url": "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1"}
+      ]
+    },
+    {
+      "id": "cocuk-ankara-kar-tatili",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Kar yine geldi, bazı ilçelerde okullar tatil oldu!",
-      "ozet": "Dün Van, Karabük ve Bolu'nun bazı ilçelerinde öğrenciler kar yüzünden okula gitmedi.",
-      "metin": "Kar taneleri dün de pek çok çocuğun yüzünü güldürdü! Van'ın Saray, Çatak, Özalp ve Gevaş gibi ilçelerinde okullar bir günlüğüne tatil edildi. Karabük'te Safranbolu, Eflani ve Ovacık'ta, Bolu'da ise Gerede, Mengen ve Yeniçağa'da da öğrenciler derse ara verdi. Yetkililer, yollar karla kaplı olduğu için çocukların evde güvende kalmasını istedi. Dışarı çıkarsan bereni, eldivenini ve atkını unutma; kardan adamına da güzel bir isim bul! ⛄",
+      "baslik": "Ankara'da çocuklara kar tatili sürprizi!",
+      "ozet": "Ankara'daki okullar dün beklenen yoğun kar yağışı nedeniyle bir gün tatil edildi.",
+      "metin": "Başkent Ankara'da öğrenciler dün okula gitmek yerine evde kaldı! Ankara Valiliği, kar ve buzlanma beklendiği için kentteki tüm okullarda derslere bir gün ara verdi. Tatil, anaokulları, kreşler ve kurslar için de geçerli oldu. Yetkililer, yollar kayganlaşabileceği için herkesin güvende kalmasını istedi. Karla oynarken sıkı giyinmeyi, eldiven ve bere takmayı unutma; sonra da sıcak bir içecekle ısınmaya ne dersin? ☃️",
       "kaynaklar": [
-        {"ad": "Milli Gazete", "url": "https://www.milligazete.com.tr/10-aralik-2026-kar-tatili-olan-il-ve-ilcelerin-listesi-1"},
-        {"ad": "Politikam", "url": "https://www.politikam.com/10-aralik-2026-persembe-yarin-okullar-tatil-mi-kar-tatili-olan-iller-ilceler"}
+        {"ad": "Cumhuriyet", "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-ankara-valiligi-duyurdu-okullara-1-gunluk-kar-molasi-geldi-2563838"},
+        {"ad": "BHA", "url": "https://www.bha.net.tr/ankara/ankarada-egitime-1-gun-ara-verildi-valilikten-kar-tatili-aciklamasi/471407"}
       ]
     }
   ]
