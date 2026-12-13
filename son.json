@@ -1,102 +1,89 @@
 {
-  "tarih": "2026-12-12",
+  "tarih": "2026-12-13",
   "baski": "Sabah",
-  "sayi": 6,
+  "sayi": 7,
   "haberler": [
     {
-      "id": "ukrayna-bayram-ateskesi",
+      "id": "haydarpasa-13-yil-sonra-tren",
       "kat": "gundem",
       "manset": true,
-      "ciddi": true,
-      "baslik": "Trump: Putin, Ukrayna'da bayram ateşkesine onay verdi",
-      "ozet": "ABD Başkanı Donald Trump dün, Rusya Devlet Başkanı Vladimir Putin ile yaptığı görüşmenin ardından yılbaşı ve Ortodoks Noeli dönemlerinde iki kısa ateşkes konusunda uzlaşıldığını duyurdu.",
-      "metin": "Donald Trump dün Vladimir Putin ile yaklaşık 45 dakikalık bir telefon görüşmesi yaptı. Trump'ın açıklamasına göre ateşkeslerden ilki 31 Aralık ile 2 Ocak, ikincisi ise 6 ile 8 Ocak arasında uygulanacak. Trump, 24-26 Aralık tarihlerini kapsayan üçüncü bir dönemin de iki tarafça değerlendirildiğini söyledi. Ayrıca her iki ülkeden 1.702'şer kişi olmak üzere toplam 3.404 esirin bayramlardan önce takas edileceğini açıkladı. Kremlin danışmanı Yuri Uşakov, Putin'in iki kısa süreli ateşkesi kabul ettiğini doğruladı. Ukrayna Devlet Başkanı Volodimir Zelenskiy de üç zaman dilimini desteklediğini ve ayrıntıların ekipler tarafından çalışılacağını bildirdi.",
+      "baslik": "Haydarpaşa Garı'na 13 yıl aradan sonra yeniden tren girdi",
+      "ozet": "İstanbul'un tarihi Haydarpaşa Garı'nda dün, Söğütlüçeşme'den gelen yerli hızlı tren setiyle ilk test sürüşü yapıldı.",
+      "metin": "Kadıköy'deki Haydarpaşa Garı dün uzun bir sessizliğin ardından yeniden tren sesine kavuştu. Söğütlüçeşme Garı'ndan yola çıkan yerli ve milli hızlı tren seti, gara kadar ilk deneme yolculuğunu tamamladı. Test sürüşüne Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu ile Kültür ve Turizm Bakanı Mehmet Nuri Ersoy da katıldı. Uraloğlu, çalışmalar bittiğinde garın şehirlerarası ve uluslararası seferlere yeniden ev sahipliği yapacağını söyledi, ancak bir başlangıç tarihi vermedi. Temeli 1906'da atılan ve 1908'de hizmete giren gar binası, 2010'daki yangında çatısı çöktükten sonra kapsamlı bir restorasyondan geçmişti.",
       "kaynaklar": [
-        {"ad": "Axios", "url": "https://www.axios.com/2026/12/11/trump-putin-ukraine-ceasefire-holidays"},
-        {"ad": "Khaleej Times", "url": "https://www.khaleejtimes.com/world/trump-putin-holiday-ceasefire-russia-ukraine-prisoner-exchange"},
-        {"ad": "Business Standard", "url": "https://business-standard.com/amp/world-news/putin-zelenskyy-back-trump-holiday-ceasefire-proposal-after-calls-126121200115_1.html"}
+        {"ad": "Haberler.com", "url": "https://www.haberler.com/ekonomi/bakan-uraloglu-haydarpasa-gari-na-gerceklestirilen-20519143-haberi/"},
+        {"ad": "CNBC-e", "url": "https://www.cnbce.com/haberler/haydarpasa-garinda-13-yil-sonra-tarihi-gun-seferler-icin-geri-sayim-h43891"},
+        {"ad": "NTV", "url": "https://www.ntv.com.tr/turkiye/galeri-haydarpasa-garinda-13-yil-sonra-ilk-tren-sesi-1755179"}
       ]
     },
     {
-      "id": "cari-denge-ekim-fazla",
+      "id": "dogal-gaz-destegi-yuzde-160",
       "kat": "gundem",
-      "baslik": "Cari denge ekimde 1 milyar dolar fazla verdi",
-      "ozet": "Merkez Bankası'nın dün açıkladığı verilere göre cari işlemler hesabı ekim ayında 1 milyar 43 milyon dolar fazla verdi.",
-      "metin": "Türkiye Cumhuriyet Merkez Bankası ekim ayına ait ödemeler dengesi rakamlarını dün paylaştı. Buna göre cari işlemler hesabı 1 milyar 43 milyon dolarlık fazla verdi ve böylece üst üste dördüncü ay artıda kaldı. Altın ve enerji kalemleri çıkarıldığında fazla 8 milyar 151 milyon dolara ulaştı. Hizmetler kaleminden net 8,5 milyar dolar giriş olurken bunun yaklaşık 5,9 milyar doları seyahat gelirlerinden geldi. Dış ticaret açığı ise 5 milyar 220 milyon dolar olarak hesaplandı. Son 12 aylık cari açık 38,4 milyar dolara geriledi.",
+      "baslik": "Doğal gaz tüketim desteği yüzde 160 artırıldı",
+      "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş dün, ihtiyaç sahibi hanelere verilen aylık doğal gaz desteğinin yüzde 160 yükseltildiğini açıkladı.",
+      "metin": "Bakan Göktaş, Düzenli Doğal Gaz Tüketim Desteği'ndeki artışı dün yaptığı yazılı açıklamayla duyurdu. Yeni düzenlemeyle aylık destek tutarı en az 490 lira, en fazla 1.140 lira oldu. Destek için 2026'da 1,2 milyar lira ayrılmışken 2027 için 3,9 milyar liralık bir bütçe planlanıyor. Bakanlık, gelecek yıl yaklaşık 600 bin hak sahibine ulaşmayı hedefliyor. Başvurular e-Devlet üzerinden ya da il ve ilçelerdeki Sosyal Yardımlaşma ve Dayanışma Vakıfları aracılığıyla yapılabiliyor.",
       "kaynaklar": [
-        {"ad": "Forbes Türkiye", "url": "https://www.forbes.com.tr/ekonomi/tcmb-acikladi-ekimde-cari-fazla-1-milyar-43-milyon-dolar-oldu"},
-        {"ad": "CNBC-e", "url": "https://www.cnbce.com/veriler/cari-dengede-ust-uste-4-fazla-merkez-bankasi-ekim-verisini-duyurdu-h43801"}
+        {"ad": "Sabah", "url": "https://www.sabah.com.tr/ekonomi/milyonlari-ilgilendiriyor-bakan-goktas-acikladi-dogal-gaz-destegine-yuzde-160-artis-iste-yeni-tutarlar-7720599"},
+        {"ad": "Takvim", "url": "https://www.takvim.com.tr/ekonomi/2026/12/12/dogal-gaz-tuketim-destegine-yuzde-160-zam"},
+        {"ad": "Dünya", "url": "https://www.dunya.com/enerji/dogal-gaz-destegi-yuzde-160-artirildi-zamli-tutarlar-aciklandi-iste-yeni-destek-tutarlari-ve-basvuru-yollari-haberi-850753"}
       ]
     },
     {
-      "id": "corum-amedspor-0-4",
+      "id": "eyupspor-galatasaray-0-4",
       "kat": "spor",
-      "baslik": "Amedspor, Çorum deplasmanından 4 golle döndü",
-      "ozet": "Süper Lig'in 15. haftasını açan maçta Amedspor dün Çorum FK'yı 4-0 mağlup etti.",
-      "metin": "Süper Lig'de 15. hafta dün akşam Çorum Şehir Stadyumu'ndaki karşılaşmayla başladı. Amedspor 18. dakikada Çağlar Söyüncü'nün kendi kalesine attığı golle öne geçti. Gift Orban 39. ve 51. dakikalarda iki kez fileleri havalandırdı. Skoru 63. dakikada Samuel Ballet belirledi. Çorum FK'da Jesus Ramirez ilk yarının uzatma dakikalarında doğrudan kırmızı kartla oyun dışında kaldı. Bu sonuçla Amedspor puanını 30'a yükseltirken Çorum FK 16 puanda kaldı.",
+      "baslik": "Galatasaray, Eyüpspor deplasmanında 4 golle kazandı",
+      "ozet": "Süper Lig'in 15. haftasında Galatasaray dün akşam Eyüpspor'u 4-0 yendi.",
+      "metin": "Galatasaray, dün Recep Tayyip Erdoğan Stadyumu'nda oynanan karşılaşmada Eyüpspor'un konuğu oldu. Sarı-kırmızılılar 17. dakikada Aleksey Batrakov'un golüyle öne geçti. İlk yarının ortasında Eren Elmalı ve Gabriel Sara iki dakika arayla fileleri sarsınca skor kısa sürede 3-0'a ulaştı. Eyüpspor'un 78. dakikada Deniz Gül ile bulduğu gol VAR incelemesinin ardından geçersiz sayıldı. Maçın son golünü 83. dakikada Renato Nhaga kaydetti.",
       "kaynaklar": [
-        {"ad": "Sabah", "url": "https://www.sabah.com.tr/spor/futbol/2026/12/11/amedspor-corum-fk-deplasmaninda-farkli-kazandi"},
-        {"ad": "Akşam", "url": "https://www.aksam.com.tr/spor/amedspordan-corum-deplasmaninda-4-gollu-rahat-galibiyet/haber-1721723"},
-        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/sporarena/canli-anlatim-corum-fk-amed-sportif-faaliyetler-super-lig-maci-43409949"}
+        {"ad": "Haber.com", "url": "https://www.haber.com/spor/super-lig-eyupspor-0-galatasaray-4-mac-sonucu-12-aralik-2026-36676"},
+        {"ad": "FotMob", "url": "https://www.fotmob.com/tr/matches/eyupspor-vs-galatasaray/1gt58y"}
       ]
     },
     {
-      "id": "dubai-besiktas-fuzul-103-82",
+      "id": "eczacibasi-dunya-finalinde",
       "kat": "spor",
-      "baslik": "Beşiktaş Fuzul, Dubai'de 103-82 kaybetti",
-      "ozet": "EuroLeague'in 16. haftasında Beşiktaş Fuzul dün deplasmanda Dubai Basketbol'a yenildi.",
-      "metin": "EuroLeague'de 16. hafta mücadelesinde Beşiktaş Fuzul dün Dubai Basketbol'un konuğu oldu. Ev sahibi ekip ilk çeyreği 25-16, ilk yarıyı ise 50-35 önde tamamladı. Dubai üçüncü çeyreğin sonunda farkı 19 sayıya çıkardı ve maçı 103-82 kazandı. Beşiktaş'ta Jeffries 16 sayıyla takımının en skoreri oldu. Siyah-beyazlılar bu sonuçla üst üste dördüncü, sezon genelinde ise onuncu yenilgisini aldı.",
+      "baslik": "Eczacıbaşı Peron, Kulüpler Dünya Şampiyonası'nda finalde",
+      "ozet": "Eczacıbaşı Peron İstanbul dün gece Brezilya'da oynanan yarı finalde SESI Volei Bauru'yu 3-1 yenerek finale yükseldi.",
+      "metin": "FIVB Kadınlar Kulüpler Dünya Şampiyonası'nın yarı finali dün Türkiye saatiyle 22.00'de São Paulo'da başladı. Eczacıbaşı Peron ilk seti 25-23 kaybederek maça geride başladı. Turuncu-beyazlılar sonraki üç seti 25-22, 25-18 ve 25-12 kazanarak karşılaşmayı 3-1 bitirdi. Yaprak Erkek ile Ekaterina Antropova 20'şer sayıyla takımlarının galibiyetinde öne çıktı. Eczacıbaşı'nın finaldeki rakibi, VakıfBank ile Brezilya'nın Osasco takımı arasındaki diğer yarı finalin galibi olacak.",
       "kaynaklar": [
-        {"ad": "NTV Spor", "url": "https://www.ntvspor.net/basketbol/galeri-besiktas-fuzul-dubai-deplasmaninda-kayip-ust-uste-4-yenilgi-434612"},
-        {"ad": "A Spor", "url": "https://www.aspor.com.tr/basketbol/2026/12/11/besiktas-fuzul-deplasmanda-dubai-basketbola-farkli-maglup-oldu-iste-macin-ozeti"}
+        {"ad": "Sabah", "url": "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/13/eczacibasi-finalde-3-1"},
+        {"ad": "Son Dakika", "url": "https://www.sondakika.com/spor/haber-eczacibasi-peron-bauru-yu-3-1-yenerek-kulupler-dun-20520177/"},
+        {"ad": "Milliyet", "url": "https://www.milliyet.com.tr/skorer/kulupler-dunya-sampiyonasinda-eczacibasi-finalde-7720585"}
       ]
     },
     {
-      "id": "bilge-turkce-dil-modeli",
-      "kat": "teknoloji",
-      "baslik": "Türkçe yapay zekâ modeli BİLGE kullanıma açıldı",
-      "ozet": "TÜBİTAK BİLGEM'in geliştirdiği Türkçe büyük dil modeli BİLGE dün kurumların ve geliştiricilerin erişimine sunuldu.",
-      "metin": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, BİLGE Türkçe Dil Modeli'nin dün öğle saatlerinde kullanıma açıldığını duyurdu. BİLGE bir sohbet sitesi olarak değil, indirilip kurumların kendi sunucularında çalıştırılabilen açık ağırlıklı bir model ailesi olarak yayımlandı. Ailede Türkçeye özel bir sözcük bölücüyle sıfırdan eğitilen 1 milyar ve 9 milyar parametreli iki model bulunuyor. Bunlara ek olarak İngilizce ile Türkçe arasında iki yönlü çeviri yapan 27 milyar parametreli bir model de sunuldu. Modelin kamu, savunma, finans ve sağlık gibi alanlarda hassas verilerin yurt dışına çıkmadan işlenmesine yardımcı olması hedefleniyor. Daha yüksek kapasiteli bir sürümün 13 Haziran 2027'de yayımlanması planlanıyor.",
+      "id": "galatasaray-efes-63-84",
+      "kat": "spor",
+      "baslik": "Pota derbisinde Anadolu Efes 21 sayı farkla kazandı",
+      "ozet": "Basketbol Süper Ligi'nin 11. haftasında Anadolu Efes dün Galatasaray MCT Technic'i deplasmanda 84-63 mağlup etti.",
+      "metin": "Sinan Erdem Spor Salonu'nda dün akşam oynanan derbide Anadolu Efes ilk çeyrekten itibaren üstünlüğü ele geçirdi. Lacivert-beyazlılar ilk periyodu 20-6 önde kapattı ve soyunma odasına 39-24 üstün girdi. Galatasaray üçüncü çeyrekte farkı biraz azaltsa da Efes son periyotta yeniden açılarak maçı 84-63 kazandı. Efes'te Payne 20, Saric 19 sayıyla en skorer isimler oldu. Galatasaray'da ise Şehmus Hazer, Ballo ve Simpson 11'er sayı attı. Efes ligdeki 8. galibiyetini alırken Galatasaray 5. yenilgisini yaşadı.",
       "kaynaklar": [
-        {"ad": "Milli Gazete", "url": "https://www.milligazete.com.tr/turkiyenin-yapay-zekasi-bilge-kullanima-sunuldu-bakan-kacir-yeni-model-icin-tarih-verdi"},
-        {"ad": "Haberler.com", "url": "https://www.haberler.com/politika/bakan-kacir-bilge-turkce-dil-modeli-ni-kritik-20515375-haberi/"}
+        {"ad": "Hürriyet", "url": "https://hurriyet.com.tr/sporarena/anadolu-efes-galatasaray-deplasmaninda-galip-43412086"},
+        {"ad": "Haberler.com", "url": "https://www.haberler.com/spor/anadolu-efes-deplasmanda-galatasaray-mct-technic-i-20520067-haberi/"},
+        {"ad": "Galatasaray.org", "url": "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/galatasaray-mct-technic-63-84-anadolu-efes/61625"}
       ]
     },
     {
-      "id": "spacex-nrol-53-firlatma",
+      "id": "starship-booster-23-ates-testi",
       "kat": "bilim",
-      "baslik": "Falcon 9 roketi 15. uçuşunu tamamlayıp yeniden yere kondu",
-      "ozet": "SpaceX dün Kaliforniya'dan ABD Ulusal Keşif Ofisi'ne ait gizli bir yükü uzaya taşıdı ve roketin ilk kademesini fırlatma alanına geri indirdi.",
-      "metin": "SpaceX, NROL-53 adlı görevi dün Türkiye saatiyle 17.00 sularında Kaliforniya'daki Vandenberg Uzay Kuvvetleri Üssü'nden başlattı. Falcon 9 roketi, ABD Ulusal Keşif Ofisi'ne ait ve ayrıntıları açıklanmayan bir yükü yörüngeye taşıdı. Bir gün önceki deneme, yasak bölgeye giren bir tekne nedeniyle son dakikada ertelenmişti. Roketin B1097 kodlu ilk kademesi 15. uçuşunu yaptı ve kalkıştan yaklaşık sekiz dakika sonra üsteki iniş alanına dikey olarak kondu. Bu fırlatma SpaceX'in 2026'daki 129. Falcon 9 uçuşu oldu.",
+      "baslik": "Starship'in dev roket kademesi 16. uçuş öncesi ateşlendi",
+      "ozet": "SpaceX dün, Starship'in 16. test uçuşunda kullanılacak Super Heavy Booster 23 kademesinin tam süreli statik ateşleme testini tamamladığını duyurdu.",
+      "metin": "Statik ateşleme testinde roket yerde sabit tutulurken motorları, gerçek bir kalkıştaki gibi çalıştırılıyor. SpaceX, Booster 23 ile yapılan bu testin uçuş süresi boyunca tam olarak sürdüğünü dün paylaştı. Aracın üst kademesi olan Starship 43 ise 6 Aralık'ta altı motorlu benzer bir testten geçmişti. Teksas'taki Starbase tesisinden yapılacak 16. uçuş için bölgesel hava trafiği planlarında 16 Aralık en erken tarih olarak görünüyor. SpaceX ise fırlatma tarihini henüz resmen açıklamadı.",
       "kaynaklar": [
-        {"ad": "Space.com (Yahoo)", "url": "https://www.yahoo.com/news/us/articles/spacex-launches-mysterious-us-spy-142120602.html"},
-        {"ad": "TeslaNorth", "url": "https://teslanorth.com/2026/12/11/spacex-nrol-53-launch-falcon-9-booster-landing/"},
-        {"ad": "Space Launch Schedule", "url": "https://www.spacelaunchschedule.com/launch/falcon-9-block-5-nrol-53/"}
+        {"ad": "TeslaNorth", "url": "https://teslanorth.com/2026/12/12/spacex-starship-flight-16-booster-static-fire/"},
+        {"ad": "Starlust", "url": "https://starlust.org/watch-spacex-completes-full-duration-static-fire-test-of-starships-booster-for-flight-16/"}
       ]
     },
     {
-      "id": "maymun-punch-oldu",
-      "kat": "magazin",
-      "ciddi": true,
-      "baslik": "Peluş orangutanıyla ünlenen maymun Punch hayatını kaybetti",
-      "ozet": "Japonya'daki Ichikawa Hayvanat Bahçesi, oyuncak orangutanına sarılan görüntüleriyle dünyada tanınan yavru makak Punch'ın dün öldüğünü duyurdu.",
-      "metin": "Tokyo yakınlarındaki Ichikawa Hayvanat Bahçesi'nde yaşayan Japon makağı Punch, dün öğle saatlerinde bahçenin hayvan hastanesinde öldü. Doğduğunda annesi tarafından kabul edilmeyen Punch'a bakıcıları turuncu bir peluş orangutan vermişti. Yavru maymunun oyuncağını yanından ayırmadığı görüntüler sosyal medyada büyük ilgi görmüş ve onu bahçenin en sevilen sakinlerinden biri yapmıştı. Punch'ın birkaç gündür bir bağırsak enfeksiyonu nedeniyle tedavi gördüğü bildirildi. Ölüm nedeninin kesinleşmesi için incelemelerin sürdüğü açıklandı.",
-      "kaynaklar": [
-        {"ad": "ABC News (Avustralya)", "url": "https://www.abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490"},
-        {"ad": "PinkNews", "url": "https://www.thepinknews.com/2026/12/11/punch-macaque-dies-2026/"},
-        {"ad": "Fox News", "url": "https://www.foxnews.com/world/punch-viral-japanese-zoo-monkey-known-hugging-orangutan-plush-dies-1"}
-      ]
-    },
-    {
-      "id": "cocuk-ankara-kar-tatili",
+      "id": "cocuk-yerli-mali-haftasi",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Ankara'da çocuklara kar tatili sürprizi!",
-      "ozet": "Ankara'daki okullar dün beklenen yoğun kar yağışı nedeniyle bir gün tatil edildi.",
-      "metin": "Başkent Ankara'da öğrenciler dün okula gitmek yerine evde kaldı! Ankara Valiliği, kar ve buzlanma beklendiği için kentteki tüm okullarda derslere bir gün ara verdi. Tatil, anaokulları, kreşler ve kurslar için de geçerli oldu. Yetkililer, yollar kayganlaşabileceği için herkesin güvende kalmasını istedi. Karla oynarken sıkı giyinmeyi, eldiven ve bere takmayı unutma; sonra da sıcak bir içecekle ısınmaya ne dersin? ☃️",
+      "baslik": "Yerli Malı Haftası başladı, sınıflar sergiye hazırlanıyor!",
+      "ozet": "Resmî adı Tutum, Yatırım ve Türk Malları Haftası olan Yerli Malı Haftası dün başladı ve 18 Aralık'a kadar sürecek.",
+      "metin": "Her yıl merakla beklenen Yerli Malı Haftası dün başladı! Hafta sonuna denk geldiği için okullardaki kutlamalar 14-18 Aralık arasında yapılacak. Sınıflarda ülkemizde yetişen meyveler, kuruyemişler ve yöresel lezzetlerle küçük sergiler kurulabilecek. Bu yıl yerli otomobiller ve teknoloji ürünleri de tanıtılacak; resim, şiir ve geri dönüşüm çalışmaları yapılacak. Haftanın amacı tasarruf etmeyi, israf etmemeyi ve emeğin değerini birlikte öğrenmek. Sen sergiye hangi lezzeti götürmek isterdin? 🍎🌰",
       "kaynaklar": [
-        {"ad": "Cumhuriyet", "url": "https://www.cumhuriyet.com.tr/turkiye/son-dakika-ankara-valiligi-duyurdu-okullara-1-gunluk-kar-molasi-geldi-2563838"},
-        {"ad": "BHA", "url": "https://www.bha.net.tr/ankara/ankarada-egitime-1-gun-ara-verildi-valilikten-kar-tatili-aciklamasi/471407"}
+        {"ad": "Milli Gazete", "url": "https://www.milligazete.com.tr/yerli-mali-haftasi-2026-tarihleri-ve-okul-etkinlikleri-meb-genelgesinde-yerli-teknoloji-de-var"},
+        {"ad": "Politikam", "url": "https://www.politikam.com/2026-yerli-mali-haftasi-ne-zaman-kac-gun-surecek-okullardaki-kutlama-tarihleri-etkinlikler-ve-haftanin-anlami"}
       ]
     }
   ]
