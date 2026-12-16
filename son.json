@@ -1,89 +1,103 @@
 {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-16",
   "baski": "Sabah",
-  "sayi": 7,
+  "sayi": 8,
   "haberler": [
     {
-      "id": "haydarpasa-13-yil-sonra-tren",
+      "id": "zengezur-koridoru-alti-ulke-bildiri",
       "kat": "gundem",
       "manset": true,
-      "baslik": "Haydarpaşa Garı'na 13 yıl aradan sonra yeniden tren girdi",
-      "ozet": "İstanbul'un tarihi Haydarpaşa Garı'nda dün, Söğütlüçeşme'den gelen yerli hızlı tren setiyle ilk test sürüşü yapıldı.",
-      "metin": "Kadıköy'deki Haydarpaşa Garı dün uzun bir sessizliğin ardından yeniden tren sesine kavuştu. Söğütlüçeşme Garı'ndan yola çıkan yerli ve milli hızlı tren seti, gara kadar ilk deneme yolculuğunu tamamladı. Test sürüşüne Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu ile Kültür ve Turizm Bakanı Mehmet Nuri Ersoy da katıldı. Uraloğlu, çalışmalar bittiğinde garın şehirlerarası ve uluslararası seferlere yeniden ev sahipliği yapacağını söyledi, ancak bir başlangıç tarihi vermedi. Temeli 1906'da atılan ve 1908'de hizmete giren gar binası, 2010'daki yangında çatısı çöktükten sonra kapsamlı bir restorasyondan geçmişti.",
+      "ciddi": true,
+      "baslik": "Zengezur hattı için altı ülkeden ortak imza",
+      "ozet": "Türkiye'nin de aralarında olduğu altı ülkenin lideri dün Miami'de, Güney Kafkasya'dan geçecek ulaşım koridorunu destekleyen bildiriyi imzaladı.",
+      "metin": "ABD'nin Miami kentindeki G20 Liderler Zirvesi'nin ikinci gününde, dün bir imza töreni düzenlendi. Törende Cumhurbaşkanı Recep Tayyip Erdoğan, ABD Başkanı Donald Trump, Azerbaycan Cumhurbaşkanı İlham Aliyev, Ermenistan Başbakanı Nikol Paşinyan, Kazakistan Cumhurbaşkanı Kasım Cömert Tokayev ve Özbekistan Cumhurbaşkanı Şevket Mirziyoyev yer aldı. Liderler, Türkiye'de Zengezur Koridoru olarak bilinen ve resmî adında Trump'ın ismini taşıyan güzergâha destek veren bildiriye imza attı. Trump, hattın 2027'de açılacağını, Kazakistan ile Özbekistan'ın da 350 milyon doların üzerinde yatırım taahhüt ettiğini söyledi. Erdoğan ise Türkiye'nin Azerbaycan ile Ermenistan arasında kalıcı barışa yönelik girişimleri desteklediğini belirtti.",
       "kaynaklar": [
-        {"ad": "Haberler.com", "url": "https://www.haberler.com/ekonomi/bakan-uraloglu-haydarpasa-gari-na-gerceklestirilen-20519143-haberi/"},
-        {"ad": "CNBC-e", "url": "https://www.cnbce.com/haberler/haydarpasa-garinda-13-yil-sonra-tarihi-gun-seferler-icin-geri-sayim-h43891"},
-        {"ad": "NTV", "url": "https://www.ntv.com.tr/turkiye/galeri-haydarpasa-garinda-13-yil-sonra-ilk-tren-sesi-1755179"}
+        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/gundem/zengezur-koridoru-icin-imzalar-atiliyor-6-lider-ayni-masada-43415373"},
+        {"ad": "Türkgün", "url": "https://www.turkgun.com/ekonomi/miamideki-g20-zirvesinde-tarihi-imza-cumhurbaskani-erdogan-trump-ve-4-lider-zengezur-koridoru-icin-imzayi-atti/426389"},
+        {"ad": "24 TV", "url": "https://www.yirmidort.tv/dunya/6-ulkeden-zengezura-tarihi-imza-304108"}
       ]
     },
     {
-      "id": "dogal-gaz-destegi-yuzde-160",
+      "id": "rusya-ukrayna-esir-takasi-500",
       "kat": "gundem",
-      "baslik": "Doğal gaz tüketim desteği yüzde 160 artırıldı",
-      "ozet": "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş dün, ihtiyaç sahibi hanelere verilen aylık doğal gaz desteğinin yüzde 160 yükseltildiğini açıkladı.",
-      "metin": "Bakan Göktaş, Düzenli Doğal Gaz Tüketim Desteği'ndeki artışı dün yaptığı yazılı açıklamayla duyurdu. Yeni düzenlemeyle aylık destek tutarı en az 490 lira, en fazla 1.140 lira oldu. Destek için 2026'da 1,2 milyar lira ayrılmışken 2027 için 3,9 milyar liralık bir bütçe planlanıyor. Bakanlık, gelecek yıl yaklaşık 600 bin hak sahibine ulaşmayı hedefliyor. Başvurular e-Devlet üzerinden ya da il ve ilçelerdeki Sosyal Yardımlaşma ve Dayanışma Vakıfları aracılığıyla yapılabiliyor.",
+      "ciddi": true,
+      "baslik": "Rusya ile Ukrayna 500'er esiri karşılıklı serbest bıraktı",
+      "ozet": "İki ülke dün Belarus'ta, savaşın en büyük esir takası olarak duyurulan anlaşmanın ilk aşamasını tamamladı.",
+      "metin": "Rusya ve Ukrayna dün toplam bin savaş esirini karşılıklı olarak teslim etti. Takas, iki ülkeye de komşu olan Belarus'un Homel bölgesinde yapıldı. Anlaşmaya ABD ile Birleşik Arap Emirlikleri arabuluculuk etti. ABD Başkanı Donald Trump, anlaşmanın bütününün yarısı Rus, yarısı Ukraynalı 3.404 esiri kapsadığını açıklamıştı. Takasın sonraki bölümünün 16 Aralık'ta yapılması planlandı.",
       "kaynaklar": [
-        {"ad": "Sabah", "url": "https://www.sabah.com.tr/ekonomi/milyonlari-ilgilendiriyor-bakan-goktas-acikladi-dogal-gaz-destegine-yuzde-160-artis-iste-yeni-tutarlar-7720599"},
-        {"ad": "Takvim", "url": "https://www.takvim.com.tr/ekonomi/2026/12/12/dogal-gaz-tuketim-destegine-yuzde-160-zam"},
-        {"ad": "Dünya", "url": "https://www.dunya.com/enerji/dogal-gaz-destegi-yuzde-160-artirildi-zamli-tutarlar-aciklandi-iste-yeni-destek-tutarlari-ve-basvuru-yollari-haberi-850753"}
+        {"ad": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"},
+        {"ad": "PBS", "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side"}
       ]
     },
     {
-      "id": "eyupspor-galatasaray-0-4",
+      "id": "asgari-ucret-ikinci-toplanti",
+      "kat": "gundem",
+      "baslik": "Asgari ücret masası ikinci kez kuruldu, rakam çıkmadı",
+      "ozet": "Asgari Ücret Tespit Komisyonu 2027 ücreti için dün ikinci toplantısını yaptı, ancak bir zam oranı açıklanmadı.",
+      "metin": "Komisyon dün saat 09.00'da Çalışma ve Sosyal Güvenlik Bakanlığı'nda toplandı ve görüşme yaklaşık bir buçuk saat sürdü. Hazine ve Maliye Bakanlığı, Ticaret Bakanlığı ile TÜİK enflasyon, fiyatlar ve iş gücü piyasasına ilişkin raporlarını sundu. İşveren tarafını temsil eden TİSK masadaydı, TÜRK-İŞ ise ilk toplantıda olduğu gibi katılmadı. TÜRK-İŞ'in talebi net 46 bin lira; şu an geçerli olan net asgari ücret 28.075,50 lira. Üçüncü toplantının tarihi henüz duyurulmadı. Yeni ücretin ay sonuna kadar belirlenmesi ve 1 Ocak 2027'de yürürlüğe girmesi bekleniyor.",
+      "kaynaklar": [
+        {"ad": "Haber Gazetesi", "url": "https://www.habergazetesi.com.tr/2027-asgari-ucret-ne-kadar-olacak-ikinci-toplanti-sona-erdi-ucuncu-toplanti-ne-zaman"},
+        {"ad": "Haberton", "url": "https://haberton.com/asgari-ucrette-ikinci-toplantida-neler-konusuldu-2027-zammi-icin-gozler-ucuncu-toplantida/"},
+        {"ad": "Politikam", "url": "https://www.politikam.com/asgari-ucret-ne-zaman-belli-olacak-2027-asgari-ucret-3-toplanti-ne-zaman"}
+      ]
+    },
+    {
+      "id": "ziraat-bankkart-volei-renata-3-1",
       "kat": "spor",
-      "baslik": "Galatasaray, Eyüpspor deplasmanında 4 golle kazandı",
-      "ozet": "Süper Lig'in 15. haftasında Galatasaray dün akşam Eyüpspor'u 4-0 yendi.",
-      "metin": "Galatasaray, dün Recep Tayyip Erdoğan Stadyumu'nda oynanan karşılaşmada Eyüpspor'un konuğu oldu. Sarı-kırmızılılar 17. dakikada Aleksey Batrakov'un golüyle öne geçti. İlk yarının ortasında Eren Elmalı ve Gabriel Sara iki dakika arayla fileleri sarsınca skor kısa sürede 3-0'a ulaştı. Eyüpspor'un 78. dakikada Deniz Gül ile bulduğu gol VAR incelemesinin ardından geçersiz sayıldı. Maçın son golünü 83. dakikada Renato Nhaga kaydetti.",
+      "baslik": "Ziraat Bankkart, Dünya Şampiyonası'nı galibiyetle açtı",
+      "ozet": "Ziraat Bankkart dün Polonya'da oynadığı ilk grup maçında Brezilya'nın Volei Renata takımını 3-1 yendi.",
+      "metin": "FIVB Erkekler Kulüpler Dünya Şampiyonası'nda Ziraat Bankkart dün Sosnowiec'te sahaya çıktı. Temsilcimiz ilk seti 26-24 aldı, ikinci seti ise 27-25 kaybetti. Sonraki iki seti 27-25 ve 25-21 kazanan Ziraat Bankkart maçı 3-1 bitirdi. Nimir Abdel-Aziz 34 sayıyla karşılaşmanın en skorer ismi oldu. Takım, gruptaki ikinci maçında 16 Aralık'ta saat 21.30'da ev sahibi Aluron CMC Warta Zawiercie ile karşılaşacak.",
       "kaynaklar": [
-        {"ad": "Haber.com", "url": "https://www.haber.com/spor/super-lig-eyupspor-0-galatasaray-4-mac-sonucu-12-aralik-2026-36676"},
-        {"ad": "FotMob", "url": "https://www.fotmob.com/tr/matches/eyupspor-vs-galatasaray/1gt58y"}
+        {"ad": "Sabah", "url": "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/15/ziraat-bankkart-dunya-kulupler-sampiyonasina-zaferle-basladi"},
+        {"ad": "Akşam", "url": "https://www.aksam.com.tr/spor/mac-sonucu-volei-renata-1-ziraat-bankkart-3/haber-1722783"},
+        {"ad": "Voleybolun Sesi", "url": "https://voleybolunsesi.com/ziraat-bankkart-galibiyetle-basladi-2/"}
       ]
     },
     {
-      "id": "eczacibasi-dunya-finalinde",
+      "id": "anadolu-efes-partizan-89-76",
       "kat": "spor",
-      "baslik": "Eczacıbaşı Peron, Kulüpler Dünya Şampiyonası'nda finalde",
-      "ozet": "Eczacıbaşı Peron İstanbul dün gece Brezilya'da oynanan yarı finalde SESI Volei Bauru'yu 3-1 yenerek finale yükseldi.",
-      "metin": "FIVB Kadınlar Kulüpler Dünya Şampiyonası'nın yarı finali dün Türkiye saatiyle 22.00'de São Paulo'da başladı. Eczacıbaşı Peron ilk seti 25-23 kaybederek maça geride başladı. Turuncu-beyazlılar sonraki üç seti 25-22, 25-18 ve 25-12 kazanarak karşılaşmayı 3-1 bitirdi. Yaprak Erkek ile Ekaterina Antropova 20'şer sayıyla takımlarının galibiyetinde öne çıktı. Eczacıbaşı'nın finaldeki rakibi, VakıfBank ile Brezilya'nın Osasco takımı arasındaki diğer yarı finalin galibi olacak.",
+      "baslik": "Anadolu Efes, Partizan'ı yenip üç maçlık seriyi kapattı",
+      "ozet": "EuroLeague'in 17. haftasında Anadolu Efes dün akşam sahasında Partizan'ı 89-76 mağlup etti.",
+      "metin": "Anadolu Efes dün Turkcell Basketbol Gelişim Merkezi'nde Sırbistan ekibi Partizan'ı ağırladı. Lacivert-beyazlılar ilk çeyreği 24-17, ilk yarıyı da 43-40 önde geçti. Üçüncü çeyrekte farkı 13 sayıya çıkaran Efes, maçı 89-76 kazandı. Fernando 18, Saric 17, Loyd ise 13 sayı attı. Efes böylece Avrupa'da üst üste üç yenilginin ardından sezonun 7. galibiyetine ulaştı.",
       "kaynaklar": [
-        {"ad": "Sabah", "url": "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/13/eczacibasi-finalde-3-1"},
-        {"ad": "Son Dakika", "url": "https://www.sondakika.com/spor/haber-eczacibasi-peron-bauru-yu-3-1-yenerek-kulupler-dun-20520177/"},
-        {"ad": "Milliyet", "url": "https://www.milliyet.com.tr/skorer/kulupler-dunya-sampiyonasinda-eczacibasi-finalde-7720585"}
+        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/spor/anadolu-efes-sirbistan-temsilcisi-partizani-89-76-yendi/4160446"},
+        {"ad": "Habertürk", "url": "https://haberturk.com/spor/anadolu-efes-partizan-mac-sonucu-ve-ozeti-euroleague-3935255"}
       ]
     },
     {
-      "id": "galatasaray-efes-63-84",
-      "kat": "spor",
-      "baslik": "Pota derbisinde Anadolu Efes 21 sayı farkla kazandı",
-      "ozet": "Basketbol Süper Ligi'nin 11. haftasında Anadolu Efes dün Galatasaray MCT Technic'i deplasmanda 84-63 mağlup etti.",
-      "metin": "Sinan Erdem Spor Salonu'nda dün akşam oynanan derbide Anadolu Efes ilk çeyrekten itibaren üstünlüğü ele geçirdi. Lacivert-beyazlılar ilk periyodu 20-6 önde kapattı ve soyunma odasına 39-24 üstün girdi. Galatasaray üçüncü çeyrekte farkı biraz azaltsa da Efes son periyotta yeniden açılarak maçı 84-63 kazandı. Efes'te Payne 20, Saric 19 sayıyla en skorer isimler oldu. Galatasaray'da ise Şehmus Hazer, Ballo ve Simpson 11'er sayı attı. Efes ligdeki 8. galibiyetini alırken Galatasaray 5. yenilgisini yaşadı.",
+      "id": "google-lyria-4-muzik-modeli",
+      "kat": "teknoloji",
+      "baslik": "Google'ın yeni yapay zekâsı mırıldanmayı şarkıya çeviriyor",
+      "ozet": "Google dün, beş dakikaya kadar parça üretebilen müzik modeli Lyria 4'ü tanıttı.",
+      "metin": "Google'ın dün duyurduğu Lyria 4, mırıldanılan bir melodiyi enstrümanla yeniden çalıp etrafına tam bir şarkı kurabiliyor. Model ses üretmeden önce bölümleri, tempoyu ve enstrümanları gösteren bir plan çıkarıyor. Kullanıcı parçanın tek bir yerini değiştirebiliyor, çalgıları takas edebiliyor ya da sözleri başka bir dile çevirebiliyor. Parçalar 45 saniye ile beş dakika arasında olabiliyor ve hepsine kulağın duymadığı bir dijital filigran ekleniyor. Lyria 4, Google Flow Music'te kullanıma açıldı; Gemini uygulamasında ise şimdilik Google AI Ultra abonelerine ön izleme olarak sunuluyor.",
       "kaynaklar": [
-        {"ad": "Hürriyet", "url": "https://hurriyet.com.tr/sporarena/anadolu-efes-galatasaray-deplasmaninda-galip-43412086"},
-        {"ad": "Haberler.com", "url": "https://www.haberler.com/spor/anadolu-efes-deplasmanda-galatasaray-mct-technic-i-20520067-haberi/"},
-        {"ad": "Galatasaray.org", "url": "https://www.galatasaray.org/haber/basketbol/erkek-basketbol/galatasaray-mct-technic-63-84-anadolu-efes/61625"}
+        {"ad": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"},
+        {"ad": "Digital Trends", "url": "https://www.digitaltrends.com/home-theater/google-lyria-4-ai-music-model-launched/"},
+        {"ad": "Music Business Worldwide", "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"}
       ]
     },
     {
-      "id": "starship-booster-23-ates-testi",
-      "kat": "bilim",
-      "baslik": "Starship'in dev roket kademesi 16. uçuş öncesi ateşlendi",
-      "ozet": "SpaceX dün, Starship'in 16. test uçuşunda kullanılacak Super Heavy Booster 23 kademesinin tam süreli statik ateşleme testini tamamladığını duyurdu.",
-      "metin": "Statik ateşleme testinde roket yerde sabit tutulurken motorları, gerçek bir kalkıştaki gibi çalıştırılıyor. SpaceX, Booster 23 ile yapılan bu testin uçuş süresi boyunca tam olarak sürdüğünü dün paylaştı. Aracın üst kademesi olan Starship 43 ise 6 Aralık'ta altı motorlu benzer bir testten geçmişti. Teksas'taki Starbase tesisinden yapılacak 16. uçuş için bölgesel hava trafiği planlarında 16 Aralık en erken tarih olarak görünüyor. SpaceX ise fırlatma tarihini henüz resmen açıklamadı.",
+      "id": "oscar-kisa-listeler-99",
+      "kat": "magazin",
+      "baslik": "Oscar'da kısa listeler belli oldu, The Odyssey yedi dalda",
+      "ozet": "Akademi dün 99. Oscar Ödülleri'nin 12 dalındaki kısa listeleri açıkladı.",
+      "metin": "Oscar yarışında aday olabilecek filmlerin sayısı dün 12 dalda azaldı. The Odyssey; görüntü yönetimi, özgün müzik, ses ve görsel efekt gibi yedi dalın listesine girdi. Uluslararası film dalında Japonya, Güney Kore, İspanya ve Polonya'nın da bulunduğu 15 ülkenin yapımları yarışa devam ediyor; bu listede Türkiye'den bir film yer almıyor. Kesin adaylar 21 Ocak 2027'de duyurulacak. Ödül töreni ise 14 Mart 2027'de Los Angeles'taki Dolby Theatre'da yapılacak.",
       "kaynaklar": [
-        {"ad": "TeslaNorth", "url": "https://teslanorth.com/2026/12/12/spacex-starship-flight-16-booster-static-fire/"},
-        {"ad": "Starlust", "url": "https://starlust.org/watch-spacex-completes-full-duration-static-fire-test-of-starships-booster-for-flight-16/"}
+        {"ad": "Awards Radar", "url": "https://awardsradar.com/2026/12/15/99th-academy-awards-announce-shortlists-in-twelve-oscar-categories/"},
+        {"ad": "Awards Daily", "url": "https://www.awardsdaily.com/2026/12/15/99th-oscars-shortlists-announced/"}
       ]
     },
     {
-      "id": "cocuk-yerli-mali-haftasi",
+      "id": "cocuk-minik-sivri-fare",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Yerli Malı Haftası başladı, sınıflar sergiye hazırlanıyor!",
-      "ozet": "Resmî adı Tutum, Yatırım ve Türk Malları Haftası olan Yerli Malı Haftası dün başladı ve 18 Aralık'a kadar sürecek.",
-      "metin": "Her yıl merakla beklenen Yerli Malı Haftası dün başladı! Hafta sonuna denk geldiği için okullardaki kutlamalar 14-18 Aralık arasında yapılacak. Sınıflarda ülkemizde yetişen meyveler, kuruyemişler ve yöresel lezzetlerle küçük sergiler kurulabilecek. Bu yıl yerli otomobiller ve teknoloji ürünleri de tanıtılacak; resim, şiir ve geri dönüşüm çalışmaları yapılacak. Haftanın amacı tasarruf etmeyi, israf etmemeyi ve emeğin değerini birlikte öğrenmek. Sen sergiye hangi lezzeti götürmek isterdin? 🍎🌰",
+      "baslik": "Dağlarda minicik yeni bir hayvan türü bulundu!",
+      "ozet": "Bilim insanları dün, ABD'nin Colorado eyaletindeki dağlarda yaşayan yepyeni bir sivri fare türünü dünyaya tanıttı.",
+      "metin": "Uzun burunlu, minicik bir dostla tanışmaya hazır mısın? Bu sivri farenin boyu yaklaşık 7-8 santimetre, ağırlığı ise en fazla 3 gram kadar. Adı Miipʉvʉchi; bu isim, Ute yerlilerinin dilinde minik anlamına gelen bir sözcükten geliyor. Araştırmacı Christy McCain onun farklı olduğunu ilk kez 2012'de, küçücük kafatasını görünce fark etmiş. Ekip yıllarca sabırla çalışmış ve sonunda bunun bilinmeyen bir tür olduğunu kanıtlamış. Demek ki doğada keşfedilmeyi bekleyen daha çok sürpriz var! 🐭🏔️",
       "kaynaklar": [
-        {"ad": "Milli Gazete", "url": "https://www.milligazete.com.tr/yerli-mali-haftasi-2026-tarihleri-ve-okul-etkinlikleri-meb-genelgesinde-yerli-teknoloji-de-var"},
-        {"ad": "Politikam", "url": "https://www.politikam.com/2026-yerli-mali-haftasi-ne-zaman-kac-gun-surecek-okullardaki-kutlama-tarihleri-etkinlikler-ve-haftanin-anlami"}
+        {"ad": "Newswise", "url": "https://www.newswise.com/articles/cu-scientists-discover-first-new-land-mammal-from-the-us-in-eight-decades"},
+        {"ad": "Axios", "url": "https://www.axios.com/local/boulder/2026/12/15/new-shrew-species-colorado-mammal-discovery"},
+        {"ad": "The Brighter Side", "url": "https://www.thebrighterside.news/post/first-new-us-land-mammal-in-80-years-discovered-in-colorado/"}
       ]
     }
   ]
