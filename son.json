@@ -1,103 +1,87 @@
 {
-  "tarih": "2026-12-16",
+  "tarih": "2026-12-18",
   "baski": "Sabah",
-  "sayi": 8,
+  "sayi": 9,
   "haberler": [
     {
-      "id": "zengezur-koridoru-alti-ulke-bildiri",
-      "kat": "gundem",
+      "id": "trabzonspor-konferans-ligi-son-16",
+      "kat": "spor",
       "manset": true,
-      "ciddi": true,
-      "baslik": "Zengezur hattı için altı ülkeden ortak imza",
-      "ozet": "Türkiye'nin de aralarında olduğu altı ülkenin lideri dün Miami'de, Güney Kafkasya'dan geçecek ulaşım koridorunu destekleyen bildiriyi imzaladı.",
-      "metin": "ABD'nin Miami kentindeki G20 Liderler Zirvesi'nin ikinci gününde, dün bir imza töreni düzenlendi. Törende Cumhurbaşkanı Recep Tayyip Erdoğan, ABD Başkanı Donald Trump, Azerbaycan Cumhurbaşkanı İlham Aliyev, Ermenistan Başbakanı Nikol Paşinyan, Kazakistan Cumhurbaşkanı Kasım Cömert Tokayev ve Özbekistan Cumhurbaşkanı Şevket Mirziyoyev yer aldı. Liderler, Türkiye'de Zengezur Koridoru olarak bilinen ve resmî adında Trump'ın ismini taşıyan güzergâha destek veren bildiriye imza attı. Trump, hattın 2027'de açılacağını, Kazakistan ile Özbekistan'ın da 350 milyon doların üzerinde yatırım taahhüt ettiğini söyledi. Erdoğan ise Türkiye'nin Azerbaycan ile Ermenistan arasında kalıcı barışa yönelik girişimleri desteklediğini belirtti.",
+      "baslik": "Trabzonspor Belgrad'da yenildi ama son 16 biletini kaptı",
+      "ozet": "Trabzonspor dün akşam Konferans Ligi'nin son haftasında Kızılyıldız'a 2-1 kaybetti, buna rağmen ilk sekizde kalarak doğrudan son 16 turuna yükseldi.",
+      "metin": "Bordo-mavililer lig aşamasının altıncı ve son maçına dün Belgrad'daki Rajko Mitić Stadı'nda çıktı. İlk yarının bitimine iki dakika kala Tim Jabol Folcarelli'nin golüyle Trabzonspor öne geçti. İkinci yarıda Dieng 64. dakikada skoru eşitledi, Handel de 85. dakikada ev sahibine galibiyeti getiren golü attı. Paul Onuachu'nun ağları sarstığı pozisyon ise ofsayt gerekçesiyle geçersiz sayıldı. Dört galibiyet ve iki yenilgiyle 12 puan toplayan Trabzonspor, averajla yedinci sırayı aldı ve ön eleme oynamadan son 16'ya kaldı. Maçın sonlarında teknik direktör Thomas Reis itirazları nedeniyle kırmızı kart gördü.",
       "kaynaklar": [
-        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/gundem/zengezur-koridoru-icin-imzalar-atiliyor-6-lider-ayni-masada-43415373"},
-        {"ad": "Türkgün", "url": "https://www.turkgun.com/ekonomi/miamideki-g20-zirvesinde-tarihi-imza-cumhurbaskani-erdogan-trump-ve-4-lider-zengezur-koridoru-icin-imzayi-atti/426389"},
-        {"ad": "24 TV", "url": "https://www.yirmidort.tv/dunya/6-ulkeden-zengezura-tarihi-imza-304108"}
+        {"ad": "DHA", "url": "https://www.dha.com.tr/yerel-haberler/trabzon/kizilyildiz-trabzonspor-2-1-3002694"},
+        {"ad": "Türkgün", "url": "https://www.turkgun.com/futbol/trabzonspor-uefa-konferans-liginde-dogrudan-son-16-turuna-yukseldi/427225"},
+        {"ad": "Onedio", "url": "https://onedio.com/haber/trabzonspor-kizil-yildiz-a-2-1-maglup-oldu-ancak-ilk-8-biletini-almayi-basardi-1403530"}
       ]
     },
     {
-      "id": "rusya-ukrayna-esir-takasi-500",
+      "id": "ecb-faiz-artirimi-yuzde-2-75",
       "kat": "gundem",
-      "ciddi": true,
-      "baslik": "Rusya ile Ukrayna 500'er esiri karşılıklı serbest bıraktı",
-      "ozet": "İki ülke dün Belarus'ta, savaşın en büyük esir takası olarak duyurulan anlaşmanın ilk aşamasını tamamladı.",
-      "metin": "Rusya ve Ukrayna dün toplam bin savaş esirini karşılıklı olarak teslim etti. Takas, iki ülkeye de komşu olan Belarus'un Homel bölgesinde yapıldı. Anlaşmaya ABD ile Birleşik Arap Emirlikleri arabuluculuk etti. ABD Başkanı Donald Trump, anlaşmanın bütününün yarısı Rus, yarısı Ukraynalı 3.404 esiri kapsadığını açıklamıştı. Takasın sonraki bölümünün 16 Aralık'ta yapılması planlandı.",
+      "baslik": "Avrupa Merkez Bankası faizi yine yükseltti",
+      "ozet": "Avrupa Merkez Bankası dün üç temel faiz oranını çeyrek puan artırarak mevduat faizini yüzde 2,75'e çıkardı.",
+      "metin": "Euro Bölgesi'nin para politikasını yöneten Avrupa Merkez Bankası, yılın son toplantısında dün faiz artırımına gitti. Mevduat faizi yüzde 2,50'den 2,75'e, ana refinansman faizi de yüzde 2,65'ten 2,90'a yükseldi. Bu, bankanın haziran ve eylülden sonra 2026'daki üçüncü artırımı oldu. Banka, mart ayında başlayan ve beklenenden uzun süren enerji fiyatı şokunun genel fiyatlara yayılmasını önlemek istediğini açıkladı. Kasımda yüzde 3,7 olan Euro Bölgesi enflasyonu, yüzde 2 hedefinin hâlâ epey üzerinde bulunuyor. Banka, bundan sonraki adımları her toplantıda verilere bakarak belirleyeceğini, önceden bir yol çizmediğini bildirdi.",
       "kaynaklar": [
-        {"ad": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war"},
-        {"ad": "PBS", "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-say-theyve-exchanged-500-prisoners-of-war-from-each-side"}
+        {"ad": "Euronews", "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"},
+        {"ad": "BabyPips", "url": "https://www.babypips.com/news/headline-ecb-rate-decision-december-2026-rate-hike-lagarde"}
       ]
     },
     {
-      "id": "asgari-ucret-ikinci-toplanti",
-      "kat": "gundem",
-      "baslik": "Asgari ücret masası ikinci kez kuruldu, rakam çıkmadı",
-      "ozet": "Asgari Ücret Tespit Komisyonu 2027 ücreti için dün ikinci toplantısını yaptı, ancak bir zam oranı açıklanmadı.",
-      "metin": "Komisyon dün saat 09.00'da Çalışma ve Sosyal Güvenlik Bakanlığı'nda toplandı ve görüşme yaklaşık bir buçuk saat sürdü. Hazine ve Maliye Bakanlığı, Ticaret Bakanlığı ile TÜİK enflasyon, fiyatlar ve iş gücü piyasasına ilişkin raporlarını sundu. İşveren tarafını temsil eden TİSK masadaydı, TÜRK-İŞ ise ilk toplantıda olduğu gibi katılmadı. TÜRK-İŞ'in talebi net 46 bin lira; şu an geçerli olan net asgari ücret 28.075,50 lira. Üçüncü toplantının tarihi henüz duyurulmadı. Yeni ücretin ay sonuna kadar belirlenmesi ve 1 Ocak 2027'de yürürlüğe girmesi bekleniyor.",
-      "kaynaklar": [
-        {"ad": "Haber Gazetesi", "url": "https://www.habergazetesi.com.tr/2027-asgari-ucret-ne-kadar-olacak-ikinci-toplanti-sona-erdi-ucuncu-toplanti-ne-zaman"},
-        {"ad": "Haberton", "url": "https://haberton.com/asgari-ucrette-ikinci-toplantida-neler-konusuldu-2027-zammi-icin-gozler-ucuncu-toplantida/"},
-        {"ad": "Politikam", "url": "https://www.politikam.com/asgari-ucret-ne-zaman-belli-olacak-2027-asgari-ucret-3-toplanti-ne-zaman"}
-      ]
-    },
-    {
-      "id": "ziraat-bankkart-volei-renata-3-1",
+      "id": "fenerbahce-maccabi-98-85-munih",
       "kat": "spor",
-      "baslik": "Ziraat Bankkart, Dünya Şampiyonası'nı galibiyetle açtı",
-      "ozet": "Ziraat Bankkart dün Polonya'da oynadığı ilk grup maçında Brezilya'nın Volei Renata takımını 3-1 yendi.",
-      "metin": "FIVB Erkekler Kulüpler Dünya Şampiyonası'nda Ziraat Bankkart dün Sosnowiec'te sahaya çıktı. Temsilcimiz ilk seti 26-24 aldı, ikinci seti ise 27-25 kaybetti. Sonraki iki seti 27-25 ve 25-21 kazanan Ziraat Bankkart maçı 3-1 bitirdi. Nimir Abdel-Aziz 34 sayıyla karşılaşmanın en skorer ismi oldu. Takım, gruptaki ikinci maçında 16 Aralık'ta saat 21.30'da ev sahibi Aluron CMC Warta Zawiercie ile karşılaşacak.",
+      "baslik": "Fenerbahçe Münih'te Maccabi'yi geçti, seriyi beşe çıkardı",
+      "ozet": "EuroLeague'in 18. haftasında Fenerbahçe dün Almanya'da Maccabi Tel Aviv'i 98-85 yendi.",
+      "metin": "Karşılaşma, Maccabi Tel Aviv'in ev sahibi olarak oynadığı Münih'teki BMW Park salonunda yapıldı. Sarı-lacivertliler ilk çeyreği 24-17 önde kapattı, ancak soyunma odasına 45-44 geride gitti. Üçüncü çeyreği 67-65 üstün tamamlayan Fenerbahçe, son periyodu 31-20 alarak farkı açtı. Bu sonuçla takım EuroLeague'de üst üste beşinci, sezon genelinde ise 13. galibiyetine ulaştı.",
       "kaynaklar": [
-        {"ad": "Sabah", "url": "https://www.sabah.com.tr/spor/tum-sporlar/2026/12/15/ziraat-bankkart-dunya-kulupler-sampiyonasina-zaferle-basladi"},
-        {"ad": "Akşam", "url": "https://www.aksam.com.tr/spor/mac-sonucu-volei-renata-1-ziraat-bankkart-3/haber-1722783"},
-        {"ad": "Voleybolun Sesi", "url": "https://voleybolunsesi.com/ziraat-bankkart-galibiyetle-basladi-2/"}
+        {"ad": "Sabah", "url": "https://www.sabah.com.tr/spor/basketbol/2026/12/18/fenerbahce-potada-israili-dize-getirdi"},
+        {"ad": "Habertürk", "url": "https://www.haberturk.com/spor/fenerbahce-tarfin-98-maccabi-tel-aviv-85-mac-sonucu-fenerbahce-den-euroleague-de-ust-uste-5-galibiyet--3935861"}
       ]
     },
     {
-      "id": "anadolu-efes-partizan-89-76",
-      "kat": "spor",
-      "baslik": "Anadolu Efes, Partizan'ı yenip üç maçlık seriyi kapattı",
-      "ozet": "EuroLeague'in 17. haftasında Anadolu Efes dün akşam sahasında Partizan'ı 89-76 mağlup etti.",
-      "metin": "Anadolu Efes dün Turkcell Basketbol Gelişim Merkezi'nde Sırbistan ekibi Partizan'ı ağırladı. Lacivert-beyazlılar ilk çeyreği 24-17, ilk yarıyı da 43-40 önde geçti. Üçüncü çeyrekte farkı 13 sayıya çıkaran Efes, maçı 89-76 kazandı. Fernando 18, Saric 17, Loyd ise 13 sayı attı. Efes böylece Avrupa'da üst üste üç yenilginin ardından sezonun 7. galibiyetine ulaştı.",
-      "kaynaklar": [
-        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/spor/anadolu-efes-sirbistan-temsilcisi-partizani-89-76-yendi/4160446"},
-        {"ad": "Habertürk", "url": "https://haberturk.com/spor/anadolu-efes-partizan-mac-sonucu-ve-ozeti-euroleague-3935255"}
-      ]
-    },
-    {
-      "id": "google-lyria-4-muzik-modeli",
+      "id": "mistral-5-nano-flash-acik-model",
       "kat": "teknoloji",
-      "baslik": "Google'ın yeni yapay zekâsı mırıldanmayı şarkıya çeviriyor",
-      "ozet": "Google dün, beş dakikaya kadar parça üretebilen müzik modeli Lyria 4'ü tanıttı.",
-      "metin": "Google'ın dün duyurduğu Lyria 4, mırıldanılan bir melodiyi enstrümanla yeniden çalıp etrafına tam bir şarkı kurabiliyor. Model ses üretmeden önce bölümleri, tempoyu ve enstrümanları gösteren bir plan çıkarıyor. Kullanıcı parçanın tek bir yerini değiştirebiliyor, çalgıları takas edebiliyor ya da sözleri başka bir dile çevirebiliyor. Parçalar 45 saniye ile beş dakika arasında olabiliyor ve hepsine kulağın duymadığı bir dijital filigran ekleniyor. Lyria 4, Google Flow Music'te kullanıma açıldı; Gemini uygulamasında ise şimdilik Google AI Ultra abonelerine ön izleme olarak sunuluyor.",
+      "baslik": "Mistral'den iki yeni açık yapay zekâ modeli",
+      "ozet": "Fransız yapay zekâ şirketi Mistral dün, ağırlıklarını herkesin indirebileceği Nano ve Flash adlı iki yeni modelin ön izleme sürümünü yayımladı.",
+      "metin": "Mistral'in dün duyurduğu modeller Nvidia ile birlikte sıfırdan eğitildi. Daha küçük olan Nano, tek bir Nvidia H100 ekran kartında çalışabiliyor ve yoğun belge inceleme gibi işler için tasarlandı. 422 milyar parametreli Flash ise finans, yazılım ajanları ve siber savunma gibi daha ağır görevleri hedefliyor; bunun için sekiz H100 ya da daha yeni nesil iki kart gerekiyor. Şirket, bu adımla açık modeller alanında öne çıkan Çinli rakiplerle yarışmayı amaçlıyor. Modeller, yıllık geliri bir milyar doları aşan büyük şirketlerden ayrıca anlaşma isteyen özel bir lisansla sunuldu.",
       "kaynaklar": [
-        {"ad": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"},
-        {"ad": "Digital Trends", "url": "https://www.digitaltrends.com/home-theater/google-lyria-4-ai-music-model-launched/"},
-        {"ad": "Music Business Worldwide", "url": "https://www.musicbusinessworldwide.com/google-launches-lyria-4-an-ai-music-model-built-to-work-like-a-collaborator-in-the-studio/"}
+        {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"},
+        {"ad": "The Neuron", "url": "https://www.theneuron.ai/news/mistral-5-nano-flash-powerful-ai-lower-costs/"},
+        {"ad": "Startup Fortune", "url": "https://startupfortune.com/mistral-releases-nano-and-flash-5-open-models-to-take-on-deepseek-and-kimi/"}
       ]
     },
     {
-      "id": "oscar-kisa-listeler-99",
-      "kat": "magazin",
-      "baslik": "Oscar'da kısa listeler belli oldu, The Odyssey yedi dalda",
-      "ozet": "Akademi dün 99. Oscar Ödülleri'nin 12 dalındaki kısa listeleri açıkladı.",
-      "metin": "Oscar yarışında aday olabilecek filmlerin sayısı dün 12 dalda azaldı. The Odyssey; görüntü yönetimi, özgün müzik, ses ve görsel efekt gibi yedi dalın listesine girdi. Uluslararası film dalında Japonya, Güney Kore, İspanya ve Polonya'nın da bulunduğu 15 ülkenin yapımları yarışa devam ediyor; bu listede Türkiye'den bir film yer almıyor. Kesin adaylar 21 Ocak 2027'de duyurulacak. Ödül töreni ise 14 Mart 2027'de Los Angeles'taki Dolby Theatre'da yapılacak.",
+      "id": "slim-ay-mantosu-kayasi",
+      "kat": "bilim",
+      "baslik": "Japon uzay aracı Ay'ın derinliklerinden gelen bir kaya buldu",
+      "ozet": "Japonya'nın SLIM iniş aracının verilerini inceleyen bilim insanları dün, Ay'ın manto katmanından geldiği düşünülen bir kayayı tanıttı.",
+      "metin": "SLIM, Ocak 2024'te Ay'daki Nektar Denizi bölgesine hassas bir iniş yapmıştı. Araştırmacılar, aracın kameralarıyla incelenen on kayalık bir grubun içinde, benekli görünümü yüzünden Dalmaçyalı adı verilen bir taşa odaklandı. Olivin minerali bakımından zengin olan bu kayanın, Ay'ın kabuğun altındaki manto katmanından yüzeye çıktığı düşünülüyor. Bilim insanları uzun süredir böyle bir mantodan somut bir örnek arıyordu. Dün Science ve Science Advances dergilerinde yayımlanan iki çalışma, bulgunun Ay'ın genç dönemindeki magma okyanusunun nasıl soğuduğunu anlamaya yardım edeceğini belirtiyor.",
       "kaynaklar": [
-        {"ad": "Awards Radar", "url": "https://awardsradar.com/2026/12/15/99th-academy-awards-announce-shortlists-in-twelve-oscar-categories/"},
-        {"ad": "Awards Daily", "url": "https://www.awardsdaily.com/2026/12/15/99th-oscars-shortlists-announced/"}
+        {"ad": "EurekAlert!", "url": "https://www.eurekalert.org/news-releases/1155750"},
+        {"ad": "Orbital Wire", "url": "https://orbital-wire.com/planetary-science-skywatching/jaxa-slim-lander-finds-lunar-mantle-overturn-evidence/"}
       ]
     },
     {
-      "id": "cocuk-minik-sivri-fare",
+      "id": "umman-tas-aletler-afrika-gocu",
+      "kat": "bilim",
+      "baslik": "Umman'daki taş aletler yarım kalmış bir göçü anlatıyor",
+      "ozet": "Science dergisinde dün yayımlanan bir araştırma, yaklaşık 100 bin yıl önce Afrika'dan Arabistan'a geçen bir insan topluluğunun izlerini ortaya koydu.",
+      "metin": "Araştırmacılar, Umman'ın güneyindeki Dhofar bölgesinde yer alan üç alanda Nubya Levallois adı verilen bir teknikle yapılmış taş aletler inceledi. Tortuların tarihlendirilmesi, aletlerin yaklaşık 107 bin ile 95 bin yıl öncesine ait olduğunu gösterdi. Ekibe göre bu insanlar, bölgenin yağışlı ve otlak olduğu bir dönemde Kızıldeniz'in güneyinden geçerek iç kesimlere yayıldı. İklim kuraklaşınca topluluğun izleri de ortadan kayboldu. Bilim insanları bunu, yaklaşık 70 bin yıl önceki büyük göçten önce yaşanmış ve başarıya ulaşmamış bir çıkış olarak yorumluyor. Alanlarda insan kalıntısı bulunmadı.",
+      "kaynaklar": [
+        {"ad": "EurekAlert!", "url": "https://www.eurekalert.org/news-releases/1155722"},
+        {"ad": "The National", "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/stone-tools-reveal-pioneer-humans-left-africa-for-oman-100000-years-ago/"}
+      ]
+    },
+    {
+      "id": "cocuk-londra-okapi-yavrusu-tai",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Dağlarda minicik yeni bir hayvan türü bulundu!",
-      "ozet": "Bilim insanları dün, ABD'nin Colorado eyaletindeki dağlarda yaşayan yepyeni bir sivri fare türünü dünyaya tanıttı.",
-      "metin": "Uzun burunlu, minicik bir dostla tanışmaya hazır mısın? Bu sivri farenin boyu yaklaşık 7-8 santimetre, ağırlığı ise en fazla 3 gram kadar. Adı Miipʉvʉchi; bu isim, Ute yerlilerinin dilinde minik anlamına gelen bir sözcükten geliyor. Araştırmacı Christy McCain onun farklı olduğunu ilk kez 2012'de, küçücük kafatasını görünce fark etmiş. Ekip yıllarca sabırla çalışmış ve sonunda bunun bilinmeyen bir tür olduğunu kanıtlamış. Demek ki doğada keşfedilmeyi bekleyen daha çok sürpriz var! 🐭🏔️",
+      "baslik": "Londra Hayvanat Bahçesi'nde minik bir okapi dünyaya geldi!",
+      "ozet": "Londra Hayvanat Bahçesi dün, Tai adını verdiği yavru okapinin doğduğunu müjdeledi.",
+      "metin": "Okapiyi hiç duydun mu? Bacakları zebra gibi çizgili ama aslında zürafanın akrabası olan çok sevimli bir hayvan! Hayvanat bahçesinin dün paylaştığı habere göre erkek yavru Tai, 11 Aralık'ta annesi Oni'den doğdu ve birkaç dakika içinde ayağa kalkıp ilk adımlarını attı. Bakıcılar, annesinin yanından ayrılmayan Tai'yi çok meraklı biri olarak anlatıyor. Bu, hayvanat bahçesinde 2020'den bu yana doğan ilk okapi; doğum için 14 aydan uzun beklemek gerekmiş. Okapiler doğada yalnızca Kongo Demokratik Cumhuriyeti'nin ormanlarında yaşıyor ve Tai gibi yavrular onların geleceği için umut oluyor. 🦓🦒",
       "kaynaklar": [
-        {"ad": "Newswise", "url": "https://www.newswise.com/articles/cu-scientists-discover-first-new-land-mammal-from-the-us-in-eight-decades"},
-        {"ad": "Axios", "url": "https://www.axios.com/local/boulder/2026/12/15/new-shrew-species-colorado-mammal-discovery"},
-        {"ad": "The Brighter Side", "url": "https://www.thebrighterside.news/post/first-new-us-land-mammal-in-80-years-discovered-in-colorado/"}
+        {"ad": "Parents News", "url": "https://parents-news.co.uk/featured/all-hay-in-a-manger-london-zoo-welcomes-endangered-okapi-calf-just-in-time-for-christmas/"},
+        {"ad": "The Daily Herald (Talker News)", "url": "https://www.rrdailyherald.com/news/national/zoo-welcomes-rare-okapi-calf-just-in-time-for-christmas/article_6c776b09-ae5e-52a9-aec9-f31af31eba81.html"}
       ]
     }
   ]
