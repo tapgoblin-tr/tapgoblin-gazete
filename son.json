@@ -1,87 +1,99 @@
 {
-  "tarih": "2026-12-18",
+  "tarih": "2026-12-19",
   "baski": "Sabah",
-  "sayi": 9,
+  "sayi": 10,
   "haberler": [
     {
-      "id": "trabzonspor-konferans-ligi-son-16",
-      "kat": "spor",
-      "manset": true,
-      "baslik": "Trabzonspor Belgrad'da yenildi ama son 16 biletini kaptı",
-      "ozet": "Trabzonspor dün akşam Konferans Ligi'nin son haftasında Kızılyıldız'a 2-1 kaybetti, buna rağmen ilk sekizde kalarak doğrudan son 16 turuna yükseldi.",
-      "metin": "Bordo-mavililer lig aşamasının altıncı ve son maçına dün Belgrad'daki Rajko Mitić Stadı'nda çıktı. İlk yarının bitimine iki dakika kala Tim Jabol Folcarelli'nin golüyle Trabzonspor öne geçti. İkinci yarıda Dieng 64. dakikada skoru eşitledi, Handel de 85. dakikada ev sahibine galibiyeti getiren golü attı. Paul Onuachu'nun ağları sarstığı pozisyon ise ofsayt gerekçesiyle geçersiz sayıldı. Dört galibiyet ve iki yenilgiyle 12 puan toplayan Trabzonspor, averajla yedinci sırayı aldı ve ön eleme oynamadan son 16'ya kaldı. Maçın sonlarında teknik direktör Thomas Reis itirazları nedeniyle kırmızı kart gördü.",
-      "kaynaklar": [
-        {"ad": "DHA", "url": "https://www.dha.com.tr/yerel-haberler/trabzon/kizilyildiz-trabzonspor-2-1-3002694"},
-        {"ad": "Türkgün", "url": "https://www.turkgun.com/futbol/trabzonspor-uefa-konferans-liginde-dogrudan-son-16-turuna-yukseldi/427225"},
-        {"ad": "Onedio", "url": "https://onedio.com/haber/trabzonspor-kizil-yildiz-a-2-1-maglup-oldu-ancak-ilk-8-biletini-almayi-basardi-1403530"}
-      ]
-    },
-    {
-      "id": "ecb-faiz-artirimi-yuzde-2-75",
+      "id": "bm-unifil-lubnan-cekilme-karari",
       "kat": "gundem",
-      "baslik": "Avrupa Merkez Bankası faizi yine yükseltti",
-      "ozet": "Avrupa Merkez Bankası dün üç temel faiz oranını çeyrek puan artırarak mevduat faizini yüzde 2,75'e çıkardı.",
-      "metin": "Euro Bölgesi'nin para politikasını yöneten Avrupa Merkez Bankası, yılın son toplantısında dün faiz artırımına gitti. Mevduat faizi yüzde 2,50'den 2,75'e, ana refinansman faizi de yüzde 2,65'ten 2,90'a yükseldi. Bu, bankanın haziran ve eylülden sonra 2026'daki üçüncü artırımı oldu. Banka, mart ayında başlayan ve beklenenden uzun süren enerji fiyatı şokunun genel fiyatlara yayılmasını önlemek istediğini açıkladı. Kasımda yüzde 3,7 olan Euro Bölgesi enflasyonu, yüzde 2 hedefinin hâlâ epey üzerinde bulunuyor. Banka, bundan sonraki adımları her toplantıda verilere bakarak belirleyeceğini, önceden bir yol çizmediğini bildirdi.",
+      "manset": true,
+      "ciddi": true,
+      "baslik": "BM, Lübnan'daki barış gücünün 2027'de aşamalı olarak çekilmesine karar verdi",
+      "ozet": "BM Güvenlik Konseyi dün, Lübnan'daki UNIFIL barış gücünün 2027 yılı boyunca adım adım çekilmesinin kurallarını belirleyen kararı kabul etti.",
+      "metin": "Fransa'nın hazırladığı karar metni dün New York'ta oylandı ve 13 üyenin onayıyla kabul edildi; Rusya ile Çin çekimser kaldı. UNIFIL'in mevcut görev süresi 31 Aralık 2026'da sona eriyor, askerlerin çekilmesinin ise en geç 2027'nin sonunda tamamlanması öngörülüyor. Bu geçiş döneminde güç, Litani Nehri'nin güneyinde mayın ve patlamamış mühimmat temizliği gibi işlerde Lübnan ordusuna destek vermeye devam edecek. Kararla birlikte UNIFIL'in ateşkesi izleme görevi de sona eriyor. Konsey, bölgeye yönelik uluslararası desteğin nasıl süreceğine mart sonuna kadar karar vermeyi planlıyor.",
       "kaynaklar": [
-        {"ad": "Euronews", "url": "https://www.euronews.com/2026/12/17/ecb-raises-interest-rates-for-third-time-in-2026-as-energy-shock-keeps-inflation-high"},
-        {"ad": "BabyPips", "url": "https://www.babypips.com/news/headline-ecb-rate-decision-december-2026-rate-hike-lagarde"}
+        {"ad": "Arab News", "url": "https://www.arabnews.com/middle-east/security-council-sets-terms-for-un-peacekeepers-exit-from-lebanon-strips-them-of-monitoring-role-3016962"},
+        {"ad": "Political.org", "url": "https://political.org/2026/12/18/un-security-council-adopts-french-drafted-resolution-setting-phased-unifil-withdrawal-from-lebanon-during-2027/"},
+        {"ad": "Yeni Ankara", "url": "https://www.yeniankara.com.tr/guncel/18-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-gelismeleri-194492"}
       ]
     },
     {
-      "id": "fenerbahce-maccabi-98-85-munih",
+      "id": "kasimpasa-fenerbahce-0-0",
       "kat": "spor",
-      "baslik": "Fenerbahçe Münih'te Maccabi'yi geçti, seriyi beşe çıkardı",
-      "ozet": "EuroLeague'in 18. haftasında Fenerbahçe dün Almanya'da Maccabi Tel Aviv'i 98-85 yendi.",
-      "metin": "Karşılaşma, Maccabi Tel Aviv'in ev sahibi olarak oynadığı Münih'teki BMW Park salonunda yapıldı. Sarı-lacivertliler ilk çeyreği 24-17 önde kapattı, ancak soyunma odasına 45-44 geride gitti. Üçüncü çeyreği 67-65 üstün tamamlayan Fenerbahçe, son periyodu 31-20 alarak farkı açtı. Bu sonuçla takım EuroLeague'de üst üste beşinci, sezon genelinde ise 13. galibiyetine ulaştı.",
+      "baslik": "Fenerbahçe, Kasımpaşa deplasmanında gol bulamadı",
+      "ozet": "Süper Lig'in 16. haftasında dün akşam oynanan Kasımpaşa-Fenerbahçe maçı golsüz berabere bitti.",
+      "metin": "Karşılaşma dün saat 20.00'de Kasımpaşa'nın Recep Tayyip Erdoğan Stadı'nda, hakem Ozan Ergün yönetiminde oynandı. Sarı-lacivertliler Kante, Greenwood ve Lukaku ile çok sayıda pozisyon buldu, ancak ev sahibi kalecisi Gianniotis her seferinde geçit vermedi. Kasımpaşa da Baldursson'un denemeleriyle Ederson'u yokladı. Fenerbahçe bu sonuçla ligdeki son üç deplasman maçından da beraberlikle döndü. Maçta sarı kart gören Greenwood, gelecek hafta oynanacak Amed maçında forma giyemeyecek.",
       "kaynaklar": [
-        {"ad": "Sabah", "url": "https://www.sabah.com.tr/spor/basketbol/2026/12/18/fenerbahce-potada-israili-dize-getirdi"},
-        {"ad": "Habertürk", "url": "https://www.haberturk.com/spor/fenerbahce-tarfin-98-maccabi-tel-aviv-85-mac-sonucu-fenerbahce-den-euroleague-de-ust-uste-5-galibiyet--3935861"}
+        {"ad": "Fanatik", "url": "https://www.fanatik.com.tr/fenerbahce/live-ozet-fenerbahce-zirveden-birer-birer-uzaklasiyor-kasimpasa-fenerbahce-mac-sonucu-0-0-2648542"},
+        {"ad": "Haber.com", "url": "https://www.haber.com/spor/super-lig-kasimpasa-0-fenerbahce-0-mac-sonucu-18-aralik-2026-37487"}
       ]
     },
     {
-      "id": "mistral-5-nano-flash-acik-model",
+      "id": "anadolu-efes-milano-72-77",
+      "kat": "spor",
+      "baslik": "Anadolu Efes son çeyrekte direndi ama Milano'ya yenildi",
+      "ozet": "EuroLeague'in 18. haftasında Anadolu Efes dün İstanbul'da Olimpia Milano'ya 77-72 kaybetti.",
+      "metin": "Lacivert-beyazlılar maçın ilk yarısını 45-38 geride kapattı. Üçüncü çeyrekte İtalyan ekibi farkı açtı ve Efes son periyoda 66-51 geride girdi. Son çeyrekte Matthew Strazel'in sayılarıyla toparlanan Efes, bu bölümü 21-11 kazanıp farkı eritse de geri dönüşü tamamlayamadı. Bu sonuçla Efes, EuroLeague'de 18 maçta 11. yenilgisini aldı. Takımın sıradaki rakibi Maccabi olacak.",
+      "kaynaklar": [
+        {"ad": "Eurohoops", "url": "https://www.eurohoops.net/tr/euroleague-tr/2051886/matthew-strazel-direndi-anadolu-efes-milano-karsisinda-geri-donusu-tamamlayamadi/"},
+        {"ad": "Ajansspor", "url": "https://ajansspor.com/haber/anadolu-efes-armani-olimpia-milan-72-77-741129"}
+      ]
+    },
+    {
+      "id": "tobb-kasim-sirket-istatistikleri",
+      "kat": "gundem",
+      "baslik": "Kasımda yeni şirket sayısı azaldı, kapananlar arttı",
+      "ozet": "TOBB'un dün paylaştığı verilere göre kasımda 8 bin 880 şirket kuruldu, 2 bin 875 şirket kapandı.",
+      "metin": "Türkiye Odalar ve Borsalar Birliği, kasım ayına ait kurulan ve kapanan şirket istatistiklerini dün açıkladı. Yeni kurulan şirket sayısı ekime göre yüzde 1,9, geçen yılın aynı ayına göre ise yüzde 6,5 geriledi. Kapanan şirket sayısı ise bir önceki aya göre yüzde 11, geçen yılın kasımına göre yüzde 15,9 yükseldi. Yılın ilk 11 ayına bakıldığında kurulan şirket sayısı geçen yılın aynı dönemine göre yüzde 2,2 artış gösterdi. Aynı dönemde kapanan şirket sayısı ise hemen hemen değişmedi.",
+      "kaynaklar": [
+        {"ad": "Ekonomist (AA)", "url": "https://www.ekonomist.com.tr/ekonomi-haberleri/tobb-acikladi-2026-yilinin-11-ayinda-kurulan-ve-kapanan-sirket-sayisi-belli-oldu-82072"},
+        {"ad": "Türkgün", "url": "https://www.turkgun.com/ekonomi/tobb-kurulan-sirket-sayisi-kasimda-azaldi/427309"}
+      ]
+    },
+    {
+      "id": "openai-kamu-yarari-raporu",
       "kat": "teknoloji",
-      "baslik": "Mistral'den iki yeni açık yapay zekâ modeli",
-      "ozet": "Fransız yapay zekâ şirketi Mistral dün, ağırlıklarını herkesin indirebileceği Nano ve Flash adlı iki yeni modelin ön izleme sürümünü yayımladı.",
-      "metin": "Mistral'in dün duyurduğu modeller Nvidia ile birlikte sıfırdan eğitildi. Daha küçük olan Nano, tek bir Nvidia H100 ekran kartında çalışabiliyor ve yoğun belge inceleme gibi işler için tasarlandı. 422 milyar parametreli Flash ise finans, yazılım ajanları ve siber savunma gibi daha ağır görevleri hedefliyor; bunun için sekiz H100 ya da daha yeni nesil iki kart gerekiyor. Şirket, bu adımla açık modeller alanında öne çıkan Çinli rakiplerle yarışmayı amaçlıyor. Modeller, yıllık geliri bir milyar doları aşan büyük şirketlerden ayrıca anlaşma isteyen özel bir lisansla sunuldu.",
+      "baslik": "OpenAI ilk kamu yararı raporunu yayımladı",
+      "ozet": "OpenAI dün yayımladığı ilk kamu yararı etki raporunda, ChatGPT'yi her hafta 1,2 milyardan fazla kişinin kullandığını açıkladı.",
+      "metin": "Şirketin dün paylaştığı rapor, yapay zekâ araçlarının nasıl ve kimler tarafından kullanıldığına dair çeşitli rakamlar içeriyor. Rapora göre haftalık kullanıcıların yüzde 90'ından fazlası hizmeti ücretsiz kullanıyor. Her hafta 300 milyonu aşkın kişinin sağlıkla ilgili sorular sorduğu belirtiliyor. OpenAI, bu yıl güvenlik gerekçesiyle en gelişmiş modellerinin eğitimine iki kez ara verdiğini ve bir modelin çıkışını ertelediğini de duyurdu. Raporda ayrıca veri merkezlerinde sorgu başına harcanan elektrik ve suyun bu yıl belirgin şekilde azaldığı ifade edildi.",
       "kaynaklar": [
-        {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"},
-        {"ad": "The Neuron", "url": "https://www.theneuron.ai/news/mistral-5-nano-flash-powerful-ai-lower-costs/"},
-        {"ad": "Startup Fortune", "url": "https://startupfortune.com/mistral-releases-nano-and-flash-5-open-models-to-take-on-deepseek-and-kimi/"}
+        {"ad": "Times of AI", "url": "https://www.timesofai.com/news/openai-public-benefit-impact-report-weekly-users/"},
+        {"ad": "PANews", "url": "https://panews.io/articles/01a28894-b503-76fe-a003-659683fc9742"}
       ]
     },
     {
-      "id": "slim-ay-mantosu-kayasi",
+      "id": "desi-1917-kadim-yildiz",
       "kat": "bilim",
-      "baslik": "Japon uzay aracı Ay'ın derinliklerinden gelen bir kaya buldu",
-      "ozet": "Japonya'nın SLIM iniş aracının verilerini inceleyen bilim insanları dün, Ay'ın manto katmanından geldiği düşünülen bir kayayı tanıttı.",
-      "metin": "SLIM, Ocak 2024'te Ay'daki Nektar Denizi bölgesine hassas bir iniş yapmıştı. Araştırmacılar, aracın kameralarıyla incelenen on kayalık bir grubun içinde, benekli görünümü yüzünden Dalmaçyalı adı verilen bir taşa odaklandı. Olivin minerali bakımından zengin olan bu kayanın, Ay'ın kabuğun altındaki manto katmanından yüzeye çıktığı düşünülüyor. Bilim insanları uzun süredir böyle bir mantodan somut bir örnek arıyordu. Dün Science ve Science Advances dergilerinde yayımlanan iki çalışma, bulgunun Ay'ın genç dönemindeki magma okyanusunun nasıl soğuduğunu anlamaya yardım edeceğini belirtiyor.",
+      "baslik": "13 milyar yaşında olabilecek tuhaf bir yıldız bulundu",
+      "ozet": "Avrupa Güney Gözlemevi dün, demir bakımından son derece fakir ama ağır elementlerce zengin DESI 1917 adlı yıldızı tanıttı.",
+      "metin": "Yıldız ilk olarak DESI adlı gökyüzü taramasının verilerinde fark edildi, ardından Şili'deki Çok Büyük Teleskop ve İspanya'daki Gran Telescopio Canarias ile incelendi. Ölçümlere göre DESI 1917, Güneş'in içerdiği demirin milyonda birinden bile daha azına sahip. Buna karşın stronsiyum ve baryum gibi daha ağır elementler açısından beklenmedik derecede zengin. Bilim insanları bu bileşimin daha önce hiç görülmediğini ve yıldızın 13 milyar yıldan yaşlı olabileceğini belirtiyor. Kanarya Astrofizik Enstitüsü'nden David Aguado liderliğindeki çalışma, evrendeki ilk yıldızların nasıl oluştuğuna dair ipuçları sunuyor.",
       "kaynaklar": [
-        {"ad": "EurekAlert!", "url": "https://www.eurekalert.org/news-releases/1155750"},
-        {"ad": "Orbital Wire", "url": "https://orbital-wire.com/planetary-science-skywatching/jaxa-slim-lander-finds-lunar-mantle-overturn-evidence/"}
+        {"ad": "ESO", "url": "https://www.eso.org/public/news/eso2616/"},
+        {"ad": "ZME Science", "url": "https://www.zmescience.com/space/astronomers-baffled-by-13-billion-year-old-star-that-seems-to-have-gotten-ahead-of-cosmic-evolution/"}
       ]
     },
     {
-      "id": "umman-tas-aletler-afrika-gocu",
-      "kat": "bilim",
-      "baslik": "Umman'daki taş aletler yarım kalmış bir göçü anlatıyor",
-      "ozet": "Science dergisinde dün yayımlanan bir araştırma, yaklaşık 100 bin yıl önce Afrika'dan Arabistan'a geçen bir insan topluluğunun izlerini ortaya koydu.",
-      "metin": "Araştırmacılar, Umman'ın güneyindeki Dhofar bölgesinde yer alan üç alanda Nubya Levallois adı verilen bir teknikle yapılmış taş aletler inceledi. Tortuların tarihlendirilmesi, aletlerin yaklaşık 107 bin ile 95 bin yıl öncesine ait olduğunu gösterdi. Ekibe göre bu insanlar, bölgenin yağışlı ve otlak olduğu bir dönemde Kızıldeniz'in güneyinden geçerek iç kesimlere yayıldı. İklim kuraklaşınca topluluğun izleri de ortadan kayboldu. Bilim insanları bunu, yaklaşık 70 bin yıl önceki büyük göçten önce yaşanmış ve başarıya ulaşmamış bir çıkış olarak yorumluyor. Alanlarda insan kalıntısı bulunmadı.",
+      "id": "altin-taka-film-festivali-oduller",
+      "kat": "magazin",
+      "baslik": "Altın Taka Film Festivali'nde Türkan Şoray'a onur ödülü",
+      "ozet": "Trabzon'da düzenlenen 2. Altın Taka Film Festivali'nin ödülleri dün akşam düzenlenen törenle sahiplerini buldu.",
+      "metin": "Tören, Karadeniz Teknik Üniversitesi Atatürk Kültür Merkezi'nde yapıldı. Türk sinemasının usta ismi Türkan Şoray onur ödülüne layık görüldü. Zafer Algöz ile Ece Uslu yaşam boyu başarı, Attila Olgaç ile Meriç Başaran da emek ödülü aldı. Ulusal belgesel yarışmasında en iyi film ödülünü \"Koca Dünya\", kısa kurmaca dalında ise \"Bir Gece Kadar Uzak\" kazandı. Bu yıl yapay zekâyla üretilen kısa filmler de ayrı bir kategoride yarıştı ve bu dalda \"Yüce Sezar\" birinci seçildi.",
       "kaynaklar": [
-        {"ad": "EurekAlert!", "url": "https://www.eurekalert.org/news-releases/1155722"},
-        {"ad": "The National", "url": "https://www.thenationalnews.com/news/gulf/2026/12/17/stone-tools-reveal-pioneer-humans-left-africa-for-oman-100000-years-ago/"}
+        {"ad": "Son Dakika (AA)", "url": "https://www.sondakika.com/kultur-sanat/haber-trabzon-altin-taka-film-festivali-nde-oduller-20540577/"},
+        {"ad": "Aydınlık", "url": "https://www.aydinlik.com.tr/haber/trabzon-altin-taka-film-festivali-odulleri-604262"},
+        {"ad": "Trabzonhaber24", "url": "https://www.trabzonhaber24.com/trabzonda-altin-taka-film-festivali-muhtesem-odul-toreni-ile-hafizalara-kazindi"}
       ]
     },
     {
-      "id": "cocuk-londra-okapi-yavrusu-tai",
+      "id": "cocuk-karanlikta-parlayan-tahta",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Londra Hayvanat Bahçesi'nde minik bir okapi dünyaya geldi!",
-      "ozet": "Londra Hayvanat Bahçesi dün, Tai adını verdiği yavru okapinin doğduğunu müjdeledi.",
-      "metin": "Okapiyi hiç duydun mu? Bacakları zebra gibi çizgili ama aslında zürafanın akrabası olan çok sevimli bir hayvan! Hayvanat bahçesinin dün paylaştığı habere göre erkek yavru Tai, 11 Aralık'ta annesi Oni'den doğdu ve birkaç dakika içinde ayağa kalkıp ilk adımlarını attı. Bakıcılar, annesinin yanından ayrılmayan Tai'yi çok meraklı biri olarak anlatıyor. Bu, hayvanat bahçesinde 2020'den bu yana doğan ilk okapi; doğum için 14 aydan uzun beklemek gerekmiş. Okapiler doğada yalnızca Kongo Demokratik Cumhuriyeti'nin ormanlarında yaşıyor ve Tai gibi yavrular onların geleceği için umut oluyor. 🦓🦒",
+      "baslik": "Karanlıkta parlayan tahta yaptılar!",
+      "ozet": "İsviçreli bilim insanları dün, minik bir mantar sayesinde karanlıkta yeşilimsi bir ışıkla parlayan tahtayı tanıttı.",
+      "metin": "Bazı mantarlar ateş böcekleri gibi kendi ışığını üretebiliyor, biliyor muydun? İsviçre'deki Empa enstitüsünde çalışan araştırmacılar, böyle ışıldayan bir mantarı dişbudak, kayın, akçaağaç ve çam tahtalarının içinde büyüttü. Mantar tahtaya yerleşince tahta karanlıkta mavi-yeşil bir ışıkla parlamaya başladı! En parlak hâline birkaç ay içinde ulaşan tahtalardan bazıları, iyi bakılınca iki yıldan uzun süre ışıldamayı sürdürdü. Ekip, bu tahtadan elektrik gerektirmeden parlayan kolyeler ve süs eşyaları yapılabileceğini söylüyor. 🍄✨",
       "kaynaklar": [
-        {"ad": "Parents News", "url": "https://parents-news.co.uk/featured/all-hay-in-a-manger-london-zoo-welcomes-endangered-okapi-calf-just-in-time-for-christmas/"},
-        {"ad": "The Daily Herald (Talker News)", "url": "https://www.rrdailyherald.com/news/national/zoo-welcomes-rare-okapi-calf-just-in-time-for-christmas/article_6c776b09-ae5e-52a9-aec9-f31af31eba81.html"}
+        {"ad": "EurekAlert!", "url": "https://www.eurekalert.org/news-releases/1155141"},
+        {"ad": "ScienceAlert", "url": "https://www.sciencealert.com/scientists-created-a-biohybrid-wood-that-glows-in-the-dark"}
       ]
     }
   ]
