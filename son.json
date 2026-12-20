@@ -1,99 +1,92 @@
 {
-  "tarih": "2026-12-19",
+  "tarih": "2026-12-20",
   "baski": "Sabah",
-  "sayi": 10,
+  "sayi": 11,
   "haberler": [
     {
-      "id": "bm-unifil-lubnan-cekilme-karari",
+      "id": "rusya-ihracat-gecis-belgeleri-2027",
       "kat": "gundem",
       "manset": true,
-      "ciddi": true,
-      "baslik": "BM, Lübnan'daki barış gücünün 2027'de aşamalı olarak çekilmesine karar verdi",
-      "ozet": "BM Güvenlik Konseyi dün, Lübnan'daki UNIFIL barış gücünün 2027 yılı boyunca adım adım çekilmesinin kurallarını belirleyen kararı kabul etti.",
-      "metin": "Fransa'nın hazırladığı karar metni dün New York'ta oylandı ve 13 üyenin onayıyla kabul edildi; Rusya ile Çin çekimser kaldı. UNIFIL'in mevcut görev süresi 31 Aralık 2026'da sona eriyor, askerlerin çekilmesinin ise en geç 2027'nin sonunda tamamlanması öngörülüyor. Bu geçiş döneminde güç, Litani Nehri'nin güneyinde mayın ve patlamamış mühimmat temizliği gibi işlerde Lübnan ordusuna destek vermeye devam edecek. Kararla birlikte UNIFIL'in ateşkesi izleme görevi de sona eriyor. Konsey, bölgeye yönelik uluslararası desteğin nasıl süreceğine mart sonuna kadar karar vermeyi planlıyor.",
+      "baslik": "Rusya'ya kara yolu ihracatında yeni geçiş belgeleri 31 Aralık'ta açılıyor",
+      "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu dün Meclis'te, bu yıl için ayrılan geçiş belgelerinin bittiğini ve 2027 belgelerinin yıl başında kullanıma gireceğini söyledi.",
+      "metin": "Uraloğlu bu açıklamayı dün TBMM Genel Kurulu'nda, 2025 yılı kesin hesap teklifi görüşülürken milletvekillerinin sorularını yanıtladığı sırada yaptı. Bakana göre Türkiye'den Rusya'ya kara yoluyla yapılan taşımacılık için bu yıl elde edilen yaklaşık 40 bin geçiş belgesinin tamamı kullanıldı ve ek belge alınamadı. Bakan, 2027 yılına ait belgelerin şimdiden temin edildiğini ve 31 Aralık gece yarısından itibaren kullanılabileceğini belirtti. Uraloğlu ayrıca Karadeniz'deki güvenlik riskleri nedeniyle Akdeniz limanlarından Rusya'ya deniz yoluyla yapılan yaş meyve ve sebze sevkiyatının durduğunu aktardı. Konu, özellikle narenciye ve sebze ihracatçılarını yakından ilgilendiriyor.",
       "kaynaklar": [
-        {"ad": "Arab News", "url": "https://www.arabnews.com/middle-east/security-council-sets-terms-for-un-peacekeepers-exit-from-lebanon-strips-them-of-monitoring-role-3016962"},
-        {"ad": "Political.org", "url": "https://political.org/2026/12/18/un-security-council-adopts-french-drafted-resolution-setting-phased-unifil-withdrawal-from-lebanon-during-2027/"},
-        {"ad": "Yeni Ankara", "url": "https://www.yeniankara.com.tr/guncel/18-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-gelismeleri-194492"}
+        {"ad": "Patronlar Dünyası", "url": "https://www.patronlardunyasi.com/bakan-uraloglu-acikladi-rusyaya-kara-yolu-ihracatinda-bu-yilin-40-bin-gecis-belgesi-bitti-deniz-yoluyla-yas-meyve-ve-sebze-ihracati-da-durdu"},
+        {"ad": "Yeni Şafak", "url": "https://www.yenisafak.com/ekonomi/rusyaya-ihracatta-2027-belgeleri-hazir-4884265"},
+        {"ad": "Yeni Ankara", "url": "https://www.yeniankara.com.tr/guncel/rusyaya-ihracatta-gecis-kotasi-doldu-bakan-uraloglu-tarih-verdi-194585"}
       ]
     },
     {
-      "id": "kasimpasa-fenerbahce-0-0",
-      "kat": "spor",
-      "baslik": "Fenerbahçe, Kasımpaşa deplasmanında gol bulamadı",
-      "ozet": "Süper Lig'in 16. haftasında dün akşam oynanan Kasımpaşa-Fenerbahçe maçı golsüz berabere bitti.",
-      "metin": "Karşılaşma dün saat 20.00'de Kasımpaşa'nın Recep Tayyip Erdoğan Stadı'nda, hakem Ozan Ergün yönetiminde oynandı. Sarı-lacivertliler Kante, Greenwood ve Lukaku ile çok sayıda pozisyon buldu, ancak ev sahibi kalecisi Gianniotis her seferinde geçit vermedi. Kasımpaşa da Baldursson'un denemeleriyle Ederson'u yokladı. Fenerbahçe bu sonuçla ligdeki son üç deplasman maçından da beraberlikle döndü. Maçta sarı kart gören Greenwood, gelecek hafta oynanacak Amed maçında forma giyemeyecek.",
-      "kaynaklar": [
-        {"ad": "Fanatik", "url": "https://www.fanatik.com.tr/fenerbahce/live-ozet-fenerbahce-zirveden-birer-birer-uzaklasiyor-kasimpasa-fenerbahce-mac-sonucu-0-0-2648542"},
-        {"ad": "Haber.com", "url": "https://www.haber.com/spor/super-lig-kasimpasa-0-fenerbahce-0-mac-sonucu-18-aralik-2026-37487"}
-      ]
-    },
-    {
-      "id": "anadolu-efes-milano-72-77",
-      "kat": "spor",
-      "baslik": "Anadolu Efes son çeyrekte direndi ama Milano'ya yenildi",
-      "ozet": "EuroLeague'in 18. haftasında Anadolu Efes dün İstanbul'da Olimpia Milano'ya 77-72 kaybetti.",
-      "metin": "Lacivert-beyazlılar maçın ilk yarısını 45-38 geride kapattı. Üçüncü çeyrekte İtalyan ekibi farkı açtı ve Efes son periyoda 66-51 geride girdi. Son çeyrekte Matthew Strazel'in sayılarıyla toparlanan Efes, bu bölümü 21-11 kazanıp farkı eritse de geri dönüşü tamamlayamadı. Bu sonuçla Efes, EuroLeague'de 18 maçta 11. yenilgisini aldı. Takımın sıradaki rakibi Maccabi olacak.",
-      "kaynaklar": [
-        {"ad": "Eurohoops", "url": "https://www.eurohoops.net/tr/euroleague-tr/2051886/matthew-strazel-direndi-anadolu-efes-milano-karsisinda-geri-donusu-tamamlayamadi/"},
-        {"ad": "Ajansspor", "url": "https://ajansspor.com/haber/anadolu-efes-armani-olimpia-milan-72-77-741129"}
-      ]
-    },
-    {
-      "id": "tobb-kasim-sirket-istatistikleri",
+      "id": "hurmuz-tanker-patlamalari",
       "kat": "gundem",
-      "baslik": "Kasımda yeni şirket sayısı azaldı, kapananlar arttı",
-      "ozet": "TOBB'un dün paylaştığı verilere göre kasımda 8 bin 880 şirket kuruldu, 2 bin 875 şirket kapandı.",
-      "metin": "Türkiye Odalar ve Borsalar Birliği, kasım ayına ait kurulan ve kapanan şirket istatistiklerini dün açıkladı. Yeni kurulan şirket sayısı ekime göre yüzde 1,9, geçen yılın aynı ayına göre ise yüzde 6,5 geriledi. Kapanan şirket sayısı ise bir önceki aya göre yüzde 11, geçen yılın kasımına göre yüzde 15,9 yükseldi. Yılın ilk 11 ayına bakıldığında kurulan şirket sayısı geçen yılın aynı dönemine göre yüzde 2,2 artış gösterdi. Aynı dönemde kapanan şirket sayısı ise hemen hemen değişmedi.",
+      "ciddi": true,
+      "baslik": "İran: Hürmüz Boğazı'nın doğusunda iki tankerde daha patlama oldu",
+      "ozet": "İran Devrim Muhafızları dün akşam, Hürmüz Boğazı'nın doğusunda petrol aktarımı yapan iki tankerde patlama meydana geldiğini duyurdu.",
+      "metin": "Açıklama, Devrim Muhafızları tarafından dün yazılı olarak yapıldı. Muhafızlara göre tankerler, gemiden gemiye petrol aktarımı sırasında izin verilmeyen bir bölgeden geçmeye çalışıyordu. Aynı gün daha önce iki tankerin daha benzer şekilde hasar gördüğü bildirilmişti, böylece gün içinde etkilenen tanker sayısı dörde çıktı. Gemilerin kimliği, hasarın boyutu ve can kaybı olup olmadığı konusunda bağımsız bir bilgi henüz paylaşılmadı. Hürmüz Boğazı, bu yıl bölgede yaşanan çatışmalar nedeniyle uzun süredir deniz trafiğine kısıtlı durumda bulunuyor.",
       "kaynaklar": [
-        {"ad": "Ekonomist (AA)", "url": "https://www.ekonomist.com.tr/ekonomi-haberleri/tobb-acikladi-2026-yilinin-11-ayinda-kurulan-ve-kapanan-sirket-sayisi-belli-oldu-82072"},
-        {"ad": "Türkgün", "url": "https://www.turkgun.com/ekonomi/tobb-kurulan-sirket-sayisi-kasimda-azaldi/427309"}
+        {"ad": "Dünya (AA)", "url": "https://www.dunya.com/dunya/hurmuz-bogazinda-iki-petrol-tankerinde-daha-patlama-haberi-851582"},
+        {"ad": "Milli Nizam", "url": "https://www.millinizam.com/dunya/hurmuz-petrol-aktaran-2-tankerde-patlama/50689/"},
+        {"ad": "Yeni Ankara", "url": "https://www.yeniankara.com.tr/guncel/19-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-iste-carpici-gelismeler-194592"}
       ]
     },
     {
-      "id": "openai-kamu-yarari-raporu",
-      "kat": "teknoloji",
-      "baslik": "OpenAI ilk kamu yararı raporunu yayımladı",
-      "ozet": "OpenAI dün yayımladığı ilk kamu yararı etki raporunda, ChatGPT'yi her hafta 1,2 milyardan fazla kişinin kullandığını açıkladı.",
-      "metin": "Şirketin dün paylaştığı rapor, yapay zekâ araçlarının nasıl ve kimler tarafından kullanıldığına dair çeşitli rakamlar içeriyor. Rapora göre haftalık kullanıcıların yüzde 90'ından fazlası hizmeti ücretsiz kullanıyor. Her hafta 300 milyonu aşkın kişinin sağlıkla ilgili sorular sorduğu belirtiliyor. OpenAI, bu yıl güvenlik gerekçesiyle en gelişmiş modellerinin eğitimine iki kez ara verdiğini ve bir modelin çıkışını ertelediğini de duyurdu. Raporda ayrıca veri merkezlerinde sorgu başına harcanan elektrik ve suyun bu yıl belirgin şekilde azaldığı ifade edildi.",
+      "id": "galatasaray-alanyaspor-1-1",
+      "kat": "spor",
+      "baslik": "Galatasaray, Alanyaspor'a son dakikada yakalandı: 1-1",
+      "ozet": "Süper Lig'in 16. haftasında dün RAMS Park'ta oynanan Galatasaray-Alanyaspor maçı, konuk ekibin 89. dakikada bulduğu golle berabere bitti.",
+      "metin": "Sarı-kırmızılılar maçın 10. dakikasında Lucas Torreira'nın golüyle öne geçti ve ilk yarıyı bu skorla kapattı. İkinci yarıda Uğurcan Çakır'ın önemli kurtarışlarıyla üstünlüğünü koruyan Galatasaray, 89. dakikada Cédric'in golüne engel olamadı. Teknik direktör Okan Buruk maçtan sonra, son anda gelen golün takımda yenilgi kadar üzüntü yarattığını söyledi. Haftanın dünkü diğer maçlarında Konyaspor sahasında Eyüpspor'u 1-0 yendi, Başakşehir ile Erzurumspor ise 1-1 berabere kaldı. Galatasaray 39 puanla zirvede yer alırken, 34 puanlı Trabzonspor pazartesi günü Kocaelispor'u ağırlayacak.",
       "kaynaklar": [
-        {"ad": "Times of AI", "url": "https://www.timesofai.com/news/openai-public-benefit-impact-report-weekly-users/"},
-        {"ad": "PANews", "url": "https://panews.io/articles/01a28894-b503-76fe-a003-659683fc9742"}
+        {"ad": "Fanatik", "url": "https://www.fanatik.com.tr/galatasaray/live-ozet-galatasaray-son-dakikalarda-yikildi-galatasaray-alanyaspor-mac-sonucu-1-1-2648688"},
+        {"ad": "Türkgün", "url": "https://www.turkgun.com/futbol/super-lig-puan-durumu-galatasaray-zirve-yarisinda-puan-kaybetti/427719"},
+        {"ad": "Son Dakika (AA)", "url": "https://www.sondakika.com/spor/haber-okan-buruk-alanyaspor-ile-1-1-kalan-macta-son-20542793/"}
       ]
     },
     {
-      "id": "desi-1917-kadim-yildiz",
-      "kat": "bilim",
-      "baslik": "13 milyar yaşında olabilecek tuhaf bir yıldız bulundu",
-      "ozet": "Avrupa Güney Gözlemevi dün, demir bakımından son derece fakir ama ağır elementlerce zengin DESI 1917 adlı yıldızı tanıttı.",
-      "metin": "Yıldız ilk olarak DESI adlı gökyüzü taramasının verilerinde fark edildi, ardından Şili'deki Çok Büyük Teleskop ve İspanya'daki Gran Telescopio Canarias ile incelendi. Ölçümlere göre DESI 1917, Güneş'in içerdiği demirin milyonda birinden bile daha azına sahip. Buna karşın stronsiyum ve baryum gibi daha ağır elementler açısından beklenmedik derecede zengin. Bilim insanları bu bileşimin daha önce hiç görülmediğini ve yıldızın 13 milyar yıldan yaşlı olabileceğini belirtiyor. Kanarya Astrofizik Enstitüsü'nden David Aguado liderliğindeki çalışma, evrendeki ilk yıldızların nasıl oluştuğuna dair ipuçları sunuyor.",
+      "id": "brentford-newcastle-1-4",
+      "kat": "spor",
+      "baslik": "Newcastle, 10 kişi kalan Brentford'u deplasmanda 4-1 yendi",
+      "ozet": "Premier Lig'de dün oynanan maçta Newcastle United, geriye düştüğü karşılaşmada Brentford'u 4-1 mağlup etti.",
+      "metin": "Brentford, Dango Ouattara'nın 4. dakikadaki golüyle maça hızlı başladı. Ev sahibinin kalecisi Caoimhín Kelleher, 31. dakikada Joelinton'a yaptığı faul nedeniyle doğrudan kırmızı kart gördü ve oyun dengesi değişti. Harvey Barnes 34. dakikada serbest vuruştan skoru eşitledi, ikinci yarının başında Joelinton kafayla Newcastle'ı öne geçirdi. Barnes 51. dakikada ikinci golünü attı, Matías Fernández-Pardo da 57. dakikada skoru 4-1'e taşıdı. Bu sonuçla Newcastle, beşinci sıradaki Brentford ile puanları eşitleyip altıncı basamağa yükseldi.",
       "kaynaklar": [
-        {"ad": "ESO", "url": "https://www.eso.org/public/news/eso2616/"},
-        {"ad": "ZME Science", "url": "https://www.zmescience.com/space/astronomers-baffled-by-13-billion-year-old-star-that-seems-to-have-gotten-ahead-of-cosmic-evolution/"}
+        {"ad": "Sky Sports", "url": "https://www.skysports.com/football/brentford-vs-newcastle-united/report/559596"},
+        {"ad": "TNT Sports", "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/brentford-newcastle-united_mtc21883003/live-commentary.shtml"},
+        {"ad": "ESPN", "url": "https://www.espn.com/soccer/report/_/gameId/401879203"}
       ]
     },
     {
-      "id": "altin-taka-film-festivali-oduller",
+      "id": "avengers-doomsday-dune-3-gise",
       "kat": "magazin",
-      "baslik": "Altın Taka Film Festivali'nde Türkan Şoray'a onur ödülü",
-      "ozet": "Trabzon'da düzenlenen 2. Altın Taka Film Festivali'nin ödülleri dün akşam düzenlenen törenle sahiplerini buldu.",
-      "metin": "Tören, Karadeniz Teknik Üniversitesi Atatürk Kültür Merkezi'nde yapıldı. Türk sinemasının usta ismi Türkan Şoray onur ödülüne layık görüldü. Zafer Algöz ile Ece Uslu yaşam boyu başarı, Attila Olgaç ile Meriç Başaran da emek ödülü aldı. Ulusal belgesel yarışmasında en iyi film ödülünü \"Koca Dünya\", kısa kurmaca dalında ise \"Bir Gece Kadar Uzak\" kazandı. Bu yıl yapay zekâyla üretilen kısa filmler de ayrı bir kategoride yarıştı ve bu dalda \"Yüce Sezar\" birinci seçildi.",
+      "baslik": "Avengers: Doomsday ilk gününde gişe rekoru kırdı",
+      "ozet": "Dün açıklanan ilk verilere göre Avengers: Doomsday, ABD ve Kanada'da vizyona girdiği ilk günde 180 milyon dolar hasılat elde etti.",
+      "metin": "Marvel'in yeni filmi, perşembe akşamki özel gösterimlerle birlikte cuma günü Kuzey Amerika'da 180 milyon dolarlık bilet sattı. Bu rakamla film, bu yılın başında Spider-Man: Brand New Day'in kırdığı ilk gün rekorunu geride bıraktı. Aynı hafta sonu vizyona giren Dune: Part Three de ilk gününde yaklaşık 40 milyon dolar toplayarak serinin en iyi açılış gününü yaşadı. Sektör tahminlerine göre Avengers: Doomsday hafta sonunu yaklaşık 377 milyon dolarla, Dune: Part Three ise 80 milyon dolar civarında kapatabilir. İki filmin etkisiyle Kuzey Amerika sinemalarında tüm zamanların en kalabalık hafta sonlarından birinin yaşanması bekleniyor.",
       "kaynaklar": [
-        {"ad": "Son Dakika (AA)", "url": "https://www.sondakika.com/kultur-sanat/haber-trabzon-altin-taka-film-festivali-nde-oduller-20540577/"},
-        {"ad": "Aydınlık", "url": "https://www.aydinlik.com.tr/haber/trabzon-altin-taka-film-festivali-odulleri-604262"},
-        {"ad": "Trabzonhaber24", "url": "https://www.trabzonhaber24.com/trabzonda-altin-taka-film-festivali-muhtesem-odul-toreni-ile-hafizalara-kazindi"}
+        {"ad": "Boxoffice Pro", "url": "https://www.boxofficepro.com/early-weekend-estimates-domestic-box-office-on-pace-for-record-weekend-as-avengers-doomsday-tracks-to-377m-dune-part-three-to-79m-debuts/"},
+        {"ad": "FandomWire", "url": "https://fandomwire.com/dune-part-three-40-million-biggest-opening/"},
+        {"ad": "The Outside Scoop", "url": "https://scottmendelson.substack.com/p/friday-box-office-dune-acting-like-avengers-does-not-exist"}
       ]
     },
     {
-      "id": "cocuk-karanlikta-parlayan-tahta",
+      "id": "amazon-leo-lf-04-firlatma",
+      "kat": "teknoloji",
+      "baslik": "Amazon'un 24 internet uydusu daha yörüngeye ulaştı",
+      "ozet": "SpaceX'in Falcon 9 roketi dün Florida'dan, Amazon'un uydu internet ağı Amazon Leo için 24 uyduyu uzaya taşıdı.",
+      "metin": "Roket, kötü hava nedeniyle birkaç saat bekledikten sonra Türkiye saatiyle dün 14.18'de Cape Canaveral'dan havalandı. SpaceX, fırlatmadan yaklaşık bir saat sonra uyduların tamamının başarıyla ayrıldığını duyurdu. Uydular önce yaklaşık 465 kilometre yükseğe bırakıldı, ardından kendi motorlarıyla 630 kilometrelik çalışma yörüngelerine yükselecek. Roketin ilk kademesi bu görevle 30. uçuşunu tamamladı ve Atlantik Okyanusu'ndaki insansız gemiye geri indi. Amazon Leo, dünyanın dört bir yanına uzaydan internet ulaştırmayı hedefleyen ve Starlink'e rakip olarak geliştirilen bir proje.",
+      "kaynaklar": [
+        {"ad": "TeslaNorth", "url": "https://teslanorth.com/2026/12/19/spacex-amazon-leo-lf04-launch-24-satellites/"},
+        {"ad": "IBTimes Australia", "url": "https://www.ibtimes.com.au/spacex-launches-amazon-leo-satellites-florida-2026-1881066"},
+        {"ad": "Next Spaceflight", "url": "https://nextspaceflight.com/launches/details/8149/"}
+      ]
+    },
+    {
+      "id": "cocuk-30-kez-ucan-roket",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Karanlıkta parlayan tahta yaptılar!",
-      "ozet": "İsviçreli bilim insanları dün, minik bir mantar sayesinde karanlıkta yeşilimsi bir ışıkla parlayan tahtayı tanıttı.",
-      "metin": "Bazı mantarlar ateş böcekleri gibi kendi ışığını üretebiliyor, biliyor muydun? İsviçre'deki Empa enstitüsünde çalışan araştırmacılar, böyle ışıldayan bir mantarı dişbudak, kayın, akçaağaç ve çam tahtalarının içinde büyüttü. Mantar tahtaya yerleşince tahta karanlıkta mavi-yeşil bir ışıkla parlamaya başladı! En parlak hâline birkaç ay içinde ulaşan tahtalardan bazıları, iyi bakılınca iki yıldan uzun süre ışıldamayı sürdürdü. Ekip, bu tahtadan elektrik gerektirmeden parlayan kolyeler ve süs eşyaları yapılabileceğini söylüyor. 🍄✨",
+      "baslik": "Tam 30 kez uçan roket yine eve döndü!",
+      "ozet": "Dün uzaya 24 uydu götüren bir roketin alt parçası, 30. yolculuğunu bitirip denizdeki bir gemiye tıpatıp kondu.",
+      "metin": "Roketler eskiden bir kez uçar ve bir daha kullanılamazdı, biliyor muydun? Dün Amerika'nın Florida eyaletinden kalkan Falcon 9 adlı roket, internet sağlayacak 24 uyduyu uzaya bıraktı. Görevini bitiren alt kademesi ise geri dönüp okyanusun ortasındaki kocaman bir gemiye dimdik indi. Bu parça daha önce astronotları ve dev bir uzay teleskobunu da taşımıştı, dünkü uçuş onun tam 30. yolculuğuydu! Roketleri tekrar tekrar kullanmak, uzay yolculuklarını daha ucuz ve çevreye daha dost hâle getiriyor. 🚀🌊",
       "kaynaklar": [
-        {"ad": "EurekAlert!", "url": "https://www.eurekalert.org/news-releases/1155141"},
-        {"ad": "ScienceAlert", "url": "https://www.sciencealert.com/scientists-created-a-biohybrid-wood-that-glows-in-the-dark"}
+        {"ad": "IBTimes Australia", "url": "https://www.ibtimes.com.au/spacex-launches-amazon-leo-satellites-florida-2026-1881066"},
+        {"ad": "TeslaNorth", "url": "https://teslanorth.com/2026/12/19/spacex-amazon-leo-lf04-launch-24-satellites/"}
       ]
     }
   ]
