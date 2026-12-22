@@ -1,90 +1,91 @@
 {
-  "tarih": "2026-12-21",
+  "tarih": "2026-12-22",
   "baski": "Sabah",
-  "sayi": 12,
+  "sayi": 13,
   "haberler": [
     {
-      "id": "van-muradiye-5-7-deprem",
+      "id": "konya-karatay-bina-coktu",
       "kat": "gundem",
       "manset": true,
       "ciddi": true,
-      "baslik": "Van'ın Muradiye ilçesinde 5,7 büyüklüğünde deprem: 5 kişi yaralandı",
-      "ozet": "Dün gece saat 00.36'da Van'ın Muradiye ilçesinde meydana gelen 5,7 büyüklüğündeki deprem çevre illerde de hissedildi, can kaybı bildirilmedi.",
-      "metin": "AFAD verilerine göre deprem 20 Aralık'ın ilk dakikalarında, yerin yaklaşık 10 kilometre altında gerçekleşti. Sarsıntı Van'ın yanı sıra Ağrı, Iğdır, Hakkari ve Bitlis'te de hissedildi. İçişleri Bakanı Mustafa Çiftçi'nin açıklamasına göre 5 kişi hafif yaralandı ve bunların bir kısmı gün içinde taburcu edildi. İlçede bazı evlerde çatlaklar ve kısmi hasar oluştu, birkaç ahır yıkıldı ve bir caminin minaresinin üst kısmı zarar gördü. Gün boyunca yüzlerce artçı sarsıntı kaydedilirken Muradiye'deki okullarda 21 ve 22 Aralık'ta eğitime ara verildi, ilçedeki Açık Öğretim sınavı da ertelendi.",
+      "baslik": "Konya'da 6 katlı bina kısmen çöktü: 1 kişi hayatını kaybetti",
+      "ozet": "Konya'nın Karatay ilçesinde dün gece altı katlı bir apartmanın bir bölümü çöktü, enkazdan bir kişinin cansız bedeni çıkarıldı.",
+      "metin": "Çöküş, 21 Aralık gecesi geç saatlerde Kalenderhane Mahallesi'ndeki Talha Sitesi'nde bulunan binada yaşandı. Binanın yaklaşık üçte birlik kısmı yıkılırken AFAD, itfaiye ve sağlık ekipleri kısa sürede bölgeye yönlendirildi. İlk açıklamalara göre bir kadın hayatını kaybetti, altı kişi ise yaralı olarak enkazdan sağ çıkarıldı ve hastaneye kaldırıldı. Yetkililer, binadaki dairelerin büyük bölümünün o sırada boş olduğunu bildirdi. Enkazda kalan kişilere ulaşmak için arama kurtarma çalışmaları gece boyunca sürdü. Binanın neden çöktüğü henüz belli değil ve konuyla ilgili inceleme başlatıldı.",
       "kaynaklar": [
-        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/gundem/vanda-5-7-buyuklugunde-deprem-meydana-geldi/4164844"},
-        {"ad": "Milli Gazete", "url": "https://www.milligazete.com.tr/van-depremi-son-durum-muradiyedeki-57lik-depremde-kac-kisi-yaralandi-kac-artci-oldu-hasar-var-mi"},
-        {"ad": "Yeni Ankara", "url": "https://www.yeniankara.com.tr/guncel/20-aralik-2026da-ankarada-ve-turkiyede-neler-oldu-194654"}
+        {"ad": "NTV", "url": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtarildi-4-kisi-enkaz-altinda-1756622"},
+        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu-/4166588"},
+        {"ad": "Habertürk", "url": "https://haberturk.com/gundem/son-dakika-konya-da-5-katli-binacoktu-3936792"},
+        {"ad": "Yeni Ankara", "url": "https://www.yeniankara.com.tr/guncel/21-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-gelismeleri-194746"}
       ]
     },
     {
-      "id": "besiktas-rizespor-3-0",
-      "kat": "spor",
-      "baslik": "Beşiktaş, Çaykur Rizespor'u 3-0 yendi; Vlahovic'in gol serisi sürüyor",
-      "ozet": "Süper Lig'in 16. haftasında dün Tüpraş Stadyumu'nda oynanan maçta Beşiktaş, Çaykur Rizespor'u üç golle geçerek zirveyle farkı dört puana indirdi.",
-      "metin": "Siyah-beyazlılar ilk yarının bitimine doğru, 44. dakikada Vaclav Cerny'nin golüyle öne geçti. İkinci yarının hemen başında, 50. dakikada Junior Olaitan farkı ikiye çıkardı. Skoru 74. dakikada Dusan Vlahovic belirledi ve Sırp golcü böylece art arda yedinci lig maçında da fileleri havalandırdı. Bu galibiyetle puanını 35'e çıkaran Beşiktaş, 39 puanlı lider Galatasaray'ın dört puan gerisine yerleşti. Rizespor ise 23 puanda kaldı ve haftanın kapanış maçında bu akşam Trabzonspor, Kocaelispor'u konuk edecek.",
-      "kaynaklar": [
-        {"ad": "Sporx", "url": "https://www.sporx.com/besiktas-3-0-caykur-rizespor-mac-sonucu-ve-goller-SXHBQ1187400SXQ"},
-        {"ad": "Karar", "url": "https://www.karar.com/guncel-haberler/besiktas-caykur-rizesporu-3-0-maglup-etti-2091510"},
-        {"ad": "Yeni Ankara", "url": "https://www.yeniankara.com.tr/guncel/20-aralik-2026da-ankarada-ve-turkiyede-neler-oldu-194654"}
-      ]
-    },
-    {
-      "id": "arsenal-manchester-united-3-2",
-      "kat": "spor",
-      "baslik": "Arsenal, Manchester United'ı 3-2 yenerek Noel'e zirvede giriyor",
-      "ozet": "Premier Lig'de dün Emirates Stadı'nda oynanan heyecanlı maçta Arsenal, Manchester United'ı 3-2 mağlup etti ve farkı altı puana çıkardı.",
-      "metin": "Ev sahibi takım, Christos Tzolis'in erken golü ve Piero Hincapié'nin ilk yarıdaki golüyle 2-0 öne geçti. Bruno Fernandes, devre bitmeden penaltıdan bir gol çıkarıp United'ı oyunda tuttu. İkinci yarıda Kai Havertz farkı yeniden ikiye çıkardı, ancak Fernandes kısa süre sonra ikinci golünü atarak skoru 3-2'ye getirdi. Kalan dakikalarda United direği bulsa da eşitliği yakalayamadı ve Arsenal üç puanı aldı. Bu sonuçla Arsenal, en yakın takipçisi Manchester City'nin altı puan önünde liderliğini sürdürürken Manchester United ligin son sırasında kaldı.",
-      "kaynaklar": [
-        {"ad": "Sky Sports", "url": "https://www.skysports.com/football/news/13623827/arsenal-3-2-man-utd-kai-havertz-goal-decisive-as-gunners-leave-red-devils-bottom-of-premier-league-at-christmas"},
-        {"ad": "Arseblog News", "url": "https://arseblog.news/2026/12/report-arsenal-3-2-manchester-united-inc-goals/"}
-      ]
-    },
-    {
-      "id": "abd-senatosu-cip-ihracat-yasalari",
-      "kat": "teknoloji",
+      "id": "van-muradiye-5-4-deprem",
+      "kat": "gundem",
       "ciddi": true,
-      "baslik": "ABD Senatosu, yapay zekâ çiplerinin ihracatına sınır getiren paketi kabul etti",
-      "ozet": "ABD Senatosu dün, gelişmiş yapay zekâ çiplerinin Çin gibi ülkelere satışını kısıtlayan yasa paketini oy birliğiyle onayladı.",
-      "metin": "Paket, ABD saatiyle pazar gününün ilk saatlerinde, Türkiye saatiyle dün Senato'dan geçti. Düzenleme AI Overwatch, Chip Security ve MATCH adlı üç ayrı tasarının metinlerini bir araya getiriyor. Buna göre en güçlü yapay zekâ çiplerinin ve çip üretim ekipmanlarının bazı ülkelere satışı sınırlanacak. Şirketlerden de ellerindeki gelişmiş çiplerin nerede kullanıldığını takip etmeleri istenecek. Paketin yasalaşması için önce Temsilciler Meclisi'nden geçmesi, ardından Başkan Donald Trump tarafından imzalanması gerekiyor.",
+      "baslik": "Van Muradiye'de bir gün arayla ikinci güçlü deprem: 5,4",
+      "ozet": "Van'ın Muradiye ilçesinde dün öğleden sonra 5,4 büyüklüğünde bir deprem daha meydana geldi ve sarsıntı çevre illerde de hissedildi.",
+      "metin": "AFAD'ın verilerine göre deprem 21 Aralık'ta saat 15.40'ta, yerin yaklaşık 13,7 kilometre altında gerçekleşti. Sarsıntı, bir gün önce gece yarısından sonra aynı ilçede yaşanan 5,7 büyüklüğündeki depremin ardından geldi. Van'ın yanı sıra komşu illerde yaşayanlar da depremi hissetti. Bölgede artçı sarsıntılar sürerken ekipler hasar tespit çalışmalarına devam ediyor. Yetkililer, hasar gören binalara girilmemesi konusunda vatandaşları uyardı.",
       "kaynaklar": [
-        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/ekonomi/abd-senatosu-ciplerle-ilgili-yasa-tasarilarini-kabul-etti/4165411"},
-        {"ad": "TechCrunch", "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls"},
-        {"ad": "The Next Web", "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"}
+        {"ad": "CNN Türk", "url": "https://www.cnnturk.com/turkiye/son-dakika-van-ve-cevresinde-hissedilen-deprem-3510175"},
+        {"ad": "Habertürk", "url": "https://www.haberturk.com/gundem/son-dakika-van-ve-cevre-illerde-hissedilen-bir-deprem-meydana-geldi-3936692"}
       ]
     },
     {
-      "id": "starship-geri-sayim-durdu",
+      "id": "hrant-dink-yeni-sorusturma",
+      "kat": "gundem",
+      "ciddi": true,
+      "baslik": "Hrant Dink cinayetiyle ilgili yeni soruşturma başlatıldı",
+      "ozet": "İstanbul Cumhuriyet Başsavcılığının, 2007'deki Hrant Dink cinayetine ilişkin ailenin başvurusu üzerine yeni bir soruşturma başlattığı dün duyuruldu.",
+      "metin": "Agos gazetesinin genel yayın yönetmeni Hrant Dink, 19 Ocak 2007'de gazetenin İstanbul'daki binası önünde silahlı saldırıda hayatını kaybetmişti. Dink ailesinin avukatları geçen hafta savcılığa yeni bir dilekçe vermişti. Dilekçeye eklenen iki bağımsız uzman raporunda, görüntü ve ses kayıtları yeniden incelenerek olay anında başka birinin de ateş etmiş olabileceği ihtimali öne sürüldü. Aile, bu konunun bağımsız bir bilirkişi heyetiyle araştırılmasını ve olay yerinden toplanan delillerin yeniden incelenmesini talep etti. Başsavcılık, bu başvuru üzerine dosyayı yeniden ele almaya başladı. Soruşturmayla ilgili sonraki adımlar henüz açıklanmadı.",
+      "kaynaklar": [
+        {"ad": "CNN Türk", "url": "https://www.cnnturk.com/yerel-haberler/istanbul/hrant-dink-cinayetine-iliskin-ailesinin-iddialari-uzerine-yeni-sorusturma-baslatildi-3509951"},
+        {"ad": "Euronews Türkçe", "url": "https://tr.euronews.com/2026/12/21/hrant-dink-cinayetine-iliskin-yeni-sorusturma-baslatildi"},
+        {"ad": "Medyascope", "url": "https://medyascope.tv/2026/12/21/hrant-dink-cinayetinde-gelisme-yeni-sorusturma-baslatildi/"}
+      ]
+    },
+    {
+      "id": "borsa-istanbul-yukseldi-21-aralik",
+      "kat": "gundem",
+      "baslik": "Borsa İstanbul haftaya yükselişle başladı",
+      "ozet": "BIST 100 endeksi dün günü yüzde 0,80 artışla 11.098 puandan kapattı.",
+      "metin": "Haftanın ilk işlem gününde endeks, gün içinde 11.049 ile 11.165 puan arasında hareket etti. Kapanışta önceki güne göre yaklaşık 88 puanlık bir artış kaydedildi. Döviz tarafında dolar, Türk lirası karşısında 51,44 lira civarında yatay bir seyir izledi. Altın fiyatları ise dün geriledi ve ons altın 3.640 dolar dolaylarına indi. Gram altın da günü düşüşle tamamladı.",
+      "kaynaklar": [
+        {"ad": "Bloomberg HT", "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-21-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798421"},
+        {"ad": "Aposto", "url": "https://aposto.com/piyasalar/kapanis/2026-12-21"}
+      ]
+    },
+    {
+      "id": "trabzonspor-kocaelispor-0-1",
+      "kat": "spor",
+      "baslik": "Kocaelispor, Trabzon'dan son dakika golüyle galibiyetle döndü",
+      "ozet": "Süper Lig'in 16. haftasının kapanış maçında dün Kocaelispor, deplasmanda Trabzonspor'u 90+5. dakikada bulduğu golle 1-0 yendi.",
+      "metin": "Trabzon'da oynanan karşılaşmada iki takım da uzun süre gol yolunu açamadı. Maçın son anlarına girilirken oyuna sonradan dahil olan Gulliksen, uzatmaların beşinci dakikasında skoru belirleyen golü attı. Bu sonuçla Trabzonspor 34 puanda kaldı ve liderin beş puan gerisinde haftayı tamamladı. Kazanması halinde ikinci sıraya yükselecek olan bordo-mavili takım bu fırsatı kaçırdı. Kocaelispor ise puanını 30'a çıkararak üst sıralara yaklaştı.",
+      "kaynaklar": [
+        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/sporarena/trabzonspor-0-1-kocaelispor-super-lig-maci-ozeti-43421261"},
+        {"ad": "Haber7", "url": "https://spor.haber7.com/trabzonspor/haber/3686866-firtina-905te-yikildi-trabzonspora-evinde-kocaelispor-darbesi"}
+      ]
+    },
+    {
+      "id": "kis-gundonumu-en-uzun-gece",
       "kat": "bilim",
-      "baslik": "Yakıt sızıntısı Starship'in fırlatılmasını erteledi",
-      "ozet": "SpaceX'in dev roketi Starship'in dün Teksas'ta yapılacak deneme uçuşu, yer ekipmanındaki bir yakıt sızıntısı yüzünden son anda durduruldu.",
-      "metin": "Roket yaklaşık yarı yarıya doldurulmuşken Starbase üssündeki bir sızıntı fark edildi ve geri sayım otomatik olarak kesildi. Kapalı havanın da gecikmede rol oynamış olabileceği belirtildi. SpaceX, sorun hızla giderilirse yeni denemenin bugün yapılabileceğini, salıya kadar uçuş gerçekleşmezse ocak başına kalacağını açıkladı. Bu uçuşta hem alt kademe hem de üst aracın fırlatma kulesindeki mekanik kollarla havada yakalanması hedefleniyor. Geçen ayki denemede yalnızca üst araç geri alınabilmiş, alt kademe ise Meksika Körfezi'ne düşmüştü.",
+      "baslik": "Kış gündönümü yaşandı: Yılın en uzun gecesi geride kaldı",
+      "ozet": "Kuzey Yarımküre'de kış gündönümü dün Türkiye saatiyle 23.50'de gerçekleşti ve 21'i 22 Aralık'a bağlayan gece yılın en uzun gecesi oldu.",
+      "metin": "Gündönümü, Dünya'nın ekseninin eğik olması ve Güneş etrafındaki yörüngesi nedeniyle her yıl aralık ayında yaşanıyor. Bu anda Güneş ışınları Oğlak Dönencesi'ne dik geliyor, Kuzey Yarımküre ise ışığı yılın en eğik açısıyla alıyor. İstanbul'da dün gündüz yaklaşık 9 saat 13 dakika sürerken gece 14 saati aştı. Astronomik kış da böylece resmen başlamış oldu. Bugünden itibaren günler, ilk başta yalnızca birkaç saniye olmak üzere yavaş yavaş uzamaya başlayacak. Bu uzama, yılın en uzun gününün yaşanacağı 21 Haziran 2027'ye kadar sürecek.",
       "kaynaklar": [
-        {"ad": "KSAT (AP)", "url": "https://www.ksat.com/news/texas/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/"},
-        {"ad": "News4JAX (AP)", "url": "https://www.news4jax.com/tech/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/"}
+        {"ad": "Habertürk", "url": "https://www.haberturk.com/bilgi/foto/21-aralik-ne-gunu-21-aralik-kis-donumu-nedir-ozellikleri-nelerdir-en-uzun-gece-ne-zaman-3936476"},
+        {"ad": "Milli Gazete", "url": "https://www.milligazete.com.tr/en-uzun-gece-2026-ne-zaman-20-araliki-21ine-mi-21-araliki-22sine-mi-bagliyor-kis-gundonumu-saat-kacta"}
       ]
     },
     {
-      "id": "avengers-doomsday-hafta-sonu-rekoru",
-      "kat": "magazin",
-      "baslik": "Avengers: Doomsday, tüm zamanların en büyük açılış hafta sonunu yaşadı",
-      "ozet": "Dün açıklanan tahminlere göre Avengers: Doomsday, ABD ve Kanada'da ilk hafta sonunda yaklaşık 365 milyon dolar kazanarak yeni bir rekor kırdı.",
-      "metin": "Disney'in pazar günü paylaştığı tahmini rakamlar, filmin bu yaz Spider-Man: Brand New Day'in kurduğu yaklaşık 360 milyon dolarlık açılış rekorunu geçtiğini gösteriyor. Film dünya genelinde ise ilk hafta sonunda yaklaşık 975 milyon dolarlık hasılata ulaştı. Aynı hafta vizyona giren Dune: Part Three de Kuzey Amerika'da 75 ile 78 milyon dolar arasında bir açılış yaptı. İki filmin etkisiyle bu hafta sonu, sinema tarihinin en kalabalık hafta sonlarından biri olarak kayda geçti. Kesin rakamların bugün açıklanması bekleniyor.",
-      "kaynaklar": [
-        {"ad": "The Numbers", "url": "https://www.the-numbers.com/news/261980830-Weekend-projections-Avengers-Doomsday-set-for-a-record-365-million-Dune-set-for-78-million"},
-        {"ad": "TheWrap", "url": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-975-million-global-opening/"}
-      ]
-    },
-    {
-      "id": "cocuk-dev-roket-biraz-daha-bekleyecek",
+      "id": "cocuk-en-uzun-gece-bitti-gunler-uzuyor",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Dev roket Starship biraz daha sabredecek!",
-      "ozet": "Dünyanın en büyük roketlerinden Starship dün uçmaya hazırlanırken küçük bir sızıntı yüzünden yolculuğunu birkaç gün erteledi.",
-      "metin": "Amerika'nın Teksas eyaletinde kocaman bir roket, uzaya gitmek için yakıtını doldururken bir borudan yakıt sızdığı fark edildi. Bilgisayarlar bunu hemen anladı ve geri sayımı güvenlik için kendiliğinden durdurdu. Mühendisler şimdi sorunu tamir etmeye çalışıyor, her şey yolunda giderse roket bu hafta yeniden deneyecek. Bu uçuşun en eğlenceli kısmı da şu: Roketin parçaları geri döndüğünde kulenin dev robot kolları onları havada yakalamaya çalışacak! Bazen beklemek gerekir, çünkü uzayda en önemli şey güvenlik. 🚀🤖",
+      "baslik": "Yaşasın, günler uzamaya başlıyor!",
+      "ozet": "Dün gece yılın en uzun gecesiydi ve artık her gün biraz daha fazla güneş ışığı göreceğiz.",
+      "metin": "Dünyamız, Güneş'in etrafında dönerken hafifçe yana yatık duran bir topaç gibidir. Bu yüzden aralık ayında bizim yaşadığımız taraf Güneş'ten biraz uzağa bakar ve geceler uzar. Dün gece saat 23.50'de kış gündönümü denen o özel an yaşandı ve yılın en uzun gecesi gerçekleşti. İstanbul'da dün güneş sadece 9 saat kadar parladı, gece ise 14 saatten fazla sürdü. Güzel haber şu: Bugünden itibaren gündüzler her gün birkaç saniye, sonra birkaç dakika uzayacak. Yaza kadar akşamları parkta oynamak için gittikçe daha fazla vaktimiz olacak! ☀️🌙",
       "kaynaklar": [
-        {"ad": "KSAT (AP)", "url": "https://www.ksat.com/news/texas/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/"},
-        {"ad": "News4JAX (AP)", "url": "https://www.news4jax.com/tech/2026/12/20/fuel-leak-halts-launch-countdown-for-spacexs-super-sized-starship/"}
+        {"ad": "Habertürk", "url": "https://www.haberturk.com/bilgi/foto/21-aralik-ne-gunu-21-aralik-kis-donumu-nedir-ozellikleri-nelerdir-en-uzun-gece-ne-zaman-3936476"},
+        {"ad": "Milli Gazete", "url": "https://www.milligazete.com.tr/en-uzun-gece-2026-ne-zaman-20-araliki-21ine-mi-21-araliki-22sine-mi-bagliyor-kis-gundonumu-saat-kacta"}
       ]
     }
   ]
