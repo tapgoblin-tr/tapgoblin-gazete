@@ -1,91 +1,89 @@
 {
-  "tarih": "2026-12-22",
+  "tarih": "2026-12-23",
   "baski": "Sabah",
-  "sayi": 13,
+  "sayi": 14,
   "haberler": [
     {
-      "id": "konya-karatay-bina-coktu",
+      "id": "asgari-ucret-2027-36521-tl",
       "kat": "gundem",
       "manset": true,
-      "ciddi": true,
-      "baslik": "Konya'da 6 katlı bina kısmen çöktü: 1 kişi hayatını kaybetti",
-      "ozet": "Konya'nın Karatay ilçesinde dün gece altı katlı bir apartmanın bir bölümü çöktü, enkazdan bir kişinin cansız bedeni çıkarıldı.",
-      "metin": "Çöküş, 21 Aralık gecesi geç saatlerde Kalenderhane Mahallesi'ndeki Talha Sitesi'nde bulunan binada yaşandı. Binanın yaklaşık üçte birlik kısmı yıkılırken AFAD, itfaiye ve sağlık ekipleri kısa sürede bölgeye yönlendirildi. İlk açıklamalara göre bir kadın hayatını kaybetti, altı kişi ise yaralı olarak enkazdan sağ çıkarıldı ve hastaneye kaldırıldı. Yetkililer, binadaki dairelerin büyük bölümünün o sırada boş olduğunu bildirdi. Enkazda kalan kişilere ulaşmak için arama kurtarma çalışmaları gece boyunca sürdü. Binanın neden çöktüğü henüz belli değil ve konuyla ilgili inceleme başlatıldı.",
+      "baslik": "2027 asgari ücreti belli oldu: Net 36.521 lira",
+      "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, dün akşam 2027 yılında geçerli olacak net asgari ücretin 36.521 lira olduğunu duyurdu.",
+      "metin": "Açıklama, Asgari Ücret Tespit Komisyonu'nun 22 Aralık'ta yaptığı üçüncü toplantının ardından geldi. Yeni rakam, 2026'daki yaklaşık 28.075 liralık net ücrete göre yüzde 30,08'lik bir artış anlamına geliyor. Bakan Işıkhan, işverenlere verilen aylık asgari ücret desteğinin de 2.270 liraya çıkarıldığını bildirdi. Komisyonun aralık ayındaki toplantılarına hükümet ve işveren temsilcileri katılırken işçi tarafını temsil eden Türk-İş masada yer almadı. Türk-İş daha önce talebini 46 bin lira olarak açıklamıştı. Yeni asgari ücret 1 Ocak 2027'den itibaren uygulanacak.",
       "kaynaklar": [
-        {"ad": "NTV", "url": "https://www.ntv.com.tr/turkiye/konyada-6-katli-bina-coktu-bir-kisi-hayatini-kaybetti-8-kisi-kurtarildi-4-kisi-enkaz-altinda-1756622"},
-        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/gundem/konyada-6-katli-bir-bina-kismen-coktu-/4166588"},
-        {"ad": "Habertürk", "url": "https://haberturk.com/gundem/son-dakika-konya-da-5-katli-binacoktu-3936792"},
-        {"ad": "Yeni Ankara", "url": "https://www.yeniankara.com.tr/guncel/21-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-gunun-one-cikan-gelismeleri-194746"}
+        {"ad": "Gazete Oksijen", "url": "https://gazeteoksijen.com/ekonomi/2027-asgari-ucreti-belli-oldu-net-36-bin-521-lira-300379"},
+        {"ad": "Diken", "url": "https://www.diken.com.tr/asgari-ucret-belli-oldu-36-bin-521-lira/"},
+        {"ad": "Mynet Finans", "url": "https://finans.mynet.com/haber/detay/ekonomi/2027-asgari-ucret-36521-tl-oldu-bakan-isikhan-duyurdu/587233/"}
       ]
     },
     {
-      "id": "van-muradiye-5-4-deprem",
+      "id": "borsa-istanbul-dustu-22-aralik",
       "kat": "gundem",
-      "ciddi": true,
-      "baslik": "Van Muradiye'de bir gün arayla ikinci güçlü deprem: 5,4",
-      "ozet": "Van'ın Muradiye ilçesinde dün öğleden sonra 5,4 büyüklüğünde bir deprem daha meydana geldi ve sarsıntı çevre illerde de hissedildi.",
-      "metin": "AFAD'ın verilerine göre deprem 21 Aralık'ta saat 15.40'ta, yerin yaklaşık 13,7 kilometre altında gerçekleşti. Sarsıntı, bir gün önce gece yarısından sonra aynı ilçede yaşanan 5,7 büyüklüğündeki depremin ardından geldi. Van'ın yanı sıra komşu illerde yaşayanlar da depremi hissetti. Bölgede artçı sarsıntılar sürerken ekipler hasar tespit çalışmalarına devam ediyor. Yetkililer, hasar gören binalara girilmemesi konusunda vatandaşları uyardı.",
+      "baslik": "Borsa İstanbul'da satış günü: BIST 100 yüzde 1,5 geriledi",
+      "ozet": "BIST 100 endeksi dün günü yüzde 1,52 düşüşle 10.929 puandan kapattı.",
+      "metin": "Endeks, 22 Aralık'ta bir önceki kapanışa göre yaklaşık 168 puan kaybetti. Gün boyunca tüm sektör endeksleri eksi bölgede kaldı, en sert düşüş yüzde 6'ya yakın kayıpla finansal kiralama ve faktoring hisselerinde görüldü. Toplam işlem hacmi 89,5 milyar lira civarında gerçekleşti. Döviz tarafında dolar 51,46 lira, euro ise 55,13 lira dolaylarında günü hafif yükselişle tamamladı. Ons altın 3.627 dolar seviyesine gerilerken gram altın 6.000 lira civarında yatay seyretti.",
       "kaynaklar": [
-        {"ad": "CNN Türk", "url": "https://www.cnnturk.com/turkiye/son-dakika-van-ve-cevresinde-hissedilen-deprem-3510175"},
-        {"ad": "Habertürk", "url": "https://www.haberturk.com/gundem/son-dakika-van-ve-cevre-illerde-hissedilen-bir-deprem-meydana-geldi-3936692"}
+        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4167567"},
+        {"ad": "Aposto", "url": "https://aposto.com/piyasalar/kapanis/2026-12-22"},
+        {"ad": "Bloomberg HT", "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516"}
       ]
     },
     {
-      "id": "hrant-dink-yeni-sorusturma",
-      "kat": "gundem",
-      "ciddi": true,
-      "baslik": "Hrant Dink cinayetiyle ilgili yeni soruşturma başlatıldı",
-      "ozet": "İstanbul Cumhuriyet Başsavcılığının, 2007'deki Hrant Dink cinayetine ilişkin ailenin başvurusu üzerine yeni bir soruşturma başlattığı dün duyuruldu.",
-      "metin": "Agos gazetesinin genel yayın yönetmeni Hrant Dink, 19 Ocak 2007'de gazetenin İstanbul'daki binası önünde silahlı saldırıda hayatını kaybetmişti. Dink ailesinin avukatları geçen hafta savcılığa yeni bir dilekçe vermişti. Dilekçeye eklenen iki bağımsız uzman raporunda, görüntü ve ses kayıtları yeniden incelenerek olay anında başka birinin de ateş etmiş olabileceği ihtimali öne sürüldü. Aile, bu konunun bağımsız bir bilirkişi heyetiyle araştırılmasını ve olay yerinden toplanan delillerin yeniden incelenmesini talep etti. Başsavcılık, bu başvuru üzerine dosyayı yeniden ele almaya başladı. Soruşturmayla ilgili sonraki adımlar henüz açıklanmadı.",
-      "kaynaklar": [
-        {"ad": "CNN Türk", "url": "https://www.cnnturk.com/yerel-haberler/istanbul/hrant-dink-cinayetine-iliskin-ailesinin-iddialari-uzerine-yeni-sorusturma-baslatildi-3509951"},
-        {"ad": "Euronews Türkçe", "url": "https://tr.euronews.com/2026/12/21/hrant-dink-cinayetine-iliskin-yeni-sorusturma-baslatildi"},
-        {"ad": "Medyascope", "url": "https://medyascope.tv/2026/12/21/hrant-dink-cinayetinde-gelisme-yeni-sorusturma-baslatildi/"}
-      ]
-    },
-    {
-      "id": "borsa-istanbul-yukseldi-21-aralik",
-      "kat": "gundem",
-      "baslik": "Borsa İstanbul haftaya yükselişle başladı",
-      "ozet": "BIST 100 endeksi dün günü yüzde 0,80 artışla 11.098 puandan kapattı.",
-      "metin": "Haftanın ilk işlem gününde endeks, gün içinde 11.049 ile 11.165 puan arasında hareket etti. Kapanışta önceki güne göre yaklaşık 88 puanlık bir artış kaydedildi. Döviz tarafında dolar, Türk lirası karşısında 51,44 lira civarında yatay bir seyir izledi. Altın fiyatları ise dün geriledi ve ons altın 3.640 dolar dolaylarına indi. Gram altın da günü düşüşle tamamladı.",
-      "kaynaklar": [
-        {"ad": "Bloomberg HT", "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-21-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798421"},
-        {"ad": "Aposto", "url": "https://aposto.com/piyasalar/kapanis/2026-12-21"}
-      ]
-    },
-    {
-      "id": "trabzonspor-kocaelispor-0-1",
+      "id": "fenerbahce-erzincanspor-6-1",
       "kat": "spor",
-      "baslik": "Kocaelispor, Trabzon'dan son dakika golüyle galibiyetle döndü",
-      "ozet": "Süper Lig'in 16. haftasının kapanış maçında dün Kocaelispor, deplasmanda Trabzonspor'u 90+5. dakikada bulduğu golle 1-0 yendi.",
-      "metin": "Trabzon'da oynanan karşılaşmada iki takım da uzun süre gol yolunu açamadı. Maçın son anlarına girilirken oyuna sonradan dahil olan Gulliksen, uzatmaların beşinci dakikasında skoru belirleyen golü attı. Bu sonuçla Trabzonspor 34 puanda kaldı ve liderin beş puan gerisinde haftayı tamamladı. Kazanması halinde ikinci sıraya yükselecek olan bordo-mavili takım bu fırsatı kaçırdı. Kocaelispor ise puanını 30'a çıkararak üst sıralara yaklaştı.",
+      "baslik": "Fenerbahçe kupada gol yağdırdı: Erzincanspor'a 6-1",
+      "ozet": "Fenerbahçe, Ziraat Türkiye Kupası beşinci eleme turunda dün Erzincanspor'u 6-1 yenerek son 16 turuna yükseldi.",
+      "metin": "Kadıköy'deki karşılaşmada gecenin yıldızı, üç gol atan Dorgeles Nene oldu. Nene'nin erken golüne Erzincanspor, Atabey Çiçek ile karşılık verdi ancak sarı-lacivertliler ilk yarıyı 3-1 önde kapattı. İlk yarıdaki diğer gol Kerem Aktürkoğlu'ndan geldi. İkinci yarıda Nene hat-trick'ini tamamlarken İrfan Can Kahveci ve Romelu Lukaku da birer gol kaydetti. Erzincanspor'un teknik direktörü, Fenerbahçe'nin eski kaptanlarından Ümit Özat'tı.",
       "kaynaklar": [
-        {"ad": "Hürriyet", "url": "https://www.hurriyet.com.tr/sporarena/trabzonspor-0-1-kocaelispor-super-lig-maci-ozeti-43421261"},
-        {"ad": "Haber7", "url": "https://spor.haber7.com/trabzonspor/haber/3686866-firtina-905te-yikildi-trabzonspora-evinde-kocaelispor-darbesi"}
+        {"ad": "NTV Spor", "url": "https://www.ntvspor.net/futbol/galeri-fenerbahce-erzincansporu-6-golle-gecti-dorgeles-nenenin-gecesi-435238"},
+        {"ad": "Fanatik", "url": "https://www.fanatik.com.tr/fenerbahce/live-ozet-fenerbahce-gol-oldu-yagdi-adini-ust-tura-yazdirdi-fenerbahce-erzincanspor-mac-sonucu-6-1-2649086"},
+        {"ad": "Fotomaç", "url": "https://www.fotomac.com.tr/turkiye-kupasi/2026/12/22/fenerbahce-sahasinda-6-golle-turladi"}
       ]
     },
     {
-      "id": "kis-gundonumu-en-uzun-gece",
+      "id": "starship-cifte-yakalama",
+      "kat": "teknoloji",
+      "baslik": "Starship'te tarihi an: Hem roket hem uzay aracı kuleye geri döndü",
+      "ozet": "SpaceX, on altıncı Starship test uçuşunda uzay aracını dün akşam fırlatma kulesinin kollarıyla yakaladı ve böylece iki aşamayı da aynı görevde geri almış oldu.",
+      "metin": "Uçuşun ilk aşaması olan Super Heavy itici roketi, kalkıştan yalnızca birkaç dakika sonra Teksas'taki Starbase tesisinde kuleye yakalanmıştı. Yörüngede 24 Starlink uydusunu bırakan Starship aracı ise yaklaşık 22,5 saat süren yolculuğun ardından 22 Aralık akşamı, Türkiye saatiyle 22.45 sularında aynı yöntemle yere indirildi. Şirket, yörünge sınıfı bir roket sisteminin tüm ana parçalarının ilk kez tek görevde kurtarıldığını açıkladı. Elon Musk iki aracın da iyi durumda olduğunu ve yeniden uçacağını söyledi. Tamamen yeniden kullanılabilir roketlerin, uzaya fırlatma maliyetlerini ciddi biçimde düşürmesi bekleniyor.",
+      "kaynaklar": [
+        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi/4167905"},
+        {"ad": "ShiftDelete.Net", "url": "https://shiftdelete.net/starship-flight-16-gemi-yakalandi-tam-geri-kazanim"},
+        {"ad": "Teslarati", "url": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/"}
+      ]
+    },
+    {
+      "id": "bbc-yilin-kesfi-kekova-batigi",
       "kat": "bilim",
-      "baslik": "Kış gündönümü yaşandı: Yılın en uzun gecesi geride kaldı",
-      "ozet": "Kuzey Yarımküre'de kış gündönümü dün Türkiye saatiyle 23.50'de gerçekleşti ve 21'i 22 Aralık'a bağlayan gece yılın en uzun gecesi oldu.",
-      "metin": "Gündönümü, Dünya'nın ekseninin eğik olması ve Güneş etrafındaki yörüngesi nedeniyle her yıl aralık ayında yaşanıyor. Bu anda Güneş ışınları Oğlak Dönencesi'ne dik geliyor, Kuzey Yarımküre ise ışığı yılın en eğik açısıyla alıyor. İstanbul'da dün gündüz yaklaşık 9 saat 13 dakika sürerken gece 14 saati aştı. Astronomik kış da böylece resmen başlamış oldu. Bugünden itibaren günler, ilk başta yalnızca birkaç saniye olmak üzere yavaş yavaş uzamaya başlayacak. Bu uzama, yılın en uzun gününün yaşanacağı 21 Haziran 2027'ye kadar sürecek.",
+      "baslik": "BBC'nin yılın keşifleri listesinde ilk sıra Kekova'dan",
+      "ozet": "BBC'nin derlediği 2026'nın en önemli yedi bilimsel keşfi listesi dün gündeme geldi ve zirvede Kekova açıklarında bulunan dünyanın bilinen en eski gemi batığı yer aldı.",
+      "metin": "Antalya'daki Kekova Adası açıklarında dalgıçlar, deniz tabanında üç taş çapa ve yaklaşık 30 seramik kap buldu. Geminin ahşap gövdesi günümüze ulaşmasa da kapların biçimi, batığın 4.400 ila 4.700 yıl öncesine, yani Erken Tunç Çağı'na ait olduğunu gösterdi. Bu dönem, Mısır'daki Büyük Piramit'in yapıldığı zamana denk geliyor. Listede ayrıca NASA'nın dört astronotu Ay'ın çevresine götüren Artemis II görevi ve Endonezya'daki yaklaşık 67.800 yıllık en eski mağara resmi de bulunuyor. Antarktika buzullarının altındaki arazinin şimdiye kadarki en ayrıntılı haritası da yılın öne çıkan çalışmaları arasında gösterildi.",
       "kaynaklar": [
-        {"ad": "Habertürk", "url": "https://www.haberturk.com/bilgi/foto/21-aralik-ne-gunu-21-aralik-kis-donumu-nedir-ozellikleri-nelerdir-en-uzun-gece-ne-zaman-3936476"},
-        {"ad": "Milli Gazete", "url": "https://www.milligazete.com.tr/en-uzun-gece-2026-ne-zaman-20-araliki-21ine-mi-21-araliki-22sine-mi-bagliyor-kis-gundonumu-saat-kacta"}
+        {"ad": "Gazete Oksijen", "url": "https://gazeteoksijen.com/bilim-ve-teknoloji/bbc-listesinde-turkiyeden-bir-kesif-de-var-2026nin-en-onemli-7-bilimsel-kesfi-300359"},
+        {"ad": "Diken", "url": "https://www.diken.com.tr/bbc-derledi-yilin-en-onemli-yedi-kesfi-birinci-turkiyeden/"}
       ]
     },
     {
-      "id": "cocuk-en-uzun-gece-bitti-gunler-uzuyor",
+      "id": "cumhurbaskanligi-kultur-sanat-odulleri-2026",
+      "kat": "magazin",
+      "baslik": "Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülleri sahiplerine verildi",
+      "ozet": "2026 Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülleri dün Ankara'da düzenlenen törenle sahiplerine takdim edildi.",
+      "metin": "Tören, 22 Aralık'ta Beştepe Millet Kongre ve Kültür Merkezi'nde yapıldı ve ödülleri Cumhurbaşkanı Recep Tayyip Erdoğan verdi. Bu yılın kazananları 29 Ekim'de açıklanmıştı. Edebiyat ödülü Sibel Eraslan'a, sinema ödülü Burçak Evren'e, müzik ödülü ise Profesör Gönül Paçacı'ya gitti. Bilim ve kültür dalında Sabri Koz, geleneksel sanatlar dalında Profesör İlhami Turan ödüllendirildi. Vefa ödülü bu yıl Ahmed-i Hani'nin hatırasına ithaf edildi.",
+      "kaynaklar": [
+        {"ad": "HaberGo", "url": "https://www.habergo.com.tr/haber/cumhurbaskani-erdogan-2026-yili-kultur-ve-sanat-buyuk-odulleri-ni-takdim-etti"},
+        {"ad": "GDH Dijital", "url": "https://gdhdijital.com/haber/cumhurbaskanligi-kultur-ve-sanat-buyuk-odulleri-sahiplerini-buldu-iste-odul-alan-isimler-i33bbgz8mp8"}
+      ]
+    },
+    {
+      "id": "cocuk-yilin-kesifleri-yeni-hayvanlar",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Yaşasın, günler uzamaya başlıyor!",
-      "ozet": "Dün gece yılın en uzun gecesiydi ve artık her gün biraz daha fazla güneş ışığı göreceğiz.",
-      "metin": "Dünyamız, Güneş'in etrafında dönerken hafifçe yana yatık duran bir topaç gibidir. Bu yüzden aralık ayında bizim yaşadığımız taraf Güneş'ten biraz uzağa bakar ve geceler uzar. Dün gece saat 23.50'de kış gündönümü denen o özel an yaşandı ve yılın en uzun gecesi gerçekleşti. İstanbul'da dün güneş sadece 9 saat kadar parladı, gece ise 14 saatten fazla sürdü. Güzel haber şu: Bugünden itibaren gündüzler her gün birkaç saniye, sonra birkaç dakika uzayacak. Yaza kadar akşamları parkta oynamak için gittikçe daha fazla vaktimiz olacak! ☀️🌙",
+      "baslik": "Benekli kedi, pembe yosun ve dünyanın en eski gemisi!",
+      "ozet": "Dün açıklanan yılın en heyecanlı keşifleri listesinde yeni hayvanlar, renkli bir deniz yosunu ve Türkiye'de bulunan çok çok eski bir gemi var.",
+      "metin": "Bilim insanları bu yıl Bolivya'nın ormanlarında daha önce kimsenin tanımadığı benekli bir kedi türünü tanıttı. Kongo'da ise dudakları turuncu renkte olan yeni bir maymun türü kayıtlara geçti. İngiltere'nin Cornwall kıyılarında bulunan pembe bir deniz yosununun da yeni bir tür olduğu anlaşıldı. Listenin birincisi ise bizden: Kekova açıklarında dalgıçlar, piramitler kadar eski, yani yaklaşık 4.500 yıllık bir geminin çapalarını ve kaplarını buldu. Dünyamız hâlâ keşfedilmeyi bekleyen sürprizlerle dolu! 🐆🌸⚓",
       "kaynaklar": [
-        {"ad": "Habertürk", "url": "https://www.haberturk.com/bilgi/foto/21-aralik-ne-gunu-21-aralik-kis-donumu-nedir-ozellikleri-nelerdir-en-uzun-gece-ne-zaman-3936476"},
-        {"ad": "Milli Gazete", "url": "https://www.milligazete.com.tr/en-uzun-gece-2026-ne-zaman-20-araliki-21ine-mi-21-araliki-22sine-mi-bagliyor-kis-gundonumu-saat-kacta"}
+        {"ad": "Gazete Oksijen", "url": "https://gazeteoksijen.com/bilim-ve-teknoloji/bbc-listesinde-turkiyeden-bir-kesif-de-var-2026nin-en-onemli-7-bilimsel-kesfi-300359"},
+        {"ad": "Diken", "url": "https://www.diken.com.tr/bbc-derledi-yilin-en-onemli-yedi-kesfi-birinci-turkiyeden/"}
       ]
     }
   ]
