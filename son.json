@@ -1,89 +1,135 @@
 {
-  "tarih": "2026-12-23",
+  "tarih": "2026-12-24",
   "baski": "Sabah",
-  "sayi": 14,
+  "sayi": 15,
   "haberler": [
     {
-      "id": "asgari-ucret-2027-36521-tl",
-      "kat": "gundem",
-      "manset": true,
-      "baslik": "2027 asgari ücreti belli oldu: Net 36.521 lira",
-      "ozet": "Çalışma ve Sosyal Güvenlik Bakanı Vedat Işıkhan, dün akşam 2027 yılında geçerli olacak net asgari ücretin 36.521 lira olduğunu duyurdu.",
-      "metin": "Açıklama, Asgari Ücret Tespit Komisyonu'nun 22 Aralık'ta yaptığı üçüncü toplantının ardından geldi. Yeni rakam, 2026'daki yaklaşık 28.075 liralık net ücrete göre yüzde 30,08'lik bir artış anlamına geliyor. Bakan Işıkhan, işverenlere verilen aylık asgari ücret desteğinin de 2.270 liraya çıkarıldığını bildirdi. Komisyonun aralık ayındaki toplantılarına hükümet ve işveren temsilcileri katılırken işçi tarafını temsil eden Türk-İş masada yer almadı. Türk-İş daha önce talebini 46 bin lira olarak açıklamıştı. Yeni asgari ücret 1 Ocak 2027'den itibaren uygulanacak.",
-      "kaynaklar": [
-        {"ad": "Gazete Oksijen", "url": "https://gazeteoksijen.com/ekonomi/2027-asgari-ucreti-belli-oldu-net-36-bin-521-lira-300379"},
-        {"ad": "Diken", "url": "https://www.diken.com.tr/asgari-ucret-belli-oldu-36-bin-521-lira/"},
-        {"ad": "Mynet Finans", "url": "https://finans.mynet.com/haber/detay/ekonomi/2027-asgari-ucret-36521-tl-oldu-bakan-isikhan-duyurdu/587233/"}
-      ]
-    },
-    {
-      "id": "borsa-istanbul-dustu-22-aralik",
-      "kat": "gundem",
-      "baslik": "Borsa İstanbul'da satış günü: BIST 100 yüzde 1,5 geriledi",
-      "ozet": "BIST 100 endeksi dün günü yüzde 1,52 düşüşle 10.929 puandan kapattı.",
-      "metin": "Endeks, 22 Aralık'ta bir önceki kapanışa göre yaklaşık 168 puan kaybetti. Gün boyunca tüm sektör endeksleri eksi bölgede kaldı, en sert düşüş yüzde 6'ya yakın kayıpla finansal kiralama ve faktoring hisselerinde görüldü. Toplam işlem hacmi 89,5 milyar lira civarında gerçekleşti. Döviz tarafında dolar 51,46 lira, euro ise 55,13 lira dolaylarında günü hafif yükselişle tamamladı. Ons altın 3.627 dolar seviyesine gerilerken gram altın 6.000 lira civarında yatay seyretti.",
-      "kaynaklar": [
-        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-dususle-tamamladi/4167567"},
-        {"ad": "Aposto", "url": "https://aposto.com/piyasalar/kapanis/2026-12-22"},
-        {"ad": "Bloomberg HT", "url": "https://www.bloomberght.com/piyasalarda-gunun-ozeti-22-aralik-2026-bist-100-de-degisimler-ve-doviz-fiyatlari-pkh-3798516"}
-      ]
-    },
-    {
-      "id": "fenerbahce-erzincanspor-6-1",
+      "id": "galatasaray-musspor-7-0",
       "kat": "spor",
-      "baslik": "Fenerbahçe kupada gol yağdırdı: Erzincanspor'a 6-1",
-      "ozet": "Fenerbahçe, Ziraat Türkiye Kupası beşinci eleme turunda dün Erzincanspor'u 6-1 yenerek son 16 turuna yükseldi.",
-      "metin": "Kadıköy'deki karşılaşmada gecenin yıldızı, üç gol atan Dorgeles Nene oldu. Nene'nin erken golüne Erzincanspor, Atabey Çiçek ile karşılık verdi ancak sarı-lacivertliler ilk yarıyı 3-1 önde kapattı. İlk yarıdaki diğer gol Kerem Aktürkoğlu'ndan geldi. İkinci yarıda Nene hat-trick'ini tamamlarken İrfan Can Kahveci ve Romelu Lukaku da birer gol kaydetti. Erzincanspor'un teknik direktörü, Fenerbahçe'nin eski kaptanlarından Ümit Özat'tı.",
+      "manset": true,
+      "baslik": "Galatasaray kupada gol şov yaptı: Muşspor'a 7-0",
+      "ozet": "Galatasaray, Ziraat Türkiye Kupası beşinci eleme turunda dün Muşspor'u 7-0 yenerek son 16 turuna adını yazdırdı.",
+      "metin": "RAMS Park'taki zemin çalışmaları nedeniyle maç 23 Aralık'ta Esenler Erokspor Stadı'nda oynandı. Sarı-kırmızılılar soyunma odasına 4-0 önde girdi. Berat Luş ve Renato Nhaga ikişer kez fileleri havalandırırken Lesley Ugochukwu, İlkay Gündoğan ve Ada Yüzgeç de birer gol attı. İlk gol 12. dakikada Berat Luş'tan, son gol ise 81. dakikada Ada Yüzgeç'ten geldi. Leroy Sane, Nhaga'nın golünde yaptığı asistle bu sezon ilk kez skora katkı verdi. Bu sonuçla Galatasaray kupada son 16 takım arasına kaldı.",
       "kaynaklar": [
-        {"ad": "NTV Spor", "url": "https://www.ntvspor.net/futbol/galeri-fenerbahce-erzincansporu-6-golle-gecti-dorgeles-nenenin-gecesi-435238"},
-        {"ad": "Fanatik", "url": "https://www.fanatik.com.tr/fenerbahce/live-ozet-fenerbahce-gol-oldu-yagdi-adini-ust-tura-yazdirdi-fenerbahce-erzincanspor-mac-sonucu-6-1-2649086"},
-        {"ad": "Fotomaç", "url": "https://www.fotomac.com.tr/turkiye-kupasi/2026/12/22/fenerbahce-sahasinda-6-golle-turladi"}
+        {
+          "ad": "Fotomaç",
+          "url": "https://www.fotomac.com.tr/turkiye-kupasi/2026/12/23/aslan-7-bitirdi-galatasaray-ziraat-turkiye-kupasinda-mus-sporu-farkli-yendi"
+        },
+        {
+          "ad": "Habertürk",
+          "url": "https://www.haberturk.com/bilgi/foto/galatasaray-son-16-turunda-turkiye-kupasi-galatasaray-musspor-maci-kac-kac-bitti-golleri-kim-atti-3937316"
+        },
+        {
+          "ad": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/tr/spor/galatasaray-mussporu-farkli-yendi/4169158"
+        }
       ]
     },
     {
-      "id": "starship-cifte-yakalama",
+      "id": "borsa-istanbul-yukseldi-23-aralik",
+      "kat": "gundem",
+      "baslik": "Borsa İstanbul bankacılık desteğiyle günü artıda kapattı",
+      "ozet": "BIST 100 endeksi dün yüzde 0,18 yükselişle 10.949 puandan kapandı.",
+      "metin": "Endeks, 23 Aralık'ta bir önceki günün kapanışına göre yaklaşık 20 puan değer kazandı. Yükselişin öncüsü yüzde 1,92 artan bankacılık hisseleri oldu. Buna karşılık sanayi endeksi yüzde 0,82, finansal kiralama ve faktoring hisseleri ise yüzde 2,21 geriledi. Gün boyunca toplam işlem hacmi 102,3 milyar lira civarında gerçekleşti. Piyasa kapanışına doğru dolar 51,49 lira, euro 55,10 lira dolaylarında işlem gördü. Gram altın ise yüzde 0,6 kayıpla 5.920 lira civarına indi.",
+      "kaynaklar": [
+        {
+          "ad": "CNBC-e",
+          "url": "https://www.cnbce.com/veriler/borsa-gunu-yukselisle-kapadi-23-aralik-2026-h44653"
+        },
+        {
+          "ad": "Finans Gündem",
+          "url": "https://finansgundem.com.tr/borsa-istanbulda-gun-sonu-bist-100-10949-puanda"
+        },
+        {
+          "ad": "Bloomberg HT",
+          "url": "https://www.bloomberght.com/piyasa-ozeti-23-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798665"
+        }
+      ]
+    },
+    {
+      "id": "satranc-milli-takim-ramesh",
+      "kat": "spor",
+      "baslik": "Milli satranç takımının yeni hocası Hindistanlı büyükusta Ramesh",
+      "ozet": "Türkiye Satranç Federasyonu, milli takımın yeni başantrenörü olarak Hindistanlı büyükusta Ramachandran Ramesh'i dün İstanbul'da tanıttı.",
+      "metin": "Ramesh, 23 Aralık'ta Kapalıçarşı'da düzenlenen törenle Türk satrancına katıldı ve görevine 1 Ocak 2027'de başlayacak. 2003'te büyükusta unvanını alan Ramesh, 2007'de İngiliz Milletler Topluluğu şampiyonluğunu kazanmıştı. Antrenör olarak Hindistan milli takımlarının Satranç Olimpiyatları'nda bronz madalya almasında görev yaptı. Federasyonun hedefi, 2027 Avrupa Takımlar Şampiyonası ve 2028 Satranç Olimpiyatı'nda kürsüye çıkmak. Ramesh, genç oyuncuları bulundukları seviyenin çok ötesine taşımak istediğini söyledi. Federasyon Başkanı Enes Efendioğlu, kadın milli takımın antrenörünün de önümüzdeki günlerde açıklanacağını bildirdi.",
+      "kaynaklar": [
+        {
+          "ad": "Fotomaç",
+          "url": "https://www.fotomac.com.tr/digermillitakimlar/2026/12/23/turkiye-satranc-federasyonu-ramachandran-rameshi-acikladi"
+        },
+        {
+          "ad": "Nefes",
+          "url": "https://www.nefes.com.tr/turk-satrancinda-yeni-donem-imzalar-kapalicarsida-atildi-173176"
+        }
+      ]
+    },
+    {
+      "id": "tesla-ilk-cybercab-teslimati",
       "kat": "teknoloji",
-      "baslik": "Starship'te tarihi an: Hem roket hem uzay aracı kuleye geri döndü",
-      "ozet": "SpaceX, on altıncı Starship test uçuşunda uzay aracını dün akşam fırlatma kulesinin kollarıyla yakaladı ve böylece iki aşamayı da aynı görevde geri almış oldu.",
-      "metin": "Uçuşun ilk aşaması olan Super Heavy itici roketi, kalkıştan yalnızca birkaç dakika sonra Teksas'taki Starbase tesisinde kuleye yakalanmıştı. Yörüngede 24 Starlink uydusunu bırakan Starship aracı ise yaklaşık 22,5 saat süren yolculuğun ardından 22 Aralık akşamı, Türkiye saatiyle 22.45 sularında aynı yöntemle yere indirildi. Şirket, yörünge sınıfı bir roket sisteminin tüm ana parçalarının ilk kez tek görevde kurtarıldığını açıkladı. Elon Musk iki aracın da iyi durumda olduğunu ve yeniden uçacağını söyledi. Tamamen yeniden kullanılabilir roketlerin, uzaya fırlatma maliyetlerini ciddi biçimde düşürmesi bekleniyor.",
+      "baslik": "Tesla ilk sürücüsüz Cybercab'ini bir müşterisine teslim etti",
+      "ozet": "Tesla, direksiyonu ve pedalı olmayan robotaksi aracı Cybercab'in ilk örneğini dün ABD'de özel bir alıcıya teslim etti.",
+      "metin": "Teslimatı 23 Aralık'ta Elon Musk sosyal medya hesabından duyurdu. Aracın ilk sahibi, Teksas'taki Austin Tesla Sahipleri Kulübü'nün kurucusu Matt Holm oldu ve Holm aracın evine kendi kendine geldiği anları paylaştı. İki kişilik Cybercab, yalnızca kameralara dayanan Tam Otonom Sürüş yazılımıyla çalışıyor. Seçilmiş özel alıcılar araç için 29.990 dolar ve aylık 299 dolar abonelik ücreti ödüyor. Araç şimdilik sadece Tesla'nın robotaksi hizmeti verdiği Austin, Dallas ve Miami gibi şehirlerde kullanılabiliyor. ABD Karayolu Trafik Güvenliği İdaresi ise pedalı ve aynası olmayan aracın federal güvenlik kurallarına uyup uymadığını inceliyor.",
       "kaynaklar": [
-        {"ad": "Anadolu Ajansı", "url": "https://www.aa.com.tr/tr/bilim-teknoloji/spacex-uzay-araci-ve-itici-roketiyle-cifte-yakalama-gerceklestirdi/4167905"},
-        {"ad": "ShiftDelete.Net", "url": "https://shiftdelete.net/starship-flight-16-gemi-yakalandi-tam-geri-kazanim"},
-        {"ad": "Teslarati", "url": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/"}
+        {
+          "ad": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+        },
+        {
+          "ad": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
+        }
       ]
     },
     {
-      "id": "bbc-yilin-kesfi-kekova-batigi",
+      "id": "loxsat-uzayda-sivi-oksijen-testi",
       "kat": "bilim",
-      "baslik": "BBC'nin yılın keşifleri listesinde ilk sıra Kekova'dan",
-      "ozet": "BBC'nin derlediği 2026'nın en önemli yedi bilimsel keşfi listesi dün gündeme geldi ve zirvede Kekova açıklarında bulunan dünyanın bilinen en eski gemi batığı yer aldı.",
-      "metin": "Antalya'daki Kekova Adası açıklarında dalgıçlar, deniz tabanında üç taş çapa ve yaklaşık 30 seramik kap buldu. Geminin ahşap gövdesi günümüze ulaşmasa da kapların biçimi, batığın 4.400 ila 4.700 yıl öncesine, yani Erken Tunç Çağı'na ait olduğunu gösterdi. Bu dönem, Mısır'daki Büyük Piramit'in yapıldığı zamana denk geliyor. Listede ayrıca NASA'nın dört astronotu Ay'ın çevresine götüren Artemis II görevi ve Endonezya'daki yaklaşık 67.800 yıllık en eski mağara resmi de bulunuyor. Antarktika buzullarının altındaki arazinin şimdiye kadarki en ayrıntılı haritası da yılın öne çıkan çalışmaları arasında gösterildi.",
+      "baslik": "Uzayda yakıt ikmaline bir adım: LOXSAT yörüngeye çıktı",
+      "ozet": "Rocket Lab'in Electron roketi, uzayda sıvı oksijeni depolama ve aktarma teknolojilerini deneyecek LOXSAT'ı dün sabah yörüngeye taşıdı.",
+      "metin": "Roket, 23 Aralık'ta Türkiye saatiyle 08.16'da Yeni Zelanda'nın Mahia Yarımadası'ndaki üsten havalandı ve aracı yaklaşık 450 kilometre yükseklikteki yörüngeye bıraktı. NASA'nın desteğiyle Eta Space şirketinin geliştirdiği LOXSAT, aşırı soğuk sıvı oksijenin buharlaşmadan nasıl saklanabileceğini sınayacak. Araç, yakıtı iki tank arasında pompa, helyum basıncı ve ısıtma gibi farklı yöntemlerle aktarmayı deneyecek. Görevde toplam 11 farklı kriyojenik teknoloji test edilecek ve deneylerin yaklaşık dokuz ay sürmesi planlanıyor. Elde edilecek veriler, ileride Ay ve Mars'a giden araçların yolda yakıt almasını sağlayacak uzay istasyonlarının tasarımına yardımcı olacak.",
       "kaynaklar": [
-        {"ad": "Gazete Oksijen", "url": "https://gazeteoksijen.com/bilim-ve-teknoloji/bbc-listesinde-turkiyeden-bir-kesif-de-var-2026nin-en-onemli-7-bilimsel-kesfi-300359"},
-        {"ad": "Diken", "url": "https://www.diken.com.tr/bbc-derledi-yilin-en-onemli-yedi-kesfi-birinci-turkiyeden/"}
+        {
+          "ad": "NASA",
+          "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/"
+        },
+        {
+          "ad": "Space & Sky",
+          "url": "https://spaceandsky.com/loxsat-launch-rocket-lab-electron-eta-space-nasa/"
+        }
       ]
     },
     {
-      "id": "cumhurbaskanligi-kultur-sanat-odulleri-2026",
+      "id": "tdk-yilin-kelimesi-2026-adaylar",
       "kat": "magazin",
-      "baslik": "Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülleri sahiplerine verildi",
-      "ozet": "2026 Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülleri dün Ankara'da düzenlenen törenle sahiplerine takdim edildi.",
-      "metin": "Tören, 22 Aralık'ta Beştepe Millet Kongre ve Kültür Merkezi'nde yapıldı ve ödülleri Cumhurbaşkanı Recep Tayyip Erdoğan verdi. Bu yılın kazananları 29 Ekim'de açıklanmıştı. Edebiyat ödülü Sibel Eraslan'a, sinema ödülü Burçak Evren'e, müzik ödülü ise Profesör Gönül Paçacı'ya gitti. Bilim ve kültür dalında Sabri Koz, geleneksel sanatlar dalında Profesör İlhami Turan ödüllendirildi. Vefa ödülü bu yıl Ahmed-i Hani'nin hatırasına ithaf edildi.",
+      "baslik": "TDK 2026'nın kelimesini halka soruyor: Beş aday belli oldu",
+      "ozet": "Türk Dil Kurumu, 2026 yılının kelimesi için belirlediği beş adayı dün halk oylamasına açtı.",
+      "metin": "23 Aralık'ta başlayan oylamada erdem, gerçeklik, güven, merhamet ve umut kelimeleri yarışıyor. Adaylar, Değerlendirme Kurulu üyelerinin ve vatandaşların gönderdiği öneriler arasından seçildi. Kurum, gerçeklik kelimesini yapay zekânın bilgiyi üretme ve yayma biçimini değiştirmesiyle ilişkilendirdi. Umut ise insanın geleceğe dair olumlu beklentisi ve öğrenme isteğiyle açıklandı. Oylar anket.tdk.gov.tr adresinden isimsiz olarak veriliyor. Oylama 29 Aralık saat 17.30'da sona erecek.",
       "kaynaklar": [
-        {"ad": "HaberGo", "url": "https://www.habergo.com.tr/haber/cumhurbaskani-erdogan-2026-yili-kultur-ve-sanat-buyuk-odulleri-ni-takdim-etti"},
-        {"ad": "GDH Dijital", "url": "https://gdhdijital.com/haber/cumhurbaskanligi-kultur-ve-sanat-buyuk-odulleri-sahiplerini-buldu-iste-odul-alan-isimler-i33bbgz8mp8"}
+        {
+          "ad": "Haberler.com",
+          "url": "https://www.haberler.com/kultur-sanat/tdk-yilin-kelimesi-ve-kavrami-icin-belirlenen-5-20554527-haberi/"
+        },
+        {
+          "ad": "Onedio",
+          "url": "https://onedio.com/haber/tdk-2026-yilinin-kelimesi-icin-5-adayi-oylamaya-acti-1404888"
+        }
       ]
     },
     {
-      "id": "cocuk-yilin-kesifleri-yeni-hayvanlar",
+      "id": "cocuk-uzay-benzinligi-loxsat",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Benekli kedi, pembe yosun ve dünyanın en eski gemisi!",
-      "ozet": "Dün açıklanan yılın en heyecanlı keşifleri listesinde yeni hayvanlar, renkli bir deniz yosunu ve Türkiye'de bulunan çok çok eski bir gemi var.",
-      "metin": "Bilim insanları bu yıl Bolivya'nın ormanlarında daha önce kimsenin tanımadığı benekli bir kedi türünü tanıttı. Kongo'da ise dudakları turuncu renkte olan yeni bir maymun türü kayıtlara geçti. İngiltere'nin Cornwall kıyılarında bulunan pembe bir deniz yosununun da yeni bir tür olduğu anlaşıldı. Listenin birincisi ise bizden: Kekova açıklarında dalgıçlar, piramitler kadar eski, yani yaklaşık 4.500 yıllık bir geminin çapalarını ve kaplarını buldu. Dünyamız hâlâ keşfedilmeyi bekleyen sürprizlerle dolu! 🐆🌸⚓",
+      "baslik": "Uzay araçları için benzin istasyonu mu? Deneme başladı!",
+      "ozet": "Dün uzaya gönderilen küçük bir deney aracı, roketlerin ileride uzayda yakıt alabilmesi için önemli bir sınav verecek.",
+      "metin": "Arabalar benzin istasyonunda yakıt alır, peki uzaydaki roketler ne yapacak? Bilim insanları bu sorunun cevabını bulmak için 23 Aralık'ta Yeni Zelanda'dan LOXSAT adlı bir aracı uzaya fırlattı. Araç, roket yakıtında kullanılan çok çok soğuk sıvı oksijeni bir tanktan diğerine taşımayı deneyecek. Uzayda her şey süzüldüğü için sıvıları kontrol etmek Dünya'dakinden çok daha zor. Deneyler yaklaşık dokuz ay sürecek ve araçtaki bir kamera sıvının nasıl hareket ettiğini kaydedecek. Belki bir gün Ay'a ve Mars'a giden roketler yolda uzay benzinliğine uğrayacak! 🚀⛽🌙",
       "kaynaklar": [
-        {"ad": "Gazete Oksijen", "url": "https://gazeteoksijen.com/bilim-ve-teknoloji/bbc-listesinde-turkiyeden-bir-kesif-de-var-2026nin-en-onemli-7-bilimsel-kesfi-300359"},
-        {"ad": "Diken", "url": "https://www.diken.com.tr/bbc-derledi-yilin-en-onemli-yedi-kesfi-birinci-turkiyeden/"}
+        {
+          "ad": "NASA",
+          "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/"
+        },
+        {
+          "ad": "Space & Sky",
+          "url": "https://spaceandsky.com/loxsat-launch-rocket-lab-electron-eta-space-nasa/"
+        }
       ]
     }
   ]
