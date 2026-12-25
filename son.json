@@ -1,134 +1,152 @@
 {
-  "tarih": "2026-12-24",
+  "tarih": "2026-12-25",
   "baski": "Sabah",
-  "sayi": 15,
+  "sayi": 16,
   "haberler": [
     {
-      "id": "galatasaray-musspor-7-0",
-      "kat": "spor",
+      "id": "kaan-p1-ilk-ucus",
+      "kat": "teknoloji",
       "manset": true,
-      "baslik": "Galatasaray kupada gol şov yaptı: Muşspor'a 7-0",
-      "ozet": "Galatasaray, Ziraat Türkiye Kupası beşinci eleme turunda dün Muşspor'u 7-0 yenerek son 16 turuna adını yazdırdı.",
-      "metin": "RAMS Park'taki zemin çalışmaları nedeniyle maç 23 Aralık'ta Esenler Erokspor Stadı'nda oynandı. Sarı-kırmızılılar soyunma odasına 4-0 önde girdi. Berat Luş ve Renato Nhaga ikişer kez fileleri havalandırırken Lesley Ugochukwu, İlkay Gündoğan ve Ada Yüzgeç de birer gol attı. İlk gol 12. dakikada Berat Luş'tan, son gol ise 81. dakikada Ada Yüzgeç'ten geldi. Leroy Sane, Nhaga'nın golünde yaptığı asistle bu sezon ilk kez skora katkı verdi. Bu sonuçla Galatasaray kupada son 16 takım arasına kaldı.",
+      "baslik": "Milli savaş uçağı KAAN'ın seri üretim prototipi ilk kez havalandı",
+      "ozet": "KAAN'ın seri üretime temel olacak ilk prototipi P1, dün Ankara'da 15 dakikalık ilk uçuşunu başarıyla tamamladı.",
+      "metin": "Uçuş 24 Aralık öğleden sonra Ankara'daki Mürted Hava Meydanı'nda gerçekleşti. Gök Vatan adıyla da anılan uçak, havada kaldığı 15 dakika içinde 10 bin feet yüksekliğe ve 230 knot hıza ulaştı. Şubat 2024'te uçan ilk örnek P0'dan farklı olarak P1, seri üretimde kullanılacak tasarımı temsil ediyor. Prototipler şimdilik F-16'larda da kullanılan General Electric motorlarıyla uçuyor, yerli motor çalışmaları ise sürüyor. Toplam altı prototipin test edilmesi planlanıyor ve uçağın uçuş sınırları adım adım genişletilecek. İlk KAAN teslimatlarının 2030'ların başında yapılması hedefleniyor.",
       "kaynaklar": [
         {
-          "ad": "Fotomaç",
-          "url": "https://www.fotomac.com.tr/turkiye-kupasi/2026/12/23/aslan-7-bitirdi-galatasaray-ziraat-turkiye-kupasinda-mus-sporu-farkli-yendi"
+          "ad": "DHA",
+          "url": "https://www.dha.com.tr/politika/cumhurbaskani-erdogan-kaanin-ilk-prototipi-ilk-ucusunu-gerceklestirdi-3006661"
         },
         {
-          "ad": "Habertürk",
-          "url": "https://www.haberturk.com/bilgi/foto/galatasaray-son-16-turunda-turkiye-kupasi-galatasaray-musspor-maci-kac-kac-bitti-golleri-kim-atti-3937316"
-        },
+          "ad": "Ekonomim",
+          "url": "https://www.ekonomim.com/sektorler/savunma-sanayi/kaan-savas-ucagi-prototip-ucagi-ilk-ucusunu-yapti-haberi-939668"
+        }
+      ]
+    },
+    {
+      "id": "besiktas-eskisehirspor-5-0",
+      "kat": "spor",
+      "baslik": "Rashica'dan 21 dakikada hat-trick: Beşiktaş kupada 5 golle turladı",
+      "ozet": "Beşiktaş, Ziraat Türkiye Kupası beşinci eleme turunda dün Eskişehirspor'u 5-0 yenerek son 16 takım arasına girdi.",
+      "metin": "Maç 24 Aralık akşamı İstanbul'daki Tüpraş Stadı'nda oynandı. Siyah-beyazlılar ilk yarıyı Kartal Kayra Yılmaz ve Hyeon-gyu Oh'un golleriyle 2-0 önde kapattı. İkinci yarıda oyuna sonradan giren Milot Rashica 72, 88 ve 89. dakikalarda fileleri havalandırdı. Bu goller, Rashica'nın kariyerindeki ilk hat-trick oldu. Üçüncü Lig ekibi Eskişehirspor ise maçta skora katkı yapamadı. Beşiktaş oyuncuları 2 Ocak'a kadar izin yapacak ve 3 Ocak'ta yeniden toplanacak.",
+      "kaynaklar": [
         {
           "ad": "Anadolu Ajansı",
-          "url": "https://www.aa.com.tr/tr/spor/galatasaray-mussporu-farkli-yendi/4169158"
+          "url": "https://www.aa.com.tr/tr/spor/besiktas-eskisehirsporu-5-golle-gecerek-kupada-son-16-turuna-yukseldi/4170404"
+        },
+        {
+          "ad": "Fanatik",
+          "url": "https://www.fanatik.com.tr/besiktas/live-ozet-besiktas-5-golle-turu-kapti-evinde-rahat-kazandi-besiktas-eskisehirspor-mac-sonucu-5-0-2649368"
+        },
+        {
+          "ad": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/sporarena/besiktas-5-0-eskisehirspor-ziraat-turkiye-kupasi-maci-ozeti-43424889"
         }
       ]
     },
     {
-      "id": "borsa-istanbul-yukseldi-23-aralik",
-      "kat": "gundem",
-      "baslik": "Borsa İstanbul bankacılık desteğiyle günü artıda kapattı",
-      "ozet": "BIST 100 endeksi dün yüzde 0,18 yükselişle 10.949 puandan kapandı.",
-      "metin": "Endeks, 23 Aralık'ta bir önceki günün kapanışına göre yaklaşık 20 puan değer kazandı. Yükselişin öncüsü yüzde 1,92 artan bankacılık hisseleri oldu. Buna karşılık sanayi endeksi yüzde 0,82, finansal kiralama ve faktoring hisseleri ise yüzde 2,21 geriledi. Gün boyunca toplam işlem hacmi 102,3 milyar lira civarında gerçekleşti. Piyasa kapanışına doğru dolar 51,49 lira, euro 55,10 lira dolaylarında işlem gördü. Gram altın ise yüzde 0,6 kayıpla 5.920 lira civarına indi.",
+      "id": "trabzonspor-sebatspor-4-1",
+      "kat": "spor",
+      "baslik": "Trabzonspor, Sebatspor'u 4-1 geçip son 16'ya kaldı",
+      "ozet": "Trabzonspor, Ziraat Türkiye Kupası'nda dün İkinci Lig ekibi Sebatspor'u 4-1 mağlup ederek bir üst tura yükseldi.",
+      "metin": "Bordo-mavililer 24 Aralık'taki karşılaşmaya hızlı başladı ve ilk 20 dakikada iki gol buldu. Malinovskyi 16. dakikada penaltıdan, Dju ise 19. dakikada ağları sarstı. Trabzonspor 76. dakikada Folcarelli'nin şutuyla farkı üçe çıkardı. Sebatspor 88. dakikada Harun Özcan'la şeref golünü attı. Uzatma dakikalarında Umut Nayir penaltıdan skoru 4-1'e taşıdı. Aynı gün oynanan diğer kupa maçlarında Gaziantep FK, Kocaelispor ve Çorum FK da tur atladı.",
       "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/tr/spor/trabzonspor-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170343"
+        },
+        {
+          "ad": "Star",
+          "url": "https://www.star.com.tr/spor/mac-sonucu-trabzonspor-4-1-sebatspor-haber-2062196/"
+        },
+        {
+          "ad": "Haber Kenti",
+          "url": "https://www.haberkenti.com/ziraat-turkiye-kupasinda-gunun-sonuclari-ve-son-16ya-yukselen-takimlar"
+        }
+      ]
+    },
+    {
+      "id": "borsa-istanbul-yukseldi-24-aralik",
+      "kat": "gundem",
+      "baslik": "Borsa İstanbul yüzde 1,32 yükselişle 11 bin puanın üzerine çıktı",
+      "ozet": "BIST 100 endeksi dün 145 puan kazanarak günü 11.094 puandan kapattı.",
+      "metin": "Endeks, 24 Aralık'ta bir önceki kapanışa göre yüzde 1,32 değer kazandı. Günün en güçlü desteği yüzde 2,96 yükselen bankacılık hisselerinden geldi. Holding endeksi yüzde 1,58, sanayi endeksi ise yüzde 1,36 arttı. Günün sonunda tüm sektör endeksleri artıda kapandı. Toplam işlem hacmi yaklaşık 91,7 milyar lira oldu. Böylece endeks, bir gün önce 10.949 puanda bulunduğu seviyeden yeniden 11 binli puanların üzerine yerleşti.",
+      "kaynaklar": [
+        {
+          "ad": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4170212"
+        },
         {
           "ad": "CNBC-e",
-          "url": "https://www.cnbce.com/veriler/borsa-gunu-yukselisle-kapadi-23-aralik-2026-h44653"
-        },
-        {
-          "ad": "Finans Gündem",
-          "url": "https://finansgundem.com.tr/borsa-istanbulda-gun-sonu-bist-100-10949-puanda"
-        },
-        {
-          "ad": "Bloomberg HT",
-          "url": "https://www.bloomberght.com/piyasa-ozeti-23-aralik-2026-borsa-doviz-altin-ve-kripto-piyasalarindaki-son-durum-pkh-3798665"
+          "url": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-24-aralik-2026-h44745"
         }
       ]
     },
     {
-      "id": "satranc-milli-takim-ramesh",
-      "kat": "spor",
-      "baslik": "Milli satranç takımının yeni hocası Hindistanlı büyükusta Ramesh",
-      "ozet": "Türkiye Satranç Federasyonu, milli takımın yeni başantrenörü olarak Hindistanlı büyükusta Ramachandran Ramesh'i dün İstanbul'da tanıttı.",
-      "metin": "Ramesh, 23 Aralık'ta Kapalıçarşı'da düzenlenen törenle Türk satrancına katıldı ve görevine 1 Ocak 2027'de başlayacak. 2003'te büyükusta unvanını alan Ramesh, 2007'de İngiliz Milletler Topluluğu şampiyonluğunu kazanmıştı. Antrenör olarak Hindistan milli takımlarının Satranç Olimpiyatları'nda bronz madalya almasında görev yaptı. Federasyonun hedefi, 2027 Avrupa Takımlar Şampiyonası ve 2028 Satranç Olimpiyatı'nda kürsüye çıkmak. Ramesh, genç oyuncuları bulundukları seviyenin çok ötesine taşımak istediğini söyledi. Federasyon Başkanı Enes Efendioğlu, kadın milli takımın antrenörünün de önümüzdeki günlerde açıklanacağını bildirdi.",
+      "id": "rusya-ukrayna-noel-ateskesi",
+      "kat": "gundem",
+      "ciddi": true,
+      "baslik": "Rusya ile Ukrayna arasında 48 saatlik Noel ateşkesi başladı",
+      "ozet": "Rusya ve Ukrayna, Noel nedeniyle kararlaştırılan iki günlük ateşkesi dün yürürlüğe soktu.",
+      "metin": "Ateşkes, Türkiye saatiyle 24 Aralık'ı başlatan gece yarısı devreye girdi ve 48 saat sürecek. Bu, ABD'nin arabuluculuğuyla bayram dönemi için kararlaştırılan üç ateşkesin ilki. Diğer iki ateşkesin yılbaşında ve 6-7 Ocak'taki Ortodoks Noeli'nde uygulanması planlanıyor. İki ülkenin savunma bakanlıkları ateşkese uyacaklarını, ancak ihlallere karşılık vereceklerini açıkladı. Ukraynalı yetkililere göre ateşkesten önceki 24 saatte Zaporijya, Kiev ve Dnipro'ya düzenlenen saldırılarda en az 16 kişi hayatını kaybetti. Ukrayna üç ateşkesin tek bir süreçte birleştirilmesini önerirken Rusya bu konunun görüşülmediğini bildirdi.",
       "kaynaklar": [
         {
-          "ad": "Fotomaç",
-          "url": "https://www.fotomac.com.tr/digermillitakimlar/2026/12/23/turkiye-satranc-federasyonu-ramachandran-rameshi-acikladi"
+          "ad": "Medyascope",
+          "url": "https://medyascope.tv/2026/12/24/rusya-ile-ukrayna-arasinda-noel-ateskesi-basladi/"
         },
-        {
-          "ad": "Nefes",
-          "url": "https://www.nefes.com.tr/turk-satrancinda-yeni-donem-imzalar-kapalicarsida-atildi-173176"
-        }
-      ]
-    },
-    {
-      "id": "tesla-ilk-cybercab-teslimati",
-      "kat": "teknoloji",
-      "baslik": "Tesla ilk sürücüsüz Cybercab'ini bir müşterisine teslim etti",
-      "ozet": "Tesla, direksiyonu ve pedalı olmayan robotaksi aracı Cybercab'in ilk örneğini dün ABD'de özel bir alıcıya teslim etti.",
-      "metin": "Teslimatı 23 Aralık'ta Elon Musk sosyal medya hesabından duyurdu. Aracın ilk sahibi, Teksas'taki Austin Tesla Sahipleri Kulübü'nün kurucusu Matt Holm oldu ve Holm aracın evine kendi kendine geldiği anları paylaştı. İki kişilik Cybercab, yalnızca kameralara dayanan Tam Otonom Sürüş yazılımıyla çalışıyor. Seçilmiş özel alıcılar araç için 29.990 dolar ve aylık 299 dolar abonelik ücreti ödüyor. Araç şimdilik sadece Tesla'nın robotaksi hizmeti verdiği Austin, Dallas ve Miami gibi şehirlerde kullanılabiliyor. ABD Karayolu Trafik Güvenliği İdaresi ise pedalı ve aynası olmayan aracın federal güvenlik kurallarına uyup uymadığını inceliyor.",
-      "kaynaklar": [
-        {
-          "ad": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
-        },
-        {
-          "ad": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
-        }
-      ]
-    },
-    {
-      "id": "loxsat-uzayda-sivi-oksijen-testi",
-      "kat": "bilim",
-      "baslik": "Uzayda yakıt ikmaline bir adım: LOXSAT yörüngeye çıktı",
-      "ozet": "Rocket Lab'in Electron roketi, uzayda sıvı oksijeni depolama ve aktarma teknolojilerini deneyecek LOXSAT'ı dün sabah yörüngeye taşıdı.",
-      "metin": "Roket, 23 Aralık'ta Türkiye saatiyle 08.16'da Yeni Zelanda'nın Mahia Yarımadası'ndaki üsten havalandı ve aracı yaklaşık 450 kilometre yükseklikteki yörüngeye bıraktı. NASA'nın desteğiyle Eta Space şirketinin geliştirdiği LOXSAT, aşırı soğuk sıvı oksijenin buharlaşmadan nasıl saklanabileceğini sınayacak. Araç, yakıtı iki tank arasında pompa, helyum basıncı ve ısıtma gibi farklı yöntemlerle aktarmayı deneyecek. Görevde toplam 11 farklı kriyojenik teknoloji test edilecek ve deneylerin yaklaşık dokuz ay sürmesi planlanıyor. Elde edilecek veriler, ileride Ay ve Mars'a giden araçların yolda yakıt almasını sağlayacak uzay istasyonlarının tasarımına yardımcı olacak.",
-      "kaynaklar": [
-        {
-          "ad": "NASA",
-          "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/"
-        },
-        {
-          "ad": "Space & Sky",
-          "url": "https://spaceandsky.com/loxsat-launch-rocket-lab-electron-eta-space-nasa/"
-        }
-      ]
-    },
-    {
-      "id": "tdk-yilin-kelimesi-2026-adaylar",
-      "kat": "magazin",
-      "baslik": "TDK 2026'nın kelimesini halka soruyor: Beş aday belli oldu",
-      "ozet": "Türk Dil Kurumu, 2026 yılının kelimesi için belirlediği beş adayı dün halk oylamasına açtı.",
-      "metin": "23 Aralık'ta başlayan oylamada erdem, gerçeklik, güven, merhamet ve umut kelimeleri yarışıyor. Adaylar, Değerlendirme Kurulu üyelerinin ve vatandaşların gönderdiği öneriler arasından seçildi. Kurum, gerçeklik kelimesini yapay zekânın bilgiyi üretme ve yayma biçimini değiştirmesiyle ilişkilendirdi. Umut ise insanın geleceğe dair olumlu beklentisi ve öğrenme isteğiyle açıklandı. Oylar anket.tdk.gov.tr adresinden isimsiz olarak veriliyor. Oylama 29 Aralık saat 17.30'da sona erecek.",
-      "kaynaklar": [
         {
           "ad": "Haberler.com",
-          "url": "https://www.haberler.com/kultur-sanat/tdk-yilin-kelimesi-ve-kavrami-icin-belirlenen-5-20554527-haberi/"
-        },
-        {
-          "ad": "Onedio",
-          "url": "https://onedio.com/haber/tdk-2026-yilinin-kelimesi-icin-5-adayi-oylamaya-acti-1404888"
+          "url": "https://www.haberler.com/dunya/ukrayna-ile-rusya-arasinda-noel-ateskesi-basladi-20555825-haberi/"
         }
       ]
     },
     {
-      "id": "cocuk-uzay-benzinligi-loxsat",
-      "kat": "cocuk",
-      "cocuk": true,
-      "baslik": "Uzay araçları için benzin istasyonu mu? Deneme başladı!",
-      "ozet": "Dün uzaya gönderilen küçük bir deney aracı, roketlerin ileride uzayda yakıt alabilmesi için önemli bir sınav verecek.",
-      "metin": "Arabalar benzin istasyonunda yakıt alır, peki uzaydaki roketler ne yapacak? Bilim insanları bu sorunun cevabını bulmak için 23 Aralık'ta Yeni Zelanda'dan LOXSAT adlı bir aracı uzaya fırlattı. Araç, roket yakıtında kullanılan çok çok soğuk sıvı oksijeni bir tanktan diğerine taşımayı deneyecek. Uzayda her şey süzüldüğü için sıvıları kontrol etmek Dünya'dakinden çok daha zor. Deneyler yaklaşık dokuz ay sürecek ve araçtaki bir kamera sıvının nasıl hareket ettiğini kaydedecek. Belki bir gün Ay'a ve Mars'a giden roketler yolda uzay benzinliğine uğrayacak! 🚀⛽🌙",
+      "id": "uzay-istasyonu-noel-arifesi-uzay-yuruyusu",
+      "kat": "bilim",
+      "baslik": "Astronotlar Noel arifesinde uzay istasyonunun soğutma sistemi için dışarı çıktı",
+      "ozet": "NASA'dan Anil Menon ve Kanadalı Joshua Kutryk, dün Uluslararası Uzay İstasyonu'nda arızalanan bir soğutma pompasını değiştirmek için 6 saat 20 dakikalık uzay yürüyüşü yaptı.",
+      "metin": "Yürüyüş 24 Aralık'ta Türkiye saatiyle 15.22'de başladı ve 21.42'de sona erdi. İstasyonun dış soğutma hatlarından biri 21 Aralık'ta pompa arızası nedeniyle durmuştu. Astronotlar bozuk pompaya bağlı dört amonyak hattından ikisini ve beş elektrik bağlantısından üçünü sökmeyi başardı. Sıkışan bir kelepçe işi yavaşlatınca yer kontrolü kalan hatları sonraya bıraktı ve pompa değişimi tamamlanamadı. NASA, yedi kişilik ekibin güvende olduğunu ve diğer soğutma hattının normal çalıştığını açıkladı. İşin bitirilmesi için en az bir uzay yürüyüşü daha gerekecek.",
       "kaynaklar": [
         {
-          "ad": "NASA",
-          "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch/"
+          "ad": "Arab News",
+          "url": "https://www.arabnews.com/offbeat/astronauts-take-christmas-eve-spacewalk-to-replace-iss-cooling-pump-3017704"
         },
         {
-          "ad": "Space & Sky",
-          "url": "https://spaceandsky.com/loxsat-launch-rocket-lab-electron-eta-space-nasa/"
+          "ad": "Shattered",
+          "url": "https://shattered.io/iss-cooling-repair-spacewalk-6-hours-20-minutes-two-of-four-ammonia-lines-dec-25/"
+        }
+      ]
+    },
+    {
+      "id": "epic-games-sea-of-stars-ucretsiz",
+      "kat": "oyun",
+      "baslik": "Epic Games'in Noel arifesi sürprizi: Sea of Stars ücretsiz oldu",
+      "ozet": "Epic Games Store, dün gizemli ücretsiz oyun olarak sıra tabanlı rol yapma oyunu Sea of Stars: Sunset Edition'ı açıkladı.",
+      "metin": "Mağazanın tatil kampanyasında her gün bir oyun ücretsiz veriliyor ve 24 Aralık'ın sürprizi Sea of Stars oldu. Normalde 34,99 dolar olan oyun, bugün Türkiye saatiyle 19.00'a kadar kütüphaneye ücretsiz eklenebiliyor. Piksel sanatıyla çizilen oyunda kahramanlar, zamanlamalı tuş basışlarıyla güçlenen sıra tabanlı savaşlara giriyor. Haziran 2026'da çıkan Sunset Edition sürümü, yeni bir açılış sahnesi ve genişletilmiş bir hikâye ekliyor. Oyunun orijinali 2023'te yayımlanmış ve eleştirmenlerden yüksek puan almıştı. Ücretsiz alınan oyun, kampanya bittikten sonra da hesapta kalıyor.",
+      "kaynaklar": [
+        {
+          "ad": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/2026-Christmas-Eve-mystery-free-game-on-Epic-Games-Store-happens-to-be-an-acclaimed-RPG.1488030.0.html"
+        },
+        {
+          "ad": "Beebom",
+          "url": "https://beebom.com/epic-games-holiday-free-games-2026/"
+        }
+      ]
+    },
+    {
+      "id": "cocuk-yilin-son-super-ayi",
+      "kat": "cocuk",
+      "cocuk": true,
+      "baslik": "Gökyüzünde dev bir fener: Yılın son Süper Ay'ı parladı!",
+      "ozet": "Ay dün hem dolunay oldu hem de Dünya'ya çok yaklaştı, bu yüzden gökyüzünde her zamankinden büyük ve parlak göründü.",
+      "metin": "Ay, Dünya'nın etrafında tam bir daire değil, biraz yumurtaya benzeyen bir yolda döner. Bu yüzden bazen bize yaklaşır, bazen de uzaklaşır. 24 Aralık'ta Ay, sabaha karşı 04.28'de dolunay oldu ve aynı gün öğleden önce Dünya'ya yaklaşık 357 bin kilometre mesafeye kadar geldi. Dolunay ile bu yakınlık aynı güne denk gelince ortaya Süper Ay çıktı. Bilim insanlarına göre böyle bir Ay, en uzaktaki dolunaydan yüzde 14'e kadar daha büyük ve yüzde 30'a kadar daha parlak görünebiliyor. İstanbul'dan Londra'ya pek çok şehirde insanlar bu dev feneri izledi. Bu gece de pencereden bakarsan Ay'ı hâlâ kocaman ve yuvarlak görebilirsin! 🌕✨",
+      "kaynaklar": [
+        {
+          "ad": "Milli Gazete",
+          "url": "https://www.milligazete.com.tr/yilin-son-super-ayi-turkiyeden-nasil-izlenecek-soguk-dolunayin-sehir-sehir-gorulme-saatleri"
+        },
+        {
+          "ad": "Meydan Haber",
+          "url": "https://www.meydanhaber.com/2026nin-en-buyuk-super-ayi-gokyuzunu-aydinlatti"
         }
       ]
     }
