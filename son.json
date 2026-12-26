@@ -1,152 +1,135 @@
 {
-  "tarih": "2026-12-25",
+  "tarih": "2026-12-26",
   "baski": "Sabah",
-  "sayi": 16,
+  "sayi": 17,
   "haberler": [
     {
-      "id": "kaan-p1-ilk-ucus",
-      "kat": "teknoloji",
+      "id": "turkiye-kupasi-son-16-kura",
+      "kat": "spor",
       "manset": true,
-      "baslik": "Milli savaş uçağı KAAN'ın seri üretim prototipi ilk kez havalandı",
-      "ozet": "KAAN'ın seri üretime temel olacak ilk prototipi P1, dün Ankara'da 15 dakikalık ilk uçuşunu başarıyla tamamladı.",
-      "metin": "Uçuş 24 Aralık öğleden sonra Ankara'daki Mürted Hava Meydanı'nda gerçekleşti. Gök Vatan adıyla da anılan uçak, havada kaldığı 15 dakika içinde 10 bin feet yüksekliğe ve 230 knot hıza ulaştı. Şubat 2024'te uçan ilk örnek P0'dan farklı olarak P1, seri üretimde kullanılacak tasarımı temsil ediyor. Prototipler şimdilik F-16'larda da kullanılan General Electric motorlarıyla uçuyor, yerli motor çalışmaları ise sürüyor. Toplam altı prototipin test edilmesi planlanıyor ve uçağın uçuş sınırları adım adım genişletilecek. İlk KAAN teslimatlarının 2030'ların başında yapılması hedefleniyor.",
+      "baslik": "Türkiye Kupası'nda son 16 eşleşmeleri belli oldu: Galatasaray Gaziantep'e, Beşiktaş Kasımpaşa'ya rakip",
+      "ozet": "Ziraat Türkiye Kupası son 16 turunun kuraları dün İstanbul'da çekildi ve sekiz eşleşmenin tamamı ortaya çıktı.",
+      "metin": "Kura töreni 25 Aralık'ta TFF Riva Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesisleri'nde, federasyon ve kulüp yetkililerinin katılımıyla yapıldı. Çekimin sonunda Fenerbahçe'nin Kocaelispor ile, Galatasaray'ın ise Gaziantep FK ile eşleştiği görüldü. Beşiktaş Kasımpaşa ile, Trabzonspor da Arca Çorum FK ile karşılaşacak. Diğer eşleşmeler Amed SF-Samsunspor, Çaykur Rizespor-Corendon Alanyaspor, Tümosan Konyaspor-Erzurumspor FK ve Gençlerbirliği-Başakşehir oldu. Bu turda rövanş yok, her eşleşmede tek maçı kazanan takım çeyrek finale yükselecek. Karşılaşmaların 12, 13 ve 14 Ocak 2027 tarihlerinde oynanması planlanıyor.",
       "kaynaklar": [
         {
-          "ad": "DHA",
-          "url": "https://www.dha.com.tr/politika/cumhurbaskani-erdogan-kaanin-ilk-prototipi-ilk-ucusunu-gerceklestirdi-3006661"
+          "ad": "NTV Spor",
+          "url": "https://www.ntv.com.tr/sporskor/ziraat-turkiye-kupasinda-son-16-kuralari-cekildi-1757229"
         },
         {
-          "ad": "Ekonomim",
-          "url": "https://www.ekonomim.com/sektorler/savunma-sanayi/kaan-savas-ucagi-prototip-ucagi-ilk-ucusunu-yapti-haberi-939668"
-        }
-      ]
-    },
-    {
-      "id": "besiktas-eskisehirspor-5-0",
-      "kat": "spor",
-      "baslik": "Rashica'dan 21 dakikada hat-trick: Beşiktaş kupada 5 golle turladı",
-      "ozet": "Beşiktaş, Ziraat Türkiye Kupası beşinci eleme turunda dün Eskişehirspor'u 5-0 yenerek son 16 takım arasına girdi.",
-      "metin": "Maç 24 Aralık akşamı İstanbul'daki Tüpraş Stadı'nda oynandı. Siyah-beyazlılar ilk yarıyı Kartal Kayra Yılmaz ve Hyeon-gyu Oh'un golleriyle 2-0 önde kapattı. İkinci yarıda oyuna sonradan giren Milot Rashica 72, 88 ve 89. dakikalarda fileleri havalandırdı. Bu goller, Rashica'nın kariyerindeki ilk hat-trick oldu. Üçüncü Lig ekibi Eskişehirspor ise maçta skora katkı yapamadı. Beşiktaş oyuncuları 2 Ocak'a kadar izin yapacak ve 3 Ocak'ta yeniden toplanacak.",
-      "kaynaklar": [
+          "ad": "Cumhuriyet",
+          "url": "https://www.cumhuriyet.com.tr/spor/kura-cekimi-yapildi-turkiye-kupasi-nda-son-16-eslesmeleri-belli-oldu-2568038"
+        },
         {
           "ad": "Anadolu Ajansı",
-          "url": "https://www.aa.com.tr/tr/spor/besiktas-eskisehirsporu-5-golle-gecerek-kupada-son-16-turuna-yukseldi/4170404"
-        },
-        {
-          "ad": "Fanatik",
-          "url": "https://www.fanatik.com.tr/besiktas/live-ozet-besiktas-5-golle-turu-kapti-evinde-rahat-kazandi-besiktas-eskisehirspor-mac-sonucu-5-0-2649368"
-        },
-        {
-          "ad": "Hürriyet",
-          "url": "https://www.hurriyet.com.tr/sporarena/besiktas-5-0-eskisehirspor-ziraat-turkiye-kupasi-maci-ozeti-43424889"
+          "url": "https://aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-kura-cekimi-yapildi/4170978"
         }
       ]
     },
     {
-      "id": "trabzonspor-sebatspor-4-1",
+      "id": "spurs-knicks-noel-wembanyama",
       "kat": "spor",
-      "baslik": "Trabzonspor, Sebatspor'u 4-1 geçip son 16'ya kaldı",
-      "ozet": "Trabzonspor, Ziraat Türkiye Kupası'nda dün İkinci Lig ekibi Sebatspor'u 4-1 mağlup ederek bir üst tura yükseldi.",
-      "metin": "Bordo-mavililer 24 Aralık'taki karşılaşmaya hızlı başladı ve ilk 20 dakikada iki gol buldu. Malinovskyi 16. dakikada penaltıdan, Dju ise 19. dakikada ağları sarstı. Trabzonspor 76. dakikada Folcarelli'nin şutuyla farkı üçe çıkardı. Sebatspor 88. dakikada Harun Özcan'la şeref golünü attı. Uzatma dakikalarında Umut Nayir penaltıdan skoru 4-1'e taşıdı. Aynı gün oynanan diğer kupa maçlarında Gaziantep FK, Kocaelispor ve Çorum FK da tur atladı.",
+      "baslik": "Noel'de final rövanşı: Wembanyama'nın 41 sayısı Spurs'e Knicks galibiyeti getirdi",
+      "ozet": "San Antonio Spurs, NBA'in geleneksel Noel maçlarının ilkinde dün New York Knicks'i deplasmanda 93-91 yendi.",
+      "metin": "Karşılaşma 25 Aralık'ta Türkiye saatiyle akşam saatlerinde New York'taki Madison Square Garden'da oynandı. İki takım geçen sezonun NBA finalinde karşı karşıya gelmiş ve şampiyonluğu Knicks kazanmıştı. Bu kez son sözü Spurs söyledi ve maçı yalnızca iki sayı farkla aldı. Victor Wembanyama 41 sayı ve 13 ribaundla gecenin en etkili oyuncusu oldu. Knicks'te Jalen Brunson 32 sayı, 7 ribaund ve 5 asistle mücadele etti. Bu maç, lig tarafından Noel günü için hazırlanan beş maçlık programın açılışıydı.",
       "kaynaklar": [
         {
-          "ad": "Anadolu Ajansı",
-          "url": "https://www.aa.com.tr/tr/spor/trabzonspor-ziraat-turkiye-kupasinda-son-16-turuna-yukseldi/4170343"
+          "ad": "NBA.com",
+          "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
         },
         {
-          "ad": "Star",
-          "url": "https://www.star.com.tr/spor/mac-sonucu-trabzonspor-4-1-sebatspor-haber-2062196/"
-        },
-        {
-          "ad": "Haber Kenti",
-          "url": "https://www.haberkenti.com/ziraat-turkiye-kupasinda-gunun-sonuclari-ve-son-16ya-yukselen-takimlar"
+          "ad": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
         }
       ]
     },
     {
-      "id": "borsa-istanbul-yukseldi-24-aralik",
+      "id": "borsa-istanbul-25-aralik-dusus",
       "kat": "gundem",
-      "baslik": "Borsa İstanbul yüzde 1,32 yükselişle 11 bin puanın üzerine çıktı",
-      "ozet": "BIST 100 endeksi dün 145 puan kazanarak günü 11.094 puandan kapattı.",
-      "metin": "Endeks, 24 Aralık'ta bir önceki kapanışa göre yüzde 1,32 değer kazandı. Günün en güçlü desteği yüzde 2,96 yükselen bankacılık hisselerinden geldi. Holding endeksi yüzde 1,58, sanayi endeksi ise yüzde 1,36 arttı. Günün sonunda tüm sektör endeksleri artıda kapandı. Toplam işlem hacmi yaklaşık 91,7 milyar lira oldu. Böylece endeks, bir gün önce 10.949 puanda bulunduğu seviyeden yeniden 11 binli puanların üzerine yerleşti.",
+      "baslik": "Noel tatilinde sakin gün: Borsa İstanbul hafif düşüşle kapandı",
+      "ozet": "BIST 100 endeksi dün yüzde 0,19 gerileyerek günü 11.073,51 puandan tamamladı.",
+      "metin": "Endeks 25 Aralık'ta bir önceki kapanışa göre 20,93 puan kaybetti. Noel nedeniyle dünyadaki pek çok borsa kapalı olduğu için işlemler oldukça durgun geçti. Gün boyunca el değiştiren hisselerin toplam tutarı 46,9 milyar lirada kaldı ve bu rakam bir önceki günün belirgin şekilde altında oldu. Bankacılık endeksi yüzde 1 artarken holding endeksi yerinde saydı. Sektörler arasında en çok yükselen yüzde 1,98 ile bilişim, en çok düşen ise yüzde 1,88 ile menkul kıymet yatırım ortaklıkları oldu.",
       "kaynaklar": [
         {
           "ad": "Anadolu Ajansı",
-          "url": "https://www.aa.com.tr/tr/ekonomi/borsa-gunu-yukselisle-tamamladi/4170212"
+          "url": "https://www.aa.com.tr/tr/ekonomi/-borsa-gunu-dususle-tamamladi/4171183"
         },
         {
           "ad": "CNBC-e",
-          "url": "https://www.cnbce.com/borsa/borsa-gunu-yukselisle-kapadi-24-aralik-2026-h44745"
+          "url": "https://www.cnbce.com/borsa/borsa-dususle-kapandi-25-aralik-2026-h44822"
         }
       ]
     },
     {
-      "id": "rusya-ukrayna-noel-ateskesi",
+      "id": "papa-leo-urbi-et-orbi-2026",
       "kat": "gundem",
       "ciddi": true,
-      "baslik": "Rusya ile Ukrayna arasında 48 saatlik Noel ateşkesi başladı",
-      "ozet": "Rusya ve Ukrayna, Noel nedeniyle kararlaştırılan iki günlük ateşkesi dün yürürlüğe soktu.",
-      "metin": "Ateşkes, Türkiye saatiyle 24 Aralık'ı başlatan gece yarısı devreye girdi ve 48 saat sürecek. Bu, ABD'nin arabuluculuğuyla bayram dönemi için kararlaştırılan üç ateşkesin ilki. Diğer iki ateşkesin yılbaşında ve 6-7 Ocak'taki Ortodoks Noeli'nde uygulanması planlanıyor. İki ülkenin savunma bakanlıkları ateşkese uyacaklarını, ancak ihlallere karşılık vereceklerini açıkladı. Ukraynalı yetkililere göre ateşkesten önceki 24 saatte Zaporijya, Kiev ve Dnipro'ya düzenlenen saldırılarda en az 16 kişi hayatını kaybetti. Ukrayna üç ateşkesin tek bir süreçte birleştirilmesini önerirken Rusya bu konunun görüşülmediğini bildirdi.",
+      "baslik": "Papa 14. Leo Noel mesajında savaş bölgeleri için barış çağrısı yaptı",
+      "ozet": "Katolik Kilisesi'nin lideri Papa 14. Leo, dün Vatikan'da geleneksel Urbi et Orbi Noel mesajını verdi.",
+      "metin": "Papa, 25 Aralık'ta Aziz Petrus Bazilikası'nın orta balkonundan meydanda toplanan kalabalığa seslendi. Konuşmasında insanları vicdanlarını uyandırmaya ve insan olmanın anlamını yeniden düşünmeye davet etti. Ukrayna, Gazze ve Sudan'da çatışmalardan ve açlıktan etkilenen sivillere, özellikle de çocuklara dikkat çekti. Yetimler, evsizler ve şiddetten etkilenen gençler için de dua etti. Mesajın sonunda Papa, inananları farklı dillerde selamlayıp geleneksel kutsamayı yaptı. Papa bir gece önce de bazilikada Noel ayinini yönetmişti.",
       "kaynaklar": [
         {
-          "ad": "Medyascope",
-          "url": "https://medyascope.tv/2026/12/24/rusya-ile-ukrayna-arasinda-noel-ateskesi-basladi/"
+          "ad": "Vatican News",
+          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html"
         },
         {
-          "ad": "Haberler.com",
-          "url": "https://www.haberler.com/dunya/ukrayna-ile-rusya-arasinda-noel-ateskesi-basladi-20555825-haberi/"
+          "ad": "Aleteia",
+          "url": "https://aleteia.org/2026/12/25/pope-leos-christmas-greetings-and-urbi-et-orbi-blessing/"
+        },
+        {
+          "ad": "Euronews Türkçe",
+          "url": "https://tr.euronews.com/2026/12/25/papa-14-leodan-noel-ayininde-insanliga-hizmet-ve-baris-cagrisi"
         }
       ]
     },
     {
-      "id": "uzay-istasyonu-noel-arifesi-uzay-yuruyusu",
-      "kat": "bilim",
-      "baslik": "Astronotlar Noel arifesinde uzay istasyonunun soğutma sistemi için dışarı çıktı",
-      "ozet": "NASA'dan Anil Menon ve Kanadalı Joshua Kutryk, dün Uluslararası Uzay İstasyonu'nda arızalanan bir soğutma pompasını değiştirmek için 6 saat 20 dakikalık uzay yürüyüşü yaptı.",
-      "metin": "Yürüyüş 24 Aralık'ta Türkiye saatiyle 15.22'de başladı ve 21.42'de sona erdi. İstasyonun dış soğutma hatlarından biri 21 Aralık'ta pompa arızası nedeniyle durmuştu. Astronotlar bozuk pompaya bağlı dört amonyak hattından ikisini ve beş elektrik bağlantısından üçünü sökmeyi başardı. Sıkışan bir kelepçe işi yavaşlatınca yer kontrolü kalan hatları sonraya bıraktı ve pompa değişimi tamamlanamadı. NASA, yedi kişilik ekibin güvende olduğunu ve diğer soğutma hattının normal çalıştığını açıkladı. İşin bitirilmesi için en az bir uzay yürüyüşü daha gerekecek.",
+      "id": "kaan-tubitak-sistemleri",
+      "kat": "teknoloji",
+      "baslik": "Bakan Kacır, KAAN'daki TÜBİTAK imzalı sistemleri tek tek sıraladı",
+      "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, dün yaptığı açıklamada milli savaş uçağı KAAN'ın hangi parçalarının TÜBİTAK enstitülerince geliştirildiğini anlattı.",
+      "metin": "Açıklama, KAAN'ın seri üretim prototipinin ilk uçuşunun ardından 25 Aralık'ta sosyal medya üzerinden paylaşıldı. Buna göre TÜBİTAK BİLGEM, uçuş kontrol ve görev yönetim bilgisayarlarını, milli gerçek zamanlı işletim sistemini ve aviyonik arayüz birimlerini geliştirdi. TÜBİTAK MAM ise pilotun yaşam destek sistemi, patlama önleme sistemi ve radarda daha zor görünen hava kanalı tasarımı üzerinde çalıştı. TÜBİTAK SAGE de yerli mühimmatların uçağa entegrasyonu ile güdüm kitleri alanında görev aldı. Projenin yürütücüsü TUSAŞ olurken Kacır, çalışmalara katılan herkesi tebrik etti.",
       "kaynaklar": [
         {
-          "ad": "Arab News",
-          "url": "https://www.arabnews.com/offbeat/astronauts-take-christmas-eve-spacewalk-to-replace-iss-cooling-pump-3017704"
+          "ad": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/milli-muharip-ucak-kaana-tubitak-imzasi/4171392"
         },
         {
-          "ad": "Shattered",
-          "url": "https://shattered.io/iss-cooling-repair-spacewalk-6-hours-20-minutes-two-of-four-ammonia-lines-dec-25/"
+          "ad": "Sabah",
+          "url": "https://www.sabah.com.tr/gundem/2026/12/25/bakan-kacirdan-kaan-paylasimi-gelistirilmesinde-tubitak-imzasi-var"
         }
       ]
     },
     {
-      "id": "epic-games-sea-of-stars-ucretsiz",
-      "kat": "oyun",
-      "baslik": "Epic Games'in Noel arifesi sürprizi: Sea of Stars ücretsiz oldu",
-      "ozet": "Epic Games Store, dün gizemli ücretsiz oyun olarak sıra tabanlı rol yapma oyunu Sea of Stars: Sunset Edition'ı açıkladı.",
-      "metin": "Mağazanın tatil kampanyasında her gün bir oyun ücretsiz veriliyor ve 24 Aralık'ın sürprizi Sea of Stars oldu. Normalde 34,99 dolar olan oyun, bugün Türkiye saatiyle 19.00'a kadar kütüphaneye ücretsiz eklenebiliyor. Piksel sanatıyla çizilen oyunda kahramanlar, zamanlamalı tuş basışlarıyla güçlenen sıra tabanlı savaşlara giriyor. Haziran 2026'da çıkan Sunset Edition sürümü, yeni bir açılış sahnesi ve genişletilmiş bir hikâye ekliyor. Oyunun orijinali 2023'te yayımlanmış ve eleştirmenlerden yüksek puan almıştı. Ücretsiz alınan oyun, kampanya bittikten sonra da hesapta kalıyor.",
+      "id": "akilli-gozluk-anketi-ingiltere",
+      "kat": "teknoloji",
+      "baslik": "Anket: İngilizlerin yüzde 60'ı yanındaki kişinin akıllı gözlük takmasından rahatsız",
+      "ozet": "Ipsos'un The Guardian için yaptığı ve dün haberlere yansıyan ankete göre İngiltere'de her 10 kişiden 6'sı kameralı akıllı gözlüklere mesafeli duruyor.",
+      "metin": "Araştırmaya İngiltere'de yaşayan 2.164 yetişkin katıldı ve sonuçlar 25 Aralık'ta duyuruldu. Katılımcıların yüzde 60'ı çevresinde akıllı gözlük kullanan biri olmasından huzursuz olacağını söyledi, rahatsız olmayanların oranı ise yüzde 33'te kaldı. Ankete katılanların yüzde 44'ü bu gözlüklerin sınavlarda kopya çekmek için kullanılabileceğinden endişe ediyor. Siyasetçilerin akıllı gözlük takmasını kabul edilemez bulanların oranı yüzde 66 oldu. Buna karşılık katılımcıların yüzde 54'ü polislerin bu cihazları kullanmasına sıcak baktı.",
       "kaynaklar": [
         {
-          "ad": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/2026-Christmas-Eve-mystery-free-game-on-Epic-Games-Store-happens-to-be-an-acclaimed-RPG.1488030.0.html"
+          "ad": "Anadolu Ajansı",
+          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/ingilizlerin-yuzde-60i-akilli-gozluk-kullanimindan-rahatsiz-oluyor/4171325"
         },
         {
-          "ad": "Beebom",
-          "url": "https://beebom.com/epic-games-holiday-free-games-2026/"
+          "ad": "CE Report",
+          "url": "https://www.cereport.eu/news/tech-and-science/94913"
         }
       ]
     },
     {
-      "id": "cocuk-yilin-son-super-ayi",
+      "id": "cocuk-uzaydaki-kar-melegi",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Gökyüzünde dev bir fener: Yılın son Süper Ay'ı parladı!",
-      "ozet": "Ay dün hem dolunay oldu hem de Dünya'ya çok yaklaştı, bu yüzden gökyüzünde her zamankinden büyük ve parlak göründü.",
-      "metin": "Ay, Dünya'nın etrafında tam bir daire değil, biraz yumurtaya benzeyen bir yolda döner. Bu yüzden bazen bize yaklaşır, bazen de uzaklaşır. 24 Aralık'ta Ay, sabaha karşı 04.28'de dolunay oldu ve aynı gün öğleden önce Dünya'ya yaklaşık 357 bin kilometre mesafeye kadar geldi. Dolunay ile bu yakınlık aynı güne denk gelince ortaya Süper Ay çıktı. Bilim insanlarına göre böyle bir Ay, en uzaktaki dolunaydan yüzde 14'e kadar daha büyük ve yüzde 30'a kadar daha parlak görünebiliyor. İstanbul'dan Londra'ya pek çok şehirde insanlar bu dev feneri izledi. Bu gece de pencereden bakarsan Ay'ı hâlâ kocaman ve yuvarlak görebilirsin! 🌕✨",
+      "baslik": "Uzaydan Noel sürprizi: Gökyüzünde kocaman bir kar meleği!",
+      "ozet": "NASA, dün günün uzay fotoğrafı olarak kanatlarını açmış bir kar meleğine benzeyen parlak bir gaz bulutunu paylaştı.",
+      "metin": "Fotoğraftaki bulutun adı S106 ve bize yaklaşık 2.000 ışık yılı uzaklıkta, yani ışığının bile buraya ulaşması 2.000 yıl sürüyor. Bulutun ortasında Güneş'ten yaklaşık 20 kat ağır, çok genç ve sıcak bir yıldız var. Bu yıldızın güçlü ışığı etrafındaki gazı parlatıyor ve gaz iki yana açılan kanatlar gibi görünüyor. Görüntü, Hubble Uzay Teleskobu ile Hawaii'deki Subaru Teleskobu'nun çektiği fotoğraflar birleştirilerek hazırlandı. Resimdeki mor noktalar ise Chandra adlı başka bir uzay teleskobunun yakaladığı X ışınlarını gösteriyor. Yani uzayda da tıpkı karda oynayan çocuklar gibi melek çizen yıldızlar var! ❄️✨",
       "kaynaklar": [
         {
-          "ad": "Milli Gazete",
-          "url": "https://www.milligazete.com.tr/yilin-son-super-ayi-turkiyeden-nasil-izlenecek-soguk-dolunayin-sehir-sehir-gorulme-saatleri"
+          "ad": "NASA Science",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
         },
         {
-          "ad": "Meydan Haber",
-          "url": "https://www.meydanhaber.com/2026nin-en-buyuk-super-ayi-gokyuzunu-aydinlatti"
+          "ad": "Space Launch Schedule",
+          "url": "https://www.spacelaunchschedule.com/astronomy/space-images-december-25-2026/"
         }
       ]
     }
