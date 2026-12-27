@@ -1,135 +1,144 @@
 {
-  "tarih": "2026-12-26",
+  "tarih": "2026-12-27",
   "baski": "Sabah",
-  "sayi": 17,
+  "sayi": 18,
   "haberler": [
     {
-      "id": "turkiye-kupasi-son-16-kura",
+      "id": "dunya-hizli-satranc-istanbul-ilk-gun",
       "kat": "spor",
       "manset": true,
-      "baslik": "Türkiye Kupası'nda son 16 eşleşmeleri belli oldu: Galatasaray Gaziantep'e, Beşiktaş Kasımpaşa'ya rakip",
-      "ozet": "Ziraat Türkiye Kupası son 16 turunun kuraları dün İstanbul'da çekildi ve sekiz eşleşmenin tamamı ortaya çıktı.",
-      "metin": "Kura töreni 25 Aralık'ta TFF Riva Hasan Doğan Milli Takımlar Kamp ve Eğitim Tesisleri'nde, federasyon ve kulüp yetkililerinin katılımıyla yapıldı. Çekimin sonunda Fenerbahçe'nin Kocaelispor ile, Galatasaray'ın ise Gaziantep FK ile eşleştiği görüldü. Beşiktaş Kasımpaşa ile, Trabzonspor da Arca Çorum FK ile karşılaşacak. Diğer eşleşmeler Amed SF-Samsunspor, Çaykur Rizespor-Corendon Alanyaspor, Tümosan Konyaspor-Erzurumspor FK ve Gençlerbirliği-Başakşehir oldu. Bu turda rövanş yok, her eşleşmede tek maçı kazanan takım çeyrek finale yükselecek. Karşılaşmaların 12, 13 ve 14 Ocak 2027 tarihlerinde oynanması planlanıyor.",
+      "baslik": "Dünya Hızlı Satranç Şampiyonası İstanbul'da başladı: İlk günün lideri Sarana",
+      "ozet": "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası dün İstanbul'da başladı ve açık kategoride ilk günü Aleksey Sarana tek başına zirvede tamamladı.",
+      "metin": "Turnuvanın ilk günü 26 Aralık'ta İstanbul'daki WOW Kongre Merkezi'nde oynandı. Açık kategoride 228 oyuncu yarışıyor ve dün oynanan beş turun hepsini kazanan Sırp büyükusta Aleksey Sarana 5 puanla lider oldu. Kazakistanlı Aldiyar Ansat ile Hırvat Leon Livaic 4,5 puanla onu yakından izliyor. Hızlı satrançta son dünya şampiyonu olan Magnus Carlsen ise 4 puanla liderin yarım puan gerisinde yer aldı. Kadınlar bölümünde dört tur sonunda Tan Zhongyi, Nana Dzagnidze, Song Yuxin ve Mariam Mkrtchyan 4'te 4 yaparak ortak liderliği paylaştı. Hızlı satranç bölümü 28 Aralık'a kadar sürecek, ardından yıldırım satranç maçları başlayacak.",
       "kaynaklar": [
         {
-          "ad": "NTV Spor",
-          "url": "https://www.ntv.com.tr/sporskor/ziraat-turkiye-kupasinda-son-16-kuralari-cekildi-1757229"
+          "ad": "FIDE",
+          "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-1-sarana-leads-open-4-way-tie-in-women/"
         },
         {
-          "ad": "Cumhuriyet",
-          "url": "https://www.cumhuriyet.com.tr/spor/kura-cekimi-yapildi-turkiye-kupasi-nda-son-16-eslesmeleri-belli-oldu-2568038"
+          "ad": "Chess.com",
+          "url": "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-1"
         },
         {
-          "ad": "Anadolu Ajansı",
-          "url": "https://aa.com.tr/tr/spor/ziraat-turkiye-kupasinda-son-16-turu-kura-cekimi-yapildi/4170978"
+          "ad": "Memurlar.net",
+          "url": "https://www.memurlar.net/haber/1188455/26-aralik-2026-dan-onemli-gundem-basliklari.html"
         }
       ]
     },
     {
-      "id": "spurs-knicks-noel-wembanyama",
+      "id": "premier-lig-boxing-day-2026",
       "kat": "spor",
-      "baslik": "Noel'de final rövanşı: Wembanyama'nın 41 sayısı Spurs'e Knicks galibiyeti getirdi",
-      "ozet": "San Antonio Spurs, NBA'in geleneksel Noel maçlarının ilkinde dün New York Knicks'i deplasmanda 93-91 yendi.",
-      "metin": "Karşılaşma 25 Aralık'ta Türkiye saatiyle akşam saatlerinde New York'taki Madison Square Garden'da oynandı. İki takım geçen sezonun NBA finalinde karşı karşıya gelmiş ve şampiyonluğu Knicks kazanmıştı. Bu kez son sözü Spurs söyledi ve maçı yalnızca iki sayı farkla aldı. Victor Wembanyama 41 sayı ve 13 ribaundla gecenin en etkili oyuncusu oldu. Knicks'te Jalen Brunson 32 sayı, 7 ribaund ve 5 asistle mücadele etti. Bu maç, lig tarafından Noel günü için hazırlanan beş maçlık programın açılışıydı.",
+      "baslik": "Premier Lig'de Boxing Day: Manchester City Newcastle'ı devirdi, Liverpool Hull'da takıldı",
+      "ozet": "İngiltere Premier Lig'de dün oynanan yedi maçta Manchester City ve Brighton kazanırken Liverpool berabere kaldı.",
+      "metin": "İngiltere'nin geleneksel Boxing Day maçları 26 Aralık'ta oynandı. Günün son maçında Manchester City, Erling Haaland ve Jérémy Doku'nun golleriyle Newcastle'ı deplasmanda 2-1 yendi ve lider Arsenal ile arasındaki farkı 3 puana indirdi. Brighton, Jack Hinshelwood'un iki golüyle Fulham'ı deplasmanda 4-0 mağlup ederek 33 puana yükseldi. Liverpool, Hull City deplasmanında Alexis Mac Allister ile öne geçti ancak John Egan'ın golüne engel olamadı ve maç 1-1 bitti. Günün diğer maçlarında Aston Villa Leeds'i 2-0, Tottenham Bournemouth'u 1-0 ve Sunderland deplasmanda Everton'ı 2-0 yendi; Ipswich ile Brentford ise golsüz berabere kaldı.",
       "kaynaklar": [
         {
-          "ad": "NBA.com",
-          "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+          "ad": "IANS",
+          "url": "https://ianslive.in/premier-league-man-city-close-gap-on-leaders-arsenal-liverpool-held-by-hull-city--20261227100031"
         },
         {
-          "ad": "CBS Sports",
-          "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/"
+          "ad": "Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/27/brighton-thump-fulham-to-go-second-liverpool-held-by-hull"
+        },
+        {
+          "ad": "Fish4News",
+          "url": "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/"
         }
       ]
     },
     {
-      "id": "borsa-istanbul-25-aralik-dusus",
-      "kat": "gundem",
-      "baslik": "Noel tatilinde sakin gün: Borsa İstanbul hafif düşüşle kapandı",
-      "ozet": "BIST 100 endeksi dün yüzde 0,19 gerileyerek günü 11.073,51 puandan tamamladı.",
-      "metin": "Endeks 25 Aralık'ta bir önceki kapanışa göre 20,93 puan kaybetti. Noel nedeniyle dünyadaki pek çok borsa kapalı olduğu için işlemler oldukça durgun geçti. Gün boyunca el değiştiren hisselerin toplam tutarı 46,9 milyar lirada kaldı ve bu rakam bir önceki günün belirgin şekilde altında oldu. Bankacılık endeksi yüzde 1 artarken holding endeksi yerinde saydı. Sektörler arasında en çok yükselen yüzde 1,98 ile bilişim, en çok düşen ise yüzde 1,88 ile menkul kıymet yatırım ortaklıkları oldu.",
+      "id": "anadolu-efes-cayirova-deplasman",
+      "kat": "spor",
+      "baslik": "Anadolu Efes, Çayırova deplasmanından 93-87 galibiyetle döndü",
+      "ozet": "Basketbol Süper Ligi'nin 13. haftasında Anadolu Efes dün Glint Çayırova Belediyespor'u deplasmanda 93-87 yendi.",
+      "metin": "Karşılaşma 26 Aralık akşamı oynandı ve Anadolu Efes maçın her çeyreğini önde bitirdi. Lacivert-beyazlılar ilk periyodu 19-16, ilk yarıyı 47-39 ve üçüncü periyodu 73-64 önde kapattı. Son bölümde ev sahibi farkı kapatmaya çalışsa da Efes maçı 6 sayı farkla kazandı. Efes'te Cameron Payne 19, Erkan Yılmaz 15 sayıyla öne çıktı. Çayırova'da ise Rasheed Sulaimon 28 sayıyla maçın en skorer oyuncusu oldu.",
+      "kaynaklar": [
+        {
+          "ad": "Ajansspor",
+          "url": "https://ajansspor.com/haber/yazili-ozet-glint-cayirova-basket-anadolu-efes-mac-sonucu-87-93-742148"
+        },
+        {
+          "ad": "Fotomaç",
+          "url": "https://www.fotomac.com.tr/basketbol/2026/12/26/anadolu-efes-deplasmanda-galip"
+        }
+      ]
+    },
+    {
+      "id": "milli-hizli-tren-testleri-tamamlandi",
+      "kat": "teknoloji",
+      "baslik": "Milli Hızlı Tren bütün testlerini bitirdi, sıra belgelendirmede",
+      "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, saatte 225 kilometre hıza göre tasarlanan Milli Hızlı Tren setinin tüm doğrulama testlerini tamamladığını dün duyurdu.",
+      "metin": "Bakan Uraloğlu açıklamayı 26 Aralık'ta yazılı olarak yaptı. Tren seti test süreci boyunca toplam 36 bin 200 kilometre yol katetti ve belgelendirme için yaklaşık 300 farklı test senaryosu uygulandı. Testlerde sürüş güvenliği, frenleme, gürültü, pantograf ve aerodinamik performans gibi konular incelendi. Treni TÜRASAŞ üretti, tren kontrol, çekiş ve sinyal sistemlerini ise ASELSAN geliştirdi. Test raporları şimdi onaylanmak üzere bağımsız bir denetim kuruluşuna gönderilecek ve ardından Avrupa standartlarına göre sertifika alınması hedefleniyor.",
       "kaynaklar": [
         {
           "ad": "Anadolu Ajansı",
-          "url": "https://www.aa.com.tr/tr/ekonomi/-borsa-gunu-dususle-tamamladi/4171183"
+          "url": "https://www.aa.com.tr/tr/ekonomi/milli-hizli-tren-tum-testleri-basariyla-tamamladi/4171574"
         },
         {
-          "ad": "CNBC-e",
-          "url": "https://www.cnbce.com/borsa/borsa-dususle-kapandi-25-aralik-2026-h44822"
+          "ad": "Ekonomim",
+          "url": "https://www.ekonomim.com/ekonomi/milli-hizli-tren-test-surecini-tamamladi-haberi-939989"
         }
       ]
     },
     {
-      "id": "papa-leo-urbi-et-orbi-2026",
+      "id": "erdogan-izmir-toplu-acilis",
       "kat": "gundem",
       "ciddi": true,
-      "baslik": "Papa 14. Leo Noel mesajında savaş bölgeleri için barış çağrısı yaptı",
-      "ozet": "Katolik Kilisesi'nin lideri Papa 14. Leo, dün Vatikan'da geleneksel Urbi et Orbi Noel mesajını verdi.",
-      "metin": "Papa, 25 Aralık'ta Aziz Petrus Bazilikası'nın orta balkonundan meydanda toplanan kalabalığa seslendi. Konuşmasında insanları vicdanlarını uyandırmaya ve insan olmanın anlamını yeniden düşünmeye davet etti. Ukrayna, Gazze ve Sudan'da çatışmalardan ve açlıktan etkilenen sivillere, özellikle de çocuklara dikkat çekti. Yetimler, evsizler ve şiddetten etkilenen gençler için de dua etti. Mesajın sonunda Papa, inananları farklı dillerde selamlayıp geleneksel kutsamayı yaptı. Papa bir gece önce de bazilikada Noel ayinini yönetmişti.",
+      "baslik": "Cumhurbaşkanı Erdoğan İzmir'de 155 eğitim tesisinin açılışını yaptı",
+      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan dün İzmir'de düzenlenen toplu açılış töreninde kente yönelik yeni projeleri açıkladı.",
+      "metin": "Tören 26 Aralık'ta Konak'taki Saat Kulesi Meydanı'nda yağmur altında yapıldı. Törende anaokulundan liseye, özel eğitim okullarından yurtlara kadar 155 eğitim tesisi hizmete açıldı. Erdoğan, Buca'da 1.800 yataklı bir şehir hastanesi yapılmasının planlandığını söyledi. Riskli binalar için yürütülen \"Yarısı Bizden\" kampanyasının İzmir'de de başlatıldığını ve 2027'nin kentte kentsel dönüşüm yılı olacağını açıkladı. Konuşmada ayrıca yeni bir çevre otoyolu ve Karşıyaka Stadyumu gibi ulaşım ve spor projelerinden de söz edildi. Erdoğan gün içinde İzmir Valiliği'ni de ziyaret etti.",
       "kaynaklar": [
         {
-          "ad": "Vatican News",
-          "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html"
+          "ad": "Yirmidört TV",
+          "url": "https://www.yirmidort.tv/gundem/cumhurbaskani-erdogan-izmiri-ikinci-sehir-hastanemizle-bulusturmaya-hazirlaniyoruz-305954"
         },
         {
-          "ad": "Aleteia",
-          "url": "https://aleteia.org/2026/12/25/pope-leos-christmas-greetings-and-urbi-et-orbi-blessing/"
+          "ad": "A Haber",
+          "url": "https://www.ahaber.com.tr/gundem/2026/12/26/izmirde-baskan-erdogana-yogun-ilgi-konak-meydaninda-65-bin-kisilik-bulusma"
         },
         {
-          "ad": "Euronews Türkçe",
-          "url": "https://tr.euronews.com/2026/12/25/papa-14-leodan-noel-ayininde-insanliga-hizmet-ve-baris-cagrisi"
+          "ad": "Yeni Ankara",
+          "url": "https://www.yeniankara.com.tr/gundem/26-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-iste-tum-carpici-gelismeler-195240"
         }
       ]
     },
     {
-      "id": "kaan-tubitak-sistemleri",
-      "kat": "teknoloji",
-      "baslik": "Bakan Kacır, KAAN'daki TÜBİTAK imzalı sistemleri tek tek sıraladı",
-      "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, dün yaptığı açıklamada milli savaş uçağı KAAN'ın hangi parçalarının TÜBİTAK enstitülerince geliştirildiğini anlattı.",
-      "metin": "Açıklama, KAAN'ın seri üretim prototipinin ilk uçuşunun ardından 25 Aralık'ta sosyal medya üzerinden paylaşıldı. Buna göre TÜBİTAK BİLGEM, uçuş kontrol ve görev yönetim bilgisayarlarını, milli gerçek zamanlı işletim sistemini ve aviyonik arayüz birimlerini geliştirdi. TÜBİTAK MAM ise pilotun yaşam destek sistemi, patlama önleme sistemi ve radarda daha zor görünen hava kanalı tasarımı üzerinde çalıştı. TÜBİTAK SAGE de yerli mühimmatların uçağa entegrasyonu ile güdüm kitleri alanında görev aldı. Projenin yürütücüsü TUSAŞ olurken Kacır, çalışmalara katılan herkesi tebrik etti.",
+      "id": "ukrayna-noel-ateskesi-sona-erdi",
+      "kat": "gundem",
+      "ciddi": true,
+      "baslik": "Noel ateşkesi sona erdi, Kiev'e yeniden saldırı düzenlendi",
+      "ozet": "Rusya ile Ukrayna arasındaki 48 saatlik Noel ateşkesinin bitmesinden yaklaşık bir saat sonra, dün Kiev hava saldırısına hedef oldu.",
+      "metin": "Saldırılar 26 Aralık'ın ilk saatlerinde, ateşkes süresi dolduktan kısa bir süre sonra başladı. Kiev Belediye Başkanı Vitali Klitschko, saldırıların kentin enerji tesislerini hedef aldığını bildirdi ve halkı sığınaklara çağırdı. Saldırıların ardından başkentin bazı bölgelerinde elektrik kesintileri yaşandı, şehrin bir kısmında da su verilemedi. Ukrayna Hava Kuvvetleri, balistik füze tehdidinin sürdüğü uyarısında bulundu. Aynı gece Zaporijya ve Sumi bölgelerine de saldırılar düzenlendiği bildirildi.",
       "kaynaklar": [
         {
-          "ad": "Anadolu Ajansı",
-          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/milli-muharip-ucak-kaana-tubitak-imzasi/4171392"
+          "ad": "Newsweek",
+          "url": "https://www.newsweek.com/kyiv-mayor-warns-of-ballistic-missile-attack-as-russia-christmas-truce-ends-12874494"
         },
         {
-          "ad": "Sabah",
-          "url": "https://www.sabah.com.tr/gundem/2026/12/25/bakan-kacirdan-kaan-paylasimi-gelistirilmesinde-tubitak-imzasi-var"
+          "ad": "UNN",
+          "url": "https://unn.ua/en/news/the-ceasefire-is-over-russia-is-striking-the-capital-and-has-also-launched-guided-aerial-bombs-at-sumy-and-zaporizhzhia-kyiv-is-experiencing-problems-with-electricity"
+        },
+        {
+          "ad": "Yeni Ankara",
+          "url": "https://www.yeniankara.com.tr/gundem/26-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-iste-tum-carpici-gelismeler-195240"
         }
       ]
     },
     {
-      "id": "akilli-gozluk-anketi-ingiltere",
-      "kat": "teknoloji",
-      "baslik": "Anket: İngilizlerin yüzde 60'ı yanındaki kişinin akıllı gözlük takmasından rahatsız",
-      "ozet": "Ipsos'un The Guardian için yaptığı ve dün haberlere yansıyan ankete göre İngiltere'de her 10 kişiden 6'sı kameralı akıllı gözlüklere mesafeli duruyor.",
-      "metin": "Araştırmaya İngiltere'de yaşayan 2.164 yetişkin katıldı ve sonuçlar 25 Aralık'ta duyuruldu. Katılımcıların yüzde 60'ı çevresinde akıllı gözlük kullanan biri olmasından huzursuz olacağını söyledi, rahatsız olmayanların oranı ise yüzde 33'te kaldı. Ankete katılanların yüzde 44'ü bu gözlüklerin sınavlarda kopya çekmek için kullanılabileceğinden endişe ediyor. Siyasetçilerin akıllı gözlük takmasını kabul edilemez bulanların oranı yüzde 66 oldu. Buna karşılık katılımcıların yüzde 54'ü polislerin bu cihazları kullanmasına sıcak baktı.",
-      "kaynaklar": [
-        {
-          "ad": "Anadolu Ajansı",
-          "url": "https://www.aa.com.tr/tr/bilim-teknoloji/ingilizlerin-yuzde-60i-akilli-gozluk-kullanimindan-rahatsiz-oluyor/4171325"
-        },
-        {
-          "ad": "CE Report",
-          "url": "https://www.cereport.eu/news/tech-and-science/94913"
-        }
-      ]
-    },
-    {
-      "id": "cocuk-uzaydaki-kar-melegi",
+      "id": "cocuk-nasa-yildizli-gece-tablosu",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "Uzaydan Noel sürprizi: Gökyüzünde kocaman bir kar meleği!",
-      "ozet": "NASA, dün günün uzay fotoğrafı olarak kanatlarını açmış bir kar meleğine benzeyen parlak bir gaz bulutunu paylaştı.",
-      "metin": "Fotoğraftaki bulutun adı S106 ve bize yaklaşık 2.000 ışık yılı uzaklıkta, yani ışığının bile buraya ulaşması 2.000 yıl sürüyor. Bulutun ortasında Güneş'ten yaklaşık 20 kat ağır, çok genç ve sıcak bir yıldız var. Bu yıldızın güçlü ışığı etrafındaki gazı parlatıyor ve gaz iki yana açılan kanatlar gibi görünüyor. Görüntü, Hubble Uzay Teleskobu ile Hawaii'deki Subaru Teleskobu'nun çektiği fotoğraflar birleştirilerek hazırlandı. Resimdeki mor noktalar ise Chandra adlı başka bir uzay teleskobunun yakaladığı X ışınlarını gösteriyor. Yani uzayda da tıpkı karda oynayan çocuklar gibi melek çizen yıldızlar var! ❄️✨",
+      "baslik": "NASA'nın günün fotoğrafı bu kez bir tablo oldu: Yıldızlı Gece!",
+      "ozet": "NASA, dün günün uzay fotoğrafı olarak ressam Jean-François Millet'nin yaklaşık 175 yıl önce yaptığı yıldızlı gökyüzü tablosunu paylaştı.",
+      "metin": "NASA her gün gökyüzüyle ilgili bir görsel paylaşıyor ve 26 Aralık'ta seçilen görsel bir fotoğraf değil, bir yağlıboya tabloydu. Fransız ressam Millet bu resmi 1850 yılı civarında yapmış. Tabloda gece karanlığında kayan yıldızlar, solda gökyüzünün en parlak yıldızı Sirius ve sağda Avcı takımyıldızının ünlü kemeri görülüyor. Aşağıda ise ağaçlara doğru uzanan bir patika ve uzakta bir at arabasının gölgesi var. Bu güzel tablo bugün ABD'deki Yale Üniversitesi Sanat Galerisi'nde saklanıyor. Siz de bu akşam pencereden bakıp tablodaki yıldızları gökyüzünde bulmayı deneyebilirsiniz! 🌟🎨",
       "kaynaklar": [
         {
-          "ad": "NASA Science",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+          "ad": "Newsroom America",
+          "url": "https://newsroomamerica.com/a/NdwAXBY1kEPzfK9XmunrjbjV8jd/nasa_s_apod_for_december_26_2026_showcases_jean_fran_ois_millet_s_1850_oil_painting_starry_night_depicting_meteors_sirius_and_orion_above_a_rural_landscape.html"
         },
         {
-          "ad": "Space Launch Schedule",
-          "url": "https://www.spacelaunchschedule.com/astronomy/space-images-december-25-2026/"
+          "ad": "Archynewsy",
+          "url": "https://www.archynewsy.com/apod-features-jean-francois-millets-starry-night-painting-december-26/"
         }
       ]
     }
