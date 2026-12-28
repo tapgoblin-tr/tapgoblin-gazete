@@ -1,144 +1,132 @@
 {
-  "tarih": "2026-12-27",
+  "tarih": "2026-12-28",
   "baski": "Sabah",
-  "sayi": 18,
+  "sayi": 19,
   "haberler": [
     {
-      "id": "dunya-hizli-satranc-istanbul-ilk-gun",
+      "id": "dunya-hizli-satranc-istanbul-ikinci-gun",
       "kat": "spor",
       "manset": true,
-      "baslik": "Dünya Hızlı Satranç Şampiyonası İstanbul'da başladı: İlk günün lideri Sarana",
-      "ozet": "FIDE Dünya Hızlı ve Yıldırım Satranç Şampiyonası dün İstanbul'da başladı ve açık kategoride ilk günü Aleksey Sarana tek başına zirvede tamamladı.",
-      "metin": "Turnuvanın ilk günü 26 Aralık'ta İstanbul'daki WOW Kongre Merkezi'nde oynandı. Açık kategoride 228 oyuncu yarışıyor ve dün oynanan beş turun hepsini kazanan Sırp büyükusta Aleksey Sarana 5 puanla lider oldu. Kazakistanlı Aldiyar Ansat ile Hırvat Leon Livaic 4,5 puanla onu yakından izliyor. Hızlı satrançta son dünya şampiyonu olan Magnus Carlsen ise 4 puanla liderin yarım puan gerisinde yer aldı. Kadınlar bölümünde dört tur sonunda Tan Zhongyi, Nana Dzagnidze, Song Yuxin ve Mariam Mkrtchyan 4'te 4 yaparak ortak liderliği paylaştı. Hızlı satranç bölümü 28 Aralık'a kadar sürecek, ardından yıldırım satranç maçları başlayacak.",
+      "baslik": "İstanbul'daki Dünya Hızlı Satranç Şampiyonası'nda zirve kalabalıklaştı: Carlsen dahil altı lider",
+      "ozet": "FIDE Dünya Hızlı Satranç Şampiyonası'nın dün oynanan ikinci gününün sonunda açık kategoride altı oyuncu 7 puanla liderliği paylaşırken kadınlarda Kateryna Lagno tek başına öne geçti.",
+      "metin": "Turnuvanın ikinci günü 27 Aralık'ta İstanbul'da oynandı ve açık kategoride 6 ile 9. turlar tamamlandı. Dokuz turun ardından Magnus Carlsen, Fabiano Caruana, Praggnanandhaa, Arjun Erigaisi, Marc'Andria Maurizzi ve Azerbaycanlı Khagan Ahmad 7'şer puanla ilk sırayı paylaşıyor. Henüz 15 yaşında olan ve 160. sıradan başlayan Ahmad, hiç yenilmeden liderler arasına girerek günün en çok konuşulan oyuncusu oldu. Carlsen ise dokuzuncu turda Praggnanandhaa karşısında zor bir oyundan beraberlikle kurtuldu. Kadınlarda dün dört maçının dördünü de kazanan Kateryna Lagno, 37. yaş gününde 8 turda 7 puana ulaşarak yarım puan farkla liderliğe yükseldi. Hızlı satranç bölümü bugün açıkta 10-13, kadınlarda 9-11. turlarla sona erecek.",
       "kaynaklar": [
         {
           "ad": "FIDE",
-          "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-1-sarana-leads-open-4-way-tie-in-women/"
+          "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/"
         },
         {
           "ad": "Chess.com",
-          "url": "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-1"
-        },
-        {
-          "ad": "Memurlar.net",
-          "url": "https://www.memurlar.net/haber/1188455/26-aralik-2026-dan-onemli-gundem-basliklari.html"
+          "url": "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-2"
         }
       ]
     },
     {
-      "id": "premier-lig-boxing-day-2026",
+      "id": "premier-lig-27-aralik-arsenal-palace",
       "kat": "spor",
-      "baslik": "Premier Lig'de Boxing Day: Manchester City Newcastle'ı devirdi, Liverpool Hull'da takıldı",
-      "ozet": "İngiltere Premier Lig'de dün oynanan yedi maçta Manchester City ve Brighton kazanırken Liverpool berabere kaldı.",
-      "metin": "İngiltere'nin geleneksel Boxing Day maçları 26 Aralık'ta oynandı. Günün son maçında Manchester City, Erling Haaland ve Jérémy Doku'nun golleriyle Newcastle'ı deplasmanda 2-1 yendi ve lider Arsenal ile arasındaki farkı 3 puana indirdi. Brighton, Jack Hinshelwood'un iki golüyle Fulham'ı deplasmanda 4-0 mağlup ederek 33 puana yükseldi. Liverpool, Hull City deplasmanında Alexis Mac Allister ile öne geçti ancak John Egan'ın golüne engel olamadı ve maç 1-1 bitti. Günün diğer maçlarında Aston Villa Leeds'i 2-0, Tottenham Bournemouth'u 1-0 ve Sunderland deplasmanda Everton'ı 2-0 yendi; Ipswich ile Brentford ise golsüz berabere kaldı.",
+      "baslik": "Premier Lig'de lider Arsenal Crystal Palace deplasmanında takıldı",
+      "ozet": "İngiltere Premier Lig'de dün Arsenal, Crystal Palace ile 1-1 berabere kalırken Manchester United ve Chelsea galibiyet aldı.",
+      "metin": "Selhurst Park'ta 27 Aralık akşamı oynanan maçta Arsenal, 71. dakikada Kai Havertz'in golüyle öne geçti. Crystal Palace, 80. dakikada Daichi Kamada'nın serbest vuruşunda Axel Disasi'nin kafa golüyle skoru eşitledi. Bu sonuçla Arsenal zirvede kaldı ancak ikinci sıradaki Manchester City ile arasındaki fark 4 puan oldu. Günün diğer maçında Manchester United, Youri Tielemans ve Marcus Rashford'un ikinci yarının başındaki golleriyle Nottingham Forest'ı 2-0 yenerek düşme hattının dışına çıktı. Chelsea ise João Pedro'nun üç golüyle Coventry City'yi 3-1 mağlup etti, fakat Brezilyalı golcü maçın ilerleyen dakikalarında sakatlanarak oyundan çıktı.",
       "kaynaklar": [
         {
-          "ad": "IANS",
-          "url": "https://ianslive.in/premier-league-man-city-close-gap-on-leaders-arsenal-liverpool-held-by-hull-city--20261227100031"
+          "ad": "Sky Sports",
+          "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606"
         },
         {
-          "ad": "Free Malaysia Today",
-          "url": "https://www.freemalaysiatoday.com/category/sports/2026/12/27/brighton-thump-fulham-to-go-second-liverpool-held-by-hull"
+          "ad": "ESPN",
+          "url": "https://www.espn.co.uk/football/story/_/id/50892203/crystal-palace-arsenal-live-premier-league-updates-score"
         },
         {
-          "ad": "Fish4News",
-          "url": "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/"
+          "ad": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone"
         }
       ]
     },
     {
-      "id": "anadolu-efes-cayirova-deplasman",
+      "id": "kadinlar-basketbol-kupa-finali-yarida-kaldi",
       "kat": "spor",
-      "baslik": "Anadolu Efes, Çayırova deplasmanından 93-87 galibiyetle döndü",
-      "ozet": "Basketbol Süper Ligi'nin 13. haftasında Anadolu Efes dün Glint Çayırova Belediyespor'u deplasmanda 93-87 yendi.",
-      "metin": "Karşılaşma 26 Aralık akşamı oynandı ve Anadolu Efes maçın her çeyreğini önde bitirdi. Lacivert-beyazlılar ilk periyodu 19-16, ilk yarıyı 47-39 ve üçüncü periyodu 73-64 önde kapattı. Son bölümde ev sahibi farkı kapatmaya çalışsa da Efes maçı 6 sayı farkla kazandı. Efes'te Cameron Payne 19, Erkan Yılmaz 15 sayıyla öne çıktı. Çayırova'da ise Rasheed Sulaimon 28 sayıyla maçın en skorer oyuncusu oldu.",
+      "ciddi": true,
+      "baslik": "Kadınlar Basketbol Türkiye Kupası finali tribün olayları yüzünden yarıda kaldı",
+      "ozet": "Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin arasındaki Kadınlar Türkiye Kupası finali dün Kocaeli'de tribünlerden sahaya meşale atılması nedeniyle durduruldu.",
+      "metin": "Final maçı 27 Aralık akşamı Kocaeli'deki Çayırova Belediyesi Spor Kompleksi'nde başladı. Karşılaşma ikinci çeyrekte de tribünlerdeki olaylar nedeniyle bir süre durmuştu. Üçüncü çeyreğin bitimine 1 dakika 42 saniye kala sahaya meşaleler atılınca parkenin bazı bölümleri zarar gördü ve hakemler oyunu durdurdu. O sırada Galatasaray 42-35 öndeydi. Güvenlik güçleri tribünleri boşalttıktan sonra Türkiye Basketbol Federasyonu maçın ertelendiğini açıkladı. Final bugün saat 18.00'de İstanbul'daki Turkcell Basketbol Gelişim Merkezi'nde, kaldığı yerden ve seyircisiz olarak tamamlanacak.",
       "kaynaklar": [
         {
-          "ad": "Ajansspor",
-          "url": "https://ajansspor.com/haber/yazili-ozet-glint-cayirova-basket-anadolu-efes-mac-sonucu-87-93-742148"
+          "ad": "Fanatik",
+          "url": "https://www.fanatik.com.tr/basketbol/kadin-basketbol-turkiye-kupasi-finali-ertelendi-i-galatasaray-cagdas-faktoring-fenerbahce-tarfin-derbisi-yarida-kaldi-2649741"
         },
         {
-          "ad": "Fotomaç",
-          "url": "https://www.fotomac.com.tr/basketbol/2026/12/26/anadolu-efes-deplasmanda-galip"
+          "ad": "Aydınlık",
+          "url": "https://www.aydinlik.com.tr/haber/kadinlar-basketbolunda-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-605624"
         }
       ]
     },
     {
-      "id": "milli-hizli-tren-testleri-tamamlandi",
+      "id": "antalya-saganak-su-baskini",
+      "kat": "gundem",
+      "ciddi": true,
+      "baslik": "Antalya'da sağanak yağış yolları göle çevirdi",
+      "ozet": "Meteorolojinin sarı kodlu uyarı verdiği Antalya'da dün sabah başlayan kuvvetli yağış su baskınlarına ve ulaşım aksamalarına yol açtı.",
+      "metin": "Meteoroloji Genel Müdürlüğü 27 Aralık için Antalya, Muğla, Isparta, Burdur ve Mersin'de kuvvetli sağanak uyarısı yapmıştı. Antalya'da yağış sabah saatlerinde başladı ve Muratpaşa'daki Kardeşkentler Caddesi'nin yaklaşık bir kilometrelik bölümü su birikintisi nedeniyle trafiğe kapandı. Altıntaş Mahallesi'nde bazı evleri su bastı, Aksu'da ise sürüklenen taş ve ağaç parçaları bir yolu kapattı. Suda mahsur kalan üç araçtaki beş kişi itfaiye ekipleri tarafından kurtarıldı. Yüksek kesimlerde yağan kar nedeniyle Antalya-Korkuteli yolu da bir süre ulaşıma kapandı. Belediye ekipleri yağmur ızgaralarını ve kanalları temizlemek için gün boyu çalıştı.",
+      "kaynaklar": [
+        {
+          "ad": "Türkiye Gazetesi",
+          "url": "https://www.turkiyegazetesi.com.tr/gundem/meteoroloji-sari-kod-vermisti-turizmin-baskenti-antalya-sular-altinda-yollar-gole-don-1838689"
+        },
+        {
+          "ad": "İşçi Haber",
+          "url": "https://www.iscihaber.net/antalya/antalyada-saganak-hayati-olumsuz-etkiledi-evleri-su-basti-araclar-yolda-mahsur-kaldi/294188"
+        }
+      ]
+    },
+    {
+      "id": "sk-hynix-hbm4e-seri-uretim",
       "kat": "teknoloji",
-      "baslik": "Milli Hızlı Tren bütün testlerini bitirdi, sıra belgelendirmede",
-      "ozet": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, saatte 225 kilometre hıza göre tasarlanan Milli Hızlı Tren setinin tüm doğrulama testlerini tamamladığını dün duyurdu.",
-      "metin": "Bakan Uraloğlu açıklamayı 26 Aralık'ta yazılı olarak yaptı. Tren seti test süreci boyunca toplam 36 bin 200 kilometre yol katetti ve belgelendirme için yaklaşık 300 farklı test senaryosu uygulandı. Testlerde sürüş güvenliği, frenleme, gürültü, pantograf ve aerodinamik performans gibi konular incelendi. Treni TÜRASAŞ üretti, tren kontrol, çekiş ve sinyal sistemlerini ise ASELSAN geliştirdi. Test raporları şimdi onaylanmak üzere bağımsız bir denetim kuruluşuna gönderilecek ve ardından Avrupa standartlarına göre sertifika alınması hedefleniyor.",
+      "baslik": "SK hynix yapay zekâ çipleri için yeni nesil bellek HBM4E'nin seri üretimine erken başladı",
+      "ozet": "Güney Koreli bellek üreticisi SK hynix, yapay zekâ hızlandırıcılarında kullanılan HBM4E belleğin geliştirmesini bitirdiğini ve seri üretime geçtiğini dün duyurdu.",
+      "metin": "Şirket açıklamayı 27 Aralık'ta yaptı ve üretimin aslında gelecek yılın başında başlamasının planlandığını belirtti. Seri üretime alınan sekiz katmanlı model, 32 gigabayt kapasiteye sahip. Yeni bellek pin başına saniyede 16 gigabitin üzerinde veri aktarabiliyor ve bir önceki nesil HBM4'e göre yüzde 20'den fazla enerji tasarrufu sağlıyor. SK hynix, büyük teknoloji şirketleriyle yapılan ön testlerde olumlu sonuç aldığını ve müşteri talebinin sekiz katmanlı modele kaydığını açıkladı. Şirket, 12 katmanlı ve 48 gigabaytlık sürümün örneklerini de müşterilerine göndermiş durumda.",
       "kaynaklar": [
         {
-          "ad": "Anadolu Ajansı",
-          "url": "https://www.aa.com.tr/tr/ekonomi/milli-hizli-tren-tum-testleri-basariyla-tamamladi/4171574"
+          "ad": "SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
         },
         {
-          "ad": "Ekonomim",
-          "url": "https://www.ekonomim.com/ekonomi/milli-hizli-tren-test-surecini-tamamladi-haberi-939989"
+          "ad": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
         }
       ]
     },
     {
-      "id": "erdogan-izmir-toplu-acilis",
-      "kat": "gundem",
-      "ciddi": true,
-      "baslik": "Cumhurbaşkanı Erdoğan İzmir'de 155 eğitim tesisinin açılışını yaptı",
-      "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan dün İzmir'de düzenlenen toplu açılış töreninde kente yönelik yeni projeleri açıkladı.",
-      "metin": "Tören 26 Aralık'ta Konak'taki Saat Kulesi Meydanı'nda yağmur altında yapıldı. Törende anaokulundan liseye, özel eğitim okullarından yurtlara kadar 155 eğitim tesisi hizmete açıldı. Erdoğan, Buca'da 1.800 yataklı bir şehir hastanesi yapılmasının planlandığını söyledi. Riskli binalar için yürütülen \"Yarısı Bizden\" kampanyasının İzmir'de de başlatıldığını ve 2027'nin kentte kentsel dönüşüm yılı olacağını açıkladı. Konuşmada ayrıca yeni bir çevre otoyolu ve Karşıyaka Stadyumu gibi ulaşım ve spor projelerinden de söz edildi. Erdoğan gün içinde İzmir Valiliği'ni de ziyaret etti.",
+      "id": "komsu-sinema-festivali-oduller",
+      "kat": "magazin",
+      "baslik": "1. Komşu Sinema Uluslararası Film Festivali ödülleri AKM'de verildi",
+      "ozet": "İlk kez düzenlenen Komşu Sinema Uluslararası Film Festivali dün İstanbul'da AKM Yeşilçam Sineması'ndaki ödül töreniyle sona erdi.",
+      "metin": "Atlas Üniversitesi ve Film-San Vakfı işbirliğiyle düzenlenen festivalin kapanış töreni 27 Aralık'ta yapıldı. Festivale 36 ülkeden 971 film başvurdu ve beş kategoride 36 film finale kaldı. Ulusal kurmaca dalında en iyi film ödülünü Ömer Faruk Çetin'in Gökyüzü Postanesi aldı. Uluslararası kurmacada Arman Babaki'nin Nothing Was The Same, ulusal belgeselde Gözde Sunal'ın Bitlis'i anlatan Zamanın Ustaları adlı filmi ödüllendirildi. Uluslararası belgesel ödülü Mehmet Ersöz'ün Gong filmine, Genç Bakış ödülü ise Eylül Babür'ün Kusursuz Ölçü Nedir? adlı filmine gitti. Törende usta oyuncu Tamer Levent'e de onur ödülü verildi.",
       "kaynaklar": [
         {
-          "ad": "Yirmidört TV",
-          "url": "https://www.yirmidort.tv/gundem/cumhurbaskani-erdogan-izmiri-ikinci-sehir-hastanemizle-bulusturmaya-hazirlaniyoruz-305954"
+          "ad": "Haberler.com",
+          "url": "https://www.haberler.com/guncel/1-komsu-sinema-uluslararasi-film-festivali-akm-de-20567236-haberi/"
         },
         {
-          "ad": "A Haber",
-          "url": "https://www.ahaber.com.tr/gundem/2026/12/26/izmirde-baskan-erdogana-yogun-ilgi-konak-meydaninda-65-bin-kisilik-bulusma"
-        },
-        {
-          "ad": "Yeni Ankara",
-          "url": "https://www.yeniankara.com.tr/gundem/26-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-iste-tum-carpici-gelismeler-195240"
+          "ad": "Aydınlık",
+          "url": "https://www.aydinlik.com.tr/haber/komsu-sinema-festivalinde-oduller-sahiplerini-buldu-605636"
         }
       ]
     },
     {
-      "id": "ukrayna-noel-ateskesi-sona-erdi",
-      "kat": "gundem",
-      "ciddi": true,
-      "baslik": "Noel ateşkesi sona erdi, Kiev'e yeniden saldırı düzenlendi",
-      "ozet": "Rusya ile Ukrayna arasındaki 48 saatlik Noel ateşkesinin bitmesinden yaklaşık bir saat sonra, dün Kiev hava saldırısına hedef oldu.",
-      "metin": "Saldırılar 26 Aralık'ın ilk saatlerinde, ateşkes süresi dolduktan kısa bir süre sonra başladı. Kiev Belediye Başkanı Vitali Klitschko, saldırıların kentin enerji tesislerini hedef aldığını bildirdi ve halkı sığınaklara çağırdı. Saldırıların ardından başkentin bazı bölgelerinde elektrik kesintileri yaşandı, şehrin bir kısmında da su verilemedi. Ukrayna Hava Kuvvetleri, balistik füze tehdidinin sürdüğü uyarısında bulundu. Aynı gece Zaporijya ve Sumi bölgelerine de saldırılar düzenlendiği bildirildi.",
-      "kaynaklar": [
-        {
-          "ad": "Newsweek",
-          "url": "https://www.newsweek.com/kyiv-mayor-warns-of-ballistic-missile-attack-as-russia-christmas-truce-ends-12874494"
-        },
-        {
-          "ad": "UNN",
-          "url": "https://unn.ua/en/news/the-ceasefire-is-over-russia-is-striking-the-capital-and-has-also-launched-guided-aerial-bombs-at-sumy-and-zaporizhzhia-kyiv-is-experiencing-problems-with-electricity"
-        },
-        {
-          "ad": "Yeni Ankara",
-          "url": "https://www.yeniankara.com.tr/gundem/26-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-iste-tum-carpici-gelismeler-195240"
-        }
-      ]
-    },
-    {
-      "id": "cocuk-nasa-yildizli-gece-tablosu",
+      "id": "cocuk-nasa-geminid-selale",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "NASA'nın günün fotoğrafı bu kez bir tablo oldu: Yıldızlı Gece!",
-      "ozet": "NASA, dün günün uzay fotoğrafı olarak ressam Jean-François Millet'nin yaklaşık 175 yıl önce yaptığı yıldızlı gökyüzü tablosunu paylaştı.",
-      "metin": "NASA her gün gökyüzüyle ilgili bir görsel paylaşıyor ve 26 Aralık'ta seçilen görsel bir fotoğraf değil, bir yağlıboya tabloydu. Fransız ressam Millet bu resmi 1850 yılı civarında yapmış. Tabloda gece karanlığında kayan yıldızlar, solda gökyüzünün en parlak yıldızı Sirius ve sağda Avcı takımyıldızının ünlü kemeri görülüyor. Aşağıda ise ağaçlara doğru uzanan bir patika ve uzakta bir at arabasının gölgesi var. Bu güzel tablo bugün ABD'deki Yale Üniversitesi Sanat Galerisi'nde saklanıyor. Siz de bu akşam pencereden bakıp tablodaki yıldızları gökyüzünde bulmayı deneyebilirsiniz! 🌟🎨",
+      "baslik": "NASA'nın günün fotoğrafında şelalenin üstünde yüzlerce kayan yıldız!",
+      "ozet": "NASA dün günün uzay fotoğrafı olarak Çin'deki bir şelalenin üzerinden geçen yüzden fazla kayan yıldızı gösteren büyüleyici bir kare paylaştı.",
+      "metin": "NASA'nın 27 Aralık'ta seçtiği fotoğraf, Çin'in Yunnan bölgesindeki Mangyu Şelalesi'nde çekildi. Fotoğrafçı Luo Hongyang, 14 ve 15 Aralık gecesi çektiği pek çok kareyi üst üste ekleyerek bu görüntüyü oluşturdu. Gökyüzündeki ışık çizgilerinin hepsi her aralık ayında izlenen Geminid meteor yağmurundan geliyor. Bu kayan yıldızlar aslında Phaethon adlı bir asteroitten kopan kum tanesi büyüklüğündeki minik parçalar. Fotoğrafın sol altında Avcı takımyıldızı, gökyüzünün ortasında ise soluk Samanyolu da görülüyor. Gelecek aralıkta siz de karanlık bir yerden gökyüzüne bakıp Geminidleri saymayı deneyebilirsiniz! 🌠✨",
       "kaynaklar": [
         {
-          "ad": "Newsroom America",
-          "url": "https://newsroomamerica.com/a/NdwAXBY1kEPzfK9XmunrjbjV8jd/nasa_s_apod_for_december_26_2026_showcases_jean_fran_ois_millet_s_1850_oil_painting_starry_night_depicting_meteors_sirius_and_orion_above_a_rural_landscape.html"
+          "ad": "NASA Science",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
         },
         {
-          "ad": "Archynewsy",
-          "url": "https://www.archynewsy.com/apod-features-jean-francois-millets-starry-night-painting-december-26/"
+          "ad": "Space Launch Schedule",
+          "url": "https://www.spacelaunchschedule.com/astronomy/space-images-december-27-2026/"
         }
       ]
     }
