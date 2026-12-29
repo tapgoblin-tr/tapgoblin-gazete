@@ -1,132 +1,135 @@
 {
-  "tarih": "2026-12-28",
+  "tarih": "2026-12-29",
   "baski": "Sabah",
-  "sayi": 19,
+  "sayi": 20,
   "haberler": [
     {
-      "id": "dunya-hizli-satranc-istanbul-ikinci-gun",
-      "kat": "spor",
+      "id": "abd-kuba-hava-saldirisi",
+      "kat": "gundem",
       "manset": true,
-      "baslik": "İstanbul'daki Dünya Hızlı Satranç Şampiyonası'nda zirve kalabalıklaştı: Carlsen dahil altı lider",
-      "ozet": "FIDE Dünya Hızlı Satranç Şampiyonası'nın dün oynanan ikinci gününün sonunda açık kategoride altı oyuncu 7 puanla liderliği paylaşırken kadınlarda Kateryna Lagno tek başına öne geçti.",
-      "metin": "Turnuvanın ikinci günü 27 Aralık'ta İstanbul'da oynandı ve açık kategoride 6 ile 9. turlar tamamlandı. Dokuz turun ardından Magnus Carlsen, Fabiano Caruana, Praggnanandhaa, Arjun Erigaisi, Marc'Andria Maurizzi ve Azerbaycanlı Khagan Ahmad 7'şer puanla ilk sırayı paylaşıyor. Henüz 15 yaşında olan ve 160. sıradan başlayan Ahmad, hiç yenilmeden liderler arasına girerek günün en çok konuşulan oyuncusu oldu. Carlsen ise dokuzuncu turda Praggnanandhaa karşısında zor bir oyundan beraberlikle kurtuldu. Kadınlarda dün dört maçının dördünü de kazanan Kateryna Lagno, 37. yaş gününde 8 turda 7 puana ulaşarak yarım puan farkla liderliğe yükseldi. Hızlı satranç bölümü bugün açıkta 10-13, kadınlarda 9-11. turlarla sona erecek.",
+      "ciddi": true,
+      "baslik": "ABD, Küba'nın başkenti Havana'daki askeri hedeflere hava saldırısı düzenledi",
+      "ozet": "ABD Başkanı Donald Trump, dün sabaha karşı Havana'daki askeri tesislere hava saldırısı yapıldığını açıkladı; Küba yönetimi saldırıyı haksız bulduğunu bildirdi.",
+      "metin": "Saldırı 28 Aralık'ta Küba saatiyle sabaha karşı gerçekleştirildi. ABD'li yetkililere göre F-35 savaş uçakları, Havana'da Küba ordusuna ait insansız deniz ve hava araçlarının bulunduğu depoları hedef aldı; Trump ise hedefi Havana Limanı'ndaki bir askeri tesis ve tersane olarak tanımladı. Trump, operasyonun Küba'nın insansız hava aracı ve füze programını ortadan kaldırmak için yapıldığını, başarıyla tamamlandığını ve yeni bir tehdit olursa çok daha ağır bir saldırının geleceğini söyledi. Küba Devlet Başkanı Miguel Díaz-Canel saldırıda bir kişinin yaralandığını ve altyapının zarar gördüğünü belirterek saldırıyı sınırlı ama gerekçesiz olarak nitelendirdi. Küba Dışişleri Bakanı Bruno Rodríguez Parrilla ise Washington ile diplomatik ilişkilerin kesildiğini duyurdu.",
+      "kaynaklar": [
+        {
+          "ad": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+        },
+        {
+          "ad": "CBS News",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        },
+        {
+          "ad": "Yeni Ankara",
+          "url": "https://www.yeniankara.com.tr/guncel/28-aralik-2026da-turkiyede-ve-dunyada-neler-oldu-195448"
+        }
+      ]
+    },
+    {
+      "id": "ekonomik-guven-endeksi-aralik-2026",
+      "kat": "gundem",
+      "baslik": "Ekonomik güven endeksi aralıkta 95,9'a geriledi",
+      "ozet": "TÜİK'in dün açıkladığı verilere göre ekonomik güven endeksi aralık ayında yüzde 2,6 düşerek yaklaşık iki buçuk yılın en düşük seviyesine indi.",
+      "metin": "Türkiye İstatistik Kurumu aralık ayı ekonomik güven verilerini 28 Aralık sabahı yayımladı. Kasımda 98,4 olan endeks, aralıkta 95,9'a geriledi ve Eylül 2024'ten bu yana en düşük düzeyini gördü. Alt endekslere bakıldığında en sert düşüş yüzde 4,8 ile perakende ticaret güveninde yaşandı ve bu gösterge 108,2'ye indi. Reel kesim güveni yüzde 3,8 azalarak 97,5'e, tüketici güveni ise yüzde 1,4 azalarak 85,6'ya düştü. Buna karşılık hizmet sektörü güveni 110,5'e, inşaat sektörü güveni de 80,6'ya yükselerek yüzde 0,5'er artış gösterdi.",
+      "kaynaklar": [
+        {
+          "ad": "CNBC-e",
+          "url": "https://www.cnbce.com/veriler/ekonomik-guven-endeksi-2026nin-son-ayinda-geriledi-4-aydir-geriliyor-h44953"
+        },
+        {
+          "ad": "Yeniçağ",
+          "url": "https://www.yenicaggazetesi.com/ekonomik-guven-aralik-ayinda-yuzde-26-azalarak-959a-geriledi-tuik-acikladi-1100308h.htm"
+        }
+      ]
+    },
+    {
+      "id": "dunya-hizli-satranc-sampiyonlari-pranav-lei",
+      "kat": "spor",
+      "baslik": "İstanbul'daki Dünya Hızlı Satranç Şampiyonası'nda Pranav ve Lei Tingjie şampiyon oldu",
+      "ozet": "FIDE Dünya Hızlı Satranç Şampiyonası dün İstanbul'da sona erdi; açık kategoride Hintli Pranav Venkatesh, kadınlarda Çinli Lei Tingjie dünya şampiyonu oldu.",
+      "metin": "Turnuvanın son günü 28 Aralık'ta oynandı ve açık kategoride 45. sıradan başlayan 20 yaşındaki Pranav Venkatesh, 13 turda hiç yenilmeden 10 puan toplayarak kupayı kaldırdı. Pranav, son gün dört maçta 3,5 puan aldı ve lider durumdaki Praggnanandhaa'yı yenerek öne geçti. Altı kez bu unvanı kazanan Magnus Carlsen, Nodirbek Abdusattorov karşısındaki son maçında kazanma şansını kaçırınca ikinci sırada kaldı, Alexey Sarana ise üçüncü oldu. Kadınlarda Lei Tingjie ilk maçını kaybetmesine rağmen 11 turda 9 puana ulaştı ve son turda Kateryna Lagno'yu süre üstünlüğüyle yenerek şampiyonluğu garantiledi. Şampiyonanın yıldırım satranç bölümü bugün İstanbul'da başlıyor.",
       "kaynaklar": [
         {
           "ad": "FIDE",
-          "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-2-15-year-old-im-khagan-ahmad-leads-the-open-lagno-dominates-the-women/"
+          "url": "https://www.fide.com/fide-world-rapid-championship-2026-day-3-pranav-v-and-lei-tingjie-new-fide-world-rapid-champions/"
         },
         {
-          "ad": "Chess.com",
-          "url": "https://www.chess.com/news/view/2026-fide-world-rapid-chess-championship-day-2"
+          "ad": "ChessBase India",
+          "url": "https://chessbase.in/news/fide-world-rapid-championship-2026-day-3-in-pictures"
         }
       ]
     },
     {
-      "id": "premier-lig-27-aralik-arsenal-palace",
+      "id": "kadinlar-basketbol-kupasi-galatasaray-sampiyon",
       "kat": "spor",
-      "baslik": "Premier Lig'de lider Arsenal Crystal Palace deplasmanında takıldı",
-      "ozet": "İngiltere Premier Lig'de dün Arsenal, Crystal Palace ile 1-1 berabere kalırken Manchester United ve Chelsea galibiyet aldı.",
-      "metin": "Selhurst Park'ta 27 Aralık akşamı oynanan maçta Arsenal, 71. dakikada Kai Havertz'in golüyle öne geçti. Crystal Palace, 80. dakikada Daichi Kamada'nın serbest vuruşunda Axel Disasi'nin kafa golüyle skoru eşitledi. Bu sonuçla Arsenal zirvede kaldı ancak ikinci sıradaki Manchester City ile arasındaki fark 4 puan oldu. Günün diğer maçında Manchester United, Youri Tielemans ve Marcus Rashford'un ikinci yarının başındaki golleriyle Nottingham Forest'ı 2-0 yenerek düşme hattının dışına çıktı. Chelsea ise João Pedro'nun üç golüyle Coventry City'yi 3-1 mağlup etti, fakat Brezilyalı golcü maçın ilerleyen dakikalarında sakatlanarak oyundan çıktı.",
+      "baslik": "Yarıda kalan Kadınlar Türkiye Kupası finalinde kazanan Galatasaray Çağdaş Faktoring",
+      "ozet": "Tribün olayları nedeniyle ertelenen final dün seyircisiz olarak tamamlandı ve Galatasaray Çağdaş Faktoring, Fenerbahçe Tarfin'i 55-51 yenerek kupayı kazandı.",
+      "metin": "Kocaeli'de 27 Aralık akşamı başlayan maç, üçüncü çeyreğin bitimine 1 dakika 42 saniye kala Galatasaray 42-35 öndeyken durdurulmuştu. Karşılaşma 28 Aralık'ta İstanbul'daki Turkcell Basketbol Gelişim Merkezi'nde, kaldığı andan itibaren ve seyirci alınmadan yeniden oynandı. Galatasaray üçüncü çeyreği 46-38 önde kapattı, son çeyrekte Fenerbahçe'nin yaklaşmasına izin verse de maçı 55-51 kazandı. Sarı-kırmızılılarda 21 sayı atan Natasha Howard maçın en değerli oyuncusu seçildi. Fenerbahçe'de ise en skorer isim 17 sayıyla Lacan oldu.",
       "kaynaklar": [
         {
-          "ad": "Sky Sports",
-          "url": "https://www.skysports.com/football/crystal-palace-vs-arsenal/report/559606"
+          "ad": "Fotomaç",
+          "url": "https://www.fotomac.com.tr/basketbol/2026/12/28/ertelenen-finalde-sampiyon-galatasaray-cagdas-faktoring-fenerbahce-tarfini-maglup-ettiler"
         },
         {
-          "ad": "ESPN",
-          "url": "https://www.espn.co.uk/football/story/_/id/50892203/crystal-palace-arsenal-live-premier-league-updates-score"
-        },
-        {
-          "ad": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone"
+          "ad": "Sporx",
+          "url": "https://www.sporx.com/basketbol/tkbl/olaylar-nedeniyle-ertelenen-finalde-sampiyon-galatasaray-cagdas-faktoring-SXHBQ1188511SXQ"
         }
       ]
     },
     {
-      "id": "kadinlar-basketbol-kupa-finali-yarida-kaldi",
-      "kat": "spor",
-      "ciddi": true,
-      "baslik": "Kadınlar Basketbol Türkiye Kupası finali tribün olayları yüzünden yarıda kaldı",
-      "ozet": "Galatasaray Çağdaş Faktoring ile Fenerbahçe Tarfin arasındaki Kadınlar Türkiye Kupası finali dün Kocaeli'de tribünlerden sahaya meşale atılması nedeniyle durduruldu.",
-      "metin": "Final maçı 27 Aralık akşamı Kocaeli'deki Çayırova Belediyesi Spor Kompleksi'nde başladı. Karşılaşma ikinci çeyrekte de tribünlerdeki olaylar nedeniyle bir süre durmuştu. Üçüncü çeyreğin bitimine 1 dakika 42 saniye kala sahaya meşaleler atılınca parkenin bazı bölümleri zarar gördü ve hakemler oyunu durdurdu. O sırada Galatasaray 42-35 öndeydi. Güvenlik güçleri tribünleri boşalttıktan sonra Türkiye Basketbol Federasyonu maçın ertelendiğini açıkladı. Final bugün saat 18.00'de İstanbul'daki Turkcell Basketbol Gelişim Merkezi'nde, kaldığı yerden ve seyircisiz olarak tamamlanacak.",
-      "kaynaklar": [
-        {
-          "ad": "Fanatik",
-          "url": "https://www.fanatik.com.tr/basketbol/kadin-basketbol-turkiye-kupasi-finali-ertelendi-i-galatasaray-cagdas-faktoring-fenerbahce-tarfin-derbisi-yarida-kaldi-2649741"
-        },
-        {
-          "ad": "Aydınlık",
-          "url": "https://www.aydinlik.com.tr/haber/kadinlar-basketbolunda-turkiye-kupasi-finali-olaylar-nedeniyle-ertelendi-605624"
-        }
-      ]
-    },
-    {
-      "id": "antalya-saganak-su-baskini",
-      "kat": "gundem",
-      "ciddi": true,
-      "baslik": "Antalya'da sağanak yağış yolları göle çevirdi",
-      "ozet": "Meteorolojinin sarı kodlu uyarı verdiği Antalya'da dün sabah başlayan kuvvetli yağış su baskınlarına ve ulaşım aksamalarına yol açtı.",
-      "metin": "Meteoroloji Genel Müdürlüğü 27 Aralık için Antalya, Muğla, Isparta, Burdur ve Mersin'de kuvvetli sağanak uyarısı yapmıştı. Antalya'da yağış sabah saatlerinde başladı ve Muratpaşa'daki Kardeşkentler Caddesi'nin yaklaşık bir kilometrelik bölümü su birikintisi nedeniyle trafiğe kapandı. Altıntaş Mahallesi'nde bazı evleri su bastı, Aksu'da ise sürüklenen taş ve ağaç parçaları bir yolu kapattı. Suda mahsur kalan üç araçtaki beş kişi itfaiye ekipleri tarafından kurtarıldı. Yüksek kesimlerde yağan kar nedeniyle Antalya-Korkuteli yolu da bir süre ulaşıma kapandı. Belediye ekipleri yağmur ızgaralarını ve kanalları temizlemek için gün boyu çalıştı.",
-      "kaynaklar": [
-        {
-          "ad": "Türkiye Gazetesi",
-          "url": "https://www.turkiyegazetesi.com.tr/gundem/meteoroloji-sari-kod-vermisti-turizmin-baskenti-antalya-sular-altinda-yollar-gole-don-1838689"
-        },
-        {
-          "ad": "İşçi Haber",
-          "url": "https://www.iscihaber.net/antalya/antalyada-saganak-hayati-olumsuz-etkiledi-evleri-su-basti-araclar-yolda-mahsur-kaldi/294188"
-        }
-      ]
-    },
-    {
-      "id": "sk-hynix-hbm4e-seri-uretim",
+      "id": "vega-c-iride-uydulari-firlatildi",
       "kat": "teknoloji",
-      "baslik": "SK hynix yapay zekâ çipleri için yeni nesil bellek HBM4E'nin seri üretimine erken başladı",
-      "ozet": "Güney Koreli bellek üreticisi SK hynix, yapay zekâ hızlandırıcılarında kullanılan HBM4E belleğin geliştirmesini bitirdiğini ve seri üretime geçtiğini dün duyurdu.",
-      "metin": "Şirket açıklamayı 27 Aralık'ta yaptı ve üretimin aslında gelecek yılın başında başlamasının planlandığını belirtti. Seri üretime alınan sekiz katmanlı model, 32 gigabayt kapasiteye sahip. Yeni bellek pin başına saniyede 16 gigabitin üzerinde veri aktarabiliyor ve bir önceki nesil HBM4'e göre yüzde 20'den fazla enerji tasarrufu sağlıyor. SK hynix, büyük teknoloji şirketleriyle yapılan ön testlerde olumlu sonuç aldığını ve müşteri talebinin sekiz katmanlı modele kaydığını açıkladı. Şirket, 12 katmanlı ve 48 gigabaytlık sürümün örneklerini de müşterilerine göndermiş durumda.",
+      "baslik": "Vega-C roketi İtalya'nın altı radar uydusunu yörüngeye taşıdı",
+      "ozet": "Avrupa'nın Vega-C roketi dün Fransız Guyanası'ndan kalkarak İtalya'nın IRIDE yer gözlem programına ait altı Nimbus SAR radar uydusunu uzaya bıraktı.",
+      "metin": "VV31 adlı uçuş, 28 Aralık'ta Türkiye saatiyle 12.44'te Guyana Uzay Merkezi'nden gerçekleştirildi. Thales Alenia Space'in ürettiği altı uydunun sonuncusu, kalkıştan 107 dakika sonra roketin üst kademesinden ayrıldı. Bulutların ardını da görebilen radar uyduları; afet müdahalesi, çevre ve altyapı izleme gibi işlerde kullanılacak. Fırlatma aslında 23 Aralık için planlanmıştı ancak Ariane 6 görevindeki gecikmeler nedeniyle beş gün kaydı. Bu uçuş, Avio'nun 2026'daki üçüncü ve son Vega-C görevi, aynı zamanda Kourou'dan yılın son fırlatması oldu.",
       "kaynaklar": [
         {
-          "ad": "SK hynix Newsroom",
-          "url": "https://news.skhynix.com/en/mass-production-hbm4e/"
+          "ad": "European Spaceflight",
+          "url": "https://europeanspaceflight.com/avio-completes-third-and-final-vega-c-mission-of-2026/"
         },
         {
-          "ad": "The Korea Times",
-          "url": "https://www.koreatimes.co.kr/business/companies/20261227/sk-hynix-begins-mass-production-of-hbm4e"
+          "ad": "The Rio Times",
+          "url": "https://www.riotimesonline.com/french-guiana-vega-c-launches-six-nimbus-sar-satellites"
         }
       ]
     },
     {
-      "id": "komsu-sinema-festivali-oduller",
-      "kat": "magazin",
-      "baslik": "1. Komşu Sinema Uluslararası Film Festivali ödülleri AKM'de verildi",
-      "ozet": "İlk kez düzenlenen Komşu Sinema Uluslararası Film Festivali dün İstanbul'da AKM Yeşilçam Sineması'ndaki ödül töreniyle sona erdi.",
-      "metin": "Atlas Üniversitesi ve Film-San Vakfı işbirliğiyle düzenlenen festivalin kapanış töreni 27 Aralık'ta yapıldı. Festivale 36 ülkeden 971 film başvurdu ve beş kategoride 36 film finale kaldı. Ulusal kurmaca dalında en iyi film ödülünü Ömer Faruk Çetin'in Gökyüzü Postanesi aldı. Uluslararası kurmacada Arman Babaki'nin Nothing Was The Same, ulusal belgeselde Gözde Sunal'ın Bitlis'i anlatan Zamanın Ustaları adlı filmi ödüllendirildi. Uluslararası belgesel ödülü Mehmet Ersöz'ün Gong filmine, Genç Bakış ödülü ise Eylül Babür'ün Kusursuz Ölçü Nedir? adlı filmine gitti. Törende usta oyuncu Tamer Levent'e de onur ödülü verildi.",
+      "id": "zombi-karinca-mantari-10-ay",
+      "kat": "bilim",
+      "baslik": "Zombi karınca mantarının kurbanları yapraklarda en az 10 ay kalabiliyor",
+      "ozet": "PeerJ dergisinde dün yayımlanan bir araştırma, parazit mantarın öldürdüğü karıncaların Borneo ormanlarında bitkilere aylarca tutunduğunu ortaya koydu.",
+      "metin": "Çek Bilimler Akademisi'nden Qian Qun Koid'in yürüttüğü ve Londra Queen Mary Üniversitesi'nden Tom Fayle'ın da yer aldığı çalışma 28 Aralık'ta yayımlandı. Araştırmacılar, Malezya'nın Borneo bölgesindeki yağmur ormanında üç küçük alanı on ay boyunca yedi kez tarayarak yerden 2,2 metre yüksekliğe kadar bitkileri inceledi. Ophiocordyceps adlı mantarla enfekte olmuş canlıların yüzde 60'tan fazlasının karınca olduğu, geri kalanının böcek, sinek ve örümceklerden oluştuğu görüldü. Karınca cesetleri diğer canlılardan daha uzun süre bozulmadan kaldı ve yüksekteki cesetlerin daha dayanıklı olduğu tespit edildi. Bilim insanları, bunun nedeninin orman zeminindeki diğer mantarlardan uzak kalmak olabileceğini düşünüyor.",
       "kaynaklar": [
         {
-          "ad": "Haberler.com",
-          "url": "https://www.haberler.com/guncel/1-komsu-sinema-uluslararasi-film-festivali-akm-de-20567236-haberi/"
+          "ad": "BrightSurf",
+          "url": "https://www.brightsurf.com/news/LRDYZ7Y8/the-last-of-us-zombie-ant-fungus-corpses-really-do-last.html"
         },
         {
-          "ad": "Aydınlık",
-          "url": "https://www.aydinlik.com.tr/haber/komsu-sinema-festivalinde-oduller-sahiplerini-buldu-605636"
+          "ad": "IFLScience",
+          "url": "https://www.iflscience.com/ant-zombies-infected-with-the-last-of-us-fungus-linger-on-far-longer-than-anyone-expected-85549"
         }
       ]
     },
     {
-      "id": "cocuk-nasa-geminid-selale",
+      "id": "cocuk-arda-guler-globe-soccer-iki-odul",
       "kat": "cocuk",
       "cocuk": true,
-      "baslik": "NASA'nın günün fotoğrafında şelalenin üstünde yüzlerce kayan yıldız!",
-      "ozet": "NASA dün günün uzay fotoğrafı olarak Çin'deki bir şelalenin üzerinden geçen yüzden fazla kayan yıldızı gösteren büyüleyici bir kare paylaştı.",
-      "metin": "NASA'nın 27 Aralık'ta seçtiği fotoğraf, Çin'in Yunnan bölgesindeki Mangyu Şelalesi'nde çekildi. Fotoğrafçı Luo Hongyang, 14 ve 15 Aralık gecesi çektiği pek çok kareyi üst üste ekleyerek bu görüntüyü oluşturdu. Gökyüzündeki ışık çizgilerinin hepsi her aralık ayında izlenen Geminid meteor yağmurundan geliyor. Bu kayan yıldızlar aslında Phaethon adlı bir asteroitten kopan kum tanesi büyüklüğündeki minik parçalar. Fotoğrafın sol altında Avcı takımyıldızı, gökyüzünün ortasında ise soluk Samanyolu da görülüyor. Gelecek aralıkta siz de karanlık bir yerden gökyüzüne bakıp Geminidleri saymayı deneyebilirsiniz! 🌠✨",
+      "baslik": "Arda Güler kendi yarı sahasından attığı golle ödül kazandı!",
+      "ozet": "Milli futbolcumuz Arda Güler, dün Dubai'deki Globe Soccer Ödülleri'nde iki ödül birden alarak hepimizi sevindirdi.",
+      "metin": "Futbolun en ünlü ödül gecelerinden biri olan Globe Soccer Ödülleri 28 Aralık'ta Dubai'de yapıldı. Real Madrid'de oynayan Arda Güler, İspanya Ligi'nde Elche'ye karşı kendi yarı sahasından attığı muhteşem golle sezonun en güzel golü ödülünü aldı. Ayrıca hücumdaki becerisiyle öne çıkan oyunculara verilen Maradona Ödülü'nü de kazandı. Bu ödül, adını efsanevi Arjantinli futbolcu Diego Maradona'dan alıyor. Aynı gecede Kylian Mbappé yılın en iyi erkek futbolcusu, Alexia Putellas ise en iyi kadın futbolcusu seçildi. Sen de bahçede topla oynarken uzaktan şut denemeyi unutma! ⚽🏆",
       "kaynaklar": [
         {
-          "ad": "NASA Science",
-          "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
+          "ad": "Goal Türkiye",
+          "url": "https://www.goal.com/tr/haber/mbappe-gecesi-globe-soccer-2026-odulleri-sahiplerini-buldu/bltdf7abf1b8b292e1e"
         },
         {
-          "ad": "Space Launch Schedule",
-          "url": "https://www.spacelaunchschedule.com/astronomy/space-images-december-27-2026/"
+          "ad": "Milli Gazete",
+          "url": "https://www.milligazete.com.tr/globe-soccer-awards-2026-kazananlari-kimler-arda-guler-ne-odulu-aldi-yilin-futbolcusu-kim-en-iyi-kulup-hangisi"
+        },
+        {
+          "ad": "Dukagjini",
+          "url": "https://www.dukagjini.com/en/2026/12/globe-soccer-awards-2026-winners-announced-dubai/"
         }
       ]
     }
